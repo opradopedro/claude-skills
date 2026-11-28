@@ -2910,7 +2910,7 @@
   {
    "data": "2026-11-28",
    "hora": "18:00",
-   "status": "pendente",
+   "status": "postado",
    "pasta": "producao/2026-11-28_1800",
    "arquivo": "radar_v139_gta6_deputada_socia_fuentes.mp4",
    "formato": "corte",
@@ -2925,7 +2925,8 @@
     "gancho": "GTA 6 colocou uma deputada de verdade dentro do jogo?",
     "origem": "GTA BOOM 27/11 + post da deputada (og:image com a comparação)"
    },
-   "capa_embutida": true
+   "capa_embutida": true,
+   "link": "https://www.instagram.com/reel/DgTLFNHAD2L/"
   }
  ]
 }
