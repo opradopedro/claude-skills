@@ -1,6 +1,6 @@
 # O que está funcionando no @radar.gta6br
 
-Atualizado em 28/11/2026 11:52 (Brasília) com 136 Reels com nota. Média geral: 59.4/100.
+Atualizado em 28/11/2026 17:51 (Brasília) com 136 Reels com nota. Média geral: 59.4/100.
 Gerado por `pipeline/aprendizado.py relatorio`; não editar à mão.
 
 Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% alcance.
@@ -96,7 +96,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | noticia/review | 2 | 56.2 | 57.8 |  |
 | Take-Two confirma GTA 6 pronto (desenvolvimento acabou) + pré-download começou (209,8 GB no PS5) | 1 | 53.7 | 57.5 |  |
 | evento oficial: festival de música do GTA 6 em Miami | 1 | 53.3 | 57.4 |  |
-| GTA 6 derrubando console velho (superaquecimento) | 1 | 53.3 | 57.4 |  |
+| GTA 6 derrubando console velho (superaquecimento) | 1 | 53.2 | 57.4 |  |
 | musica/trilha | 2 | 55.2 | 57.3 |  |
 | noticia/recorde | 1 | 52.5 | 57.1 |  |
 | curiosidade/comunidade | 1 | 52.0 | 57.0 |  |
@@ -184,7 +184,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | numero_choque | 1 | 55.3 | 58.1 |  |
 | GTA 6 pode vender 45 milhões de cópias logo no lançamento? | 1 | 55.4 | 58.1 |  |
 | GTA 6 tá pronto e o desenvolvimento acabou | 1 | 53.7 | 57.5 |  |
-| alerta/utilidade | 1 | 53.3 | 57.4 |  |
+| alerta/utilidade | 1 | 53.2 | 57.4 |  |
 | recorde | 1 | 52.7 | 57.2 |  |
 | idosos de asilo francês largaram o Scrabble pra jogar GTA 6 | 1 | 52.0 | 57.0 |  |
 | as caixas do GTA 6 já começaram a chegar nas lojas | 1 | 51.5 | 56.8 |  |
@@ -295,7 +295,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | Piper Sandler via Wccftech/OpenCritic; Sensor Tower | 1 | 55.4 | 58.1 |  |
 | GTA BOOM / Notebookcheck 10/11 | 1 | 53.7 | 57.5 |  |
 | Rockstar no X / Axios Miami 09/11 | 1 | 53.3 | 57.4 |  |
-| GTA BOOM 27/11 (técnico Modyfikator89 no X) | 1 | 53.3 | 57.4 |  |
+| GTA BOOM 27/11 (técnico Modyfikator89 no X) | 1 | 53.2 | 57.4 |  |
 | GTA BOOM 18/11 (StreamsCharts) | 1 | 52.7 | 57.2 |  |
 | GTA BOOM 13/11 + comunicados DE-CIX/Virgin Media O2 | 1 | 52.5 | 57.1 |  |
 | GTA BOOM 21/11 (ICI Paris Île-de-France) | 1 | 52.0 | 57.0 |  |
@@ -345,7 +345,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | 2026-11-19 | [Df7_gJ4BX79](https://www.instagram.com/reel/Df7_gJ4BX79/) | corte | bastidores | revelacao | 1699 | 25.1% | 52% | 60 | 0 | 2 | 1 | 79.1 (h72) |
 | 2026-11-22 | [DgEDP_EByh3](https://www.instagram.com/reel/DgEDP_EByh3/) | corte | noticia/polemica | bônus de pré-venda virou DLC paga de US$ 4,99 um dia depois do lançamento | 3516 | 25% | 51% | 96 | 4 | 9 | 1 | 77.5 (h72) |
 | 2026-11-24 | [DgI3lu4sRpK](https://www.instagram.com/reel/DgI3lu4sRpK/) | corte | NPC imortal do sniper (easter egg de terror) | GTA 6 tem um NPC que não morre e caça você pela mira do sniper | 1823 | 34.5% | 58% | 75 | 0 | 11 | 9 | 77.5 (h72) |
-| 2026-11-25 | [DgKzPrmq6e1](https://www.instagram.com/reel/DgKzPrmq6e1/) | corte | modelo real da capa (bastidores da arte) | a mina da capa de GTA 6 é de verdade | 1329 | 25.8% | 53% | 45 | 0 | 9 | 1 | 77.0 (h24) |
+| 2026-11-25 | [DgKzPrmq6e1](https://www.instagram.com/reel/DgKzPrmq6e1/) | corte | modelo real da capa (bastidores da arte) | a mina da capa de GTA 6 é de verdade | 1329 | 25.8% | 53% | 45 | 0 | 9 | 1 | 77.0 (h72) |
 | 2026-11-25 | [DgLw_9dxiBB](https://www.instagram.com/reel/DgLw_9dxiBB/) | corte | podcast Final Act: destino de Michael, Franklin e Trevor | GTA 6 finalmente contou o que aconteceu com Michael, Franklin e Trevor | 2974 | 33.3% | 54% | 109 | 0 | 18 | 4 | 76.9 (h24) |
 | 2026-11-21 | [DgBeNkupg-G](https://www.instagram.com/reel/DgBeNkupg-G/) | corte | curiosidade/numeros | numero gigante (8 horas) + comparação com Fortnite | 1884 | 31.4% | 50% | 90 | 1 | 2 | 2 | 76.6 (h72) |
 | 2026-11-26 | [DgNYWwIN7DD](https://www.instagram.com/reel/DgNYWwIN7DD/) | corte | recursos cortados de GTA 6 | revelacao | 1681 | 29.9% | 48% | 48 | 3 | 3 | 8 | 76.6 (h24) |
@@ -354,7 +354,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | 2026-11-13 | [Dfs-fCfBUbU](https://www.instagram.com/reel/Dfs-fCfBUbU/) | corte | curiosidade/marketing | revelacao | 1873 | 29.9% | 46% | 110 | 3 | 8 | 22 | 76.0 (h72) |
 | 2026-10-26 | [De-OrZegc5E](https://www.instagram.com/reel/De-OrZegc5E/) | corte | noticia/review | noticia | 1316 | 35.9% | 60% | 60 | 0 | 2 | 10 | 75.2 (h72) |
 | 2026-10-17 | [DemXZASj3oQ](https://www.instagram.com/reel/DemXZASj3oQ/) | corte | bastidores | noticia | 1463 | 31.3% | 48% | 52 | 0 | 2 | 1 | 74.7 (h72) |
-| 2026-11-27 | [DgQl8dit7AR](https://www.instagram.com/reel/DgQl8dit7AR/) | corte | briga de casal: ex ligou pra polícia por GTA 6 na conta Xbox | polemica | 1702 | 30.3% | 52% | 51 | 1 | 3 | 0 | 74.6 (provisória) |
+| 2026-11-27 | [DgQl8dit7AR](https://www.instagram.com/reel/DgQl8dit7AR/) | corte | briga de casal: ex ligou pra polícia por GTA 6 na conta Xbox | polemica | 1704 | 30.3% | 52% | 51 | 1 | 3 | 0 | 74.6 (provisória) |
 | 2026-11-24 | [DgJMhdxtde0](https://www.instagram.com/reel/DgJMhdxtde0/) | corte | Igor Sarzynski, diretor criativo de Cyberpunk 2 (Project Orion, CD Projekt Red), postou no Bluesky que GTA 6 deu 'depressão de dev de mundo aberto', chamou o jogo de 'provavelmente a maior conquista artística da história' (escala, densidade, coerência, cuidado) e brincou 'Cyberpunk 2 está cancelado, vou varrer folhas no quintal'; depois disse que o time faz algo com sabor próprio; o jogo segue em produção (GTA BOOM 23/11) | O diretor de Cyberpunk 2 viu GTA 6 e disse que o jogo dele foi cancelado | 1746 | 30.7% | 41% | 59 | 0 | 5 | 4 | 74.5 (h72) |
 | 2026-10-17 | [DenAhZZCOCA](https://www.instagram.com/reel/DenAhZZCOCA/) | corte | premiacao | enquete | 1871 | 36.9% | 44% | 49 | 0 | 3 | 15 | 73.2 (h72) |
 | 2026-11-21 | [DgAgKmetW2K](https://www.instagram.com/reel/DgAgKmetW2K/) | corte | personagens/polemica | meme famoso entrou no jogo | 1977 | 26.2% | 50% | 59 | 0 | 2 | 0 | 73.0 (h72) |
@@ -362,7 +362,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | 2026-11-19 | [Df7W5eqzSR5](https://www.instagram.com/reel/Df7W5eqzSR5/) | corte | polemica | pergunta | 1338 | 34.7% | 47% | 45 | 1 | 3 | 1 | 72.5 (h72) |
 | 2026-11-05 | [DfYRV6llI_F](https://www.instagram.com/reel/DfYRV6llI_F/) | corte | horário de lançamento: meia-noite local, Nova Zelândia 16 h antes do Brasil | tem gente que vai jogar 16 horas antes de você | 1485 | 32.1% | 39% | 48 | 0 | 7 | 5 | 72.3 (h72) |
 | 2026-11-18 | [Df4yyzdODQR](https://www.instagram.com/reel/Df4yyzdODQR/) | corte | notas/reviews: 99 no Metacritic | GTA 6 acabou de tirar 99 no Metacritic | 1477 | 31.2% | 38% | 94 | 2 | 4 | 16 | 72.3 (h72) |
-| 2026-11-27 | [DgP83-JyVPK](https://www.instagram.com/reel/DgP83-JyVPK/) | corte | famoso jogando GTA 6 | curiosidade | 1324 | 39% | 51% | 72 | 0 | 4 | 1 | 71.8 (provisória) |
+| 2026-11-27 | [DgP83-JyVPK](https://www.instagram.com/reel/DgP83-JyVPK/) | corte | famoso jogando GTA 6 | curiosidade | 1325 | 39% | 50% | 72 | 0 | 4 | 1 | 71.8 (h24) |
 | 2026-11-02 | [DfQjmtGlDM_](https://www.instagram.com/reel/DfQjmtGlDM_/) | corte | profecia viral: internet acaba 2 dias antes de GTA 6 | um brasileiro jurou que a internet vai acabar dois dias antes do GTA 6 | 1521 | 24% | 41% | 37 | 0 | 3 | 2 | 71.6 (h72) |
 | 2026-10-28 | [DfCwKjElOi0](https://www.instagram.com/reel/DfCwKjElOi0/) | corte | noticia/vazamentos | revelacao | 1484 | 36.8% | 41% | 48 | 0 | 3 | 5 | 71.1 (h72) |
 | 2026-11-01 | [DfN-d34Eow-](https://www.instagram.com/reel/DfN-d34Eow-/) | corte | GTA 6 pode perder o GOTY no The Game Awards pelo calendário | GTA 6 pode perder o Jogo do Ano | 1268 | 35.6% | 45% | 51 | 0 | 1 | 0 | 71.1 (h24) |
@@ -441,7 +441,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | 2026-11-04 | [DfUvNfAEewa](https://www.instagram.com/reel/DfUvNfAEewa/) | corte | vendas/numeros: 7,7 mi de reservas e US$ 751 mi (Sensor Tower 03/11) | numero_choque | 443 | 38.6% | 30% | 14 | 0 | 0 | 0 | 55.3 (h72) |
 | 2026-11-10 | [DfkMqqny8gW](https://www.instagram.com/reel/DfkMqqny8gW/) | corte | Take-Two confirma GTA 6 pronto (desenvolvimento acabou) + pré-download começou (209,8 GB no PS5) | GTA 6 tá pronto e o desenvolvimento acabou | 157 | 42.6% | 35% | 5 | 0 | 0 | 0 | 53.7 (h72) |
 | 2026-11-09 | [DfiSpullC2Y](https://www.instagram.com/reel/DfiSpullC2Y/) | corte | evento oficial: festival de música do GTA 6 em Miami | pergunta | 172 | 50.6% | 20% | 8 | 0 | 1 | 0 | 53.3 (h72) |
-| 2026-11-27 | [DgQ6gowA28w](https://www.instagram.com/reel/DgQ6gowA28w/) | corte | GTA 6 derrubando console velho (superaquecimento) | alerta/utilidade | 1781 | 35.5% | 36% | 23 | 1 | 1 | 0 | 53.3 (provisória) |
+| 2026-11-27 | [DgQ6gowA28w](https://www.instagram.com/reel/DgQ6gowA28w/) | corte | GTA 6 derrubando console velho (superaquecimento) | alerta/utilidade | 1786 | 35.5% | 36% | 23 | 1 | 1 | 0 | 53.2 (provisória) |
 | 2026-11-19 | [Df8UCeohVPh](https://www.instagram.com/reel/Df8UCeohVPh/) | corte | vendas/numeros | recorde | 310 | 32.1% | 31% | 5 | 0 | 1 | 0 | 52.7 (h72) |
 | 2026-11-14 | [DfuettnReuI](https://www.instagram.com/reel/DfuettnReuI/) | corte | noticia/recorde | revelacao | 147 | 33.1% | 31% | 4 | 0 | 0 | 0 | 52.5 (h72) |
 | 2026-11-22 | [DgDFn3Buuca](https://www.instagram.com/reel/DgDFn3Buuca/) | corte | curiosidade/comunidade | idosos de asilo francês largaram o Scrabble pra jogar GTA 6 | 485 | 48.2% | 25% | 13 | 0 | 1 | 0 | 52.0 (h72) |
@@ -478,3 +478,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | 2026-10-11 | [DeXjx6Djoxl](https://www.instagram.com/reel/DeXjx6Djoxl/) | painel | console_tecnico | alerta | 150 | 54.3% | 28% | 1 | 0 | 0 | 0 | 29.0 (h24) |
 | 2026-10-25 | [De7oXfrik3d](https://www.instagram.com/reel/De7oXfrik3d/) | corte | marketing/bastidores | revelacao | 134 | 54.3% | 15% | 1 | 0 | 0 | 0 | 26.1 (h24) |
 | 2026-11-17 | [Df3LR72Aqvw](https://www.instagram.com/reel/Df3LR72Aqvw/) | corte | criadores/streamers | Arthur Morgan vai jogar GTA 6 | 118 | 64.2% | 15% | 0 | 0 | 0 | 0 | 17.1 (h72) |
+
+## Recentes (menos de 12 h, ainda sem nota)
+
+- [DgSh5y1IeBZ](https://www.instagram.com/reel/DgSh5y1IeBZ/): 5.8 h no ar, 663 views, 31.5% pularam, 32% assistido, 24 curtidas

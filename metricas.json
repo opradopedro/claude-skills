@@ -5192,8 +5192,8 @@
    "avgWatchedPct": 58.04,
    "skipRate": 34.5,
    "durationSeconds": 37,
-   "coletado": "2026-11-28T14:52Z",
-   "horas": 89.9
+   "coletado": "2026-11-28T20:51Z",
+   "horas": 95.9
   },
   "h24": {
    "playCount": 1812,
@@ -5235,8 +5235,8 @@
    "avgWatchedPct": 41.09,
    "skipRate": 30.7,
    "durationSeconds": 49,
-   "coletado": "2026-11-28T14:52Z",
-   "horas": 86.8
+   "coletado": "2026-11-28T20:51Z",
+   "horas": 92.8
   },
   "h24": {
    "playCount": 1745,
@@ -5278,8 +5278,8 @@
    "avgWatchedPct": 52.89,
    "skipRate": 25.8,
    "durationSeconds": 34,
-   "coletado": "2026-11-28T14:52Z",
-   "horas": 71.9
+   "coletado": "2026-11-28T20:51Z",
+   "horas": 77.9
   },
   "h24": {
    "playCount": 1329,
@@ -5293,6 +5293,19 @@
    "durationSeconds": 34,
    "coletado": "2026-11-26T20:52Z",
    "horas": 29.9
+  },
+  "h72": {
+   "playCount": 1329,
+   "likeCount": 45,
+   "commentCount": 0,
+   "shares": 1,
+   "saves": 9,
+   "avgWatchTimeMs": 17983,
+   "avgWatchedPct": 52.89,
+   "skipRate": 25.8,
+   "durationSeconds": 34,
+   "coletado": "2026-11-28T20:51Z",
+   "horas": 77.9
   }
  },
  "DgLcin2SXCF": {
@@ -5308,8 +5321,8 @@
    "avgWatchedPct": 41.09,
    "skipRate": 32.2,
    "durationSeconds": 36,
-   "coletado": "2026-11-28T14:52Z",
-   "horas": 65.9
+   "coletado": "2026-11-28T20:51Z",
+   "horas": 71.9
   },
   "h24": {
    "playCount": 1378,
@@ -5338,8 +5351,8 @@
    "avgWatchedPct": 54.1,
    "skipRate": 33.3,
    "durationSeconds": 41,
-   "coletado": "2026-11-28T14:52Z",
-   "horas": 62.9
+   "coletado": "2026-11-28T20:51Z",
+   "horas": 68.9
   },
   "h24": {
    "playCount": 2974,
@@ -5368,8 +5381,8 @@
    "avgWatchedPct": 48.44,
    "skipRate": 29.9,
    "durationSeconds": 36,
-   "coletado": "2026-11-28T14:52Z",
-   "horas": 47.8
+   "coletado": "2026-11-28T20:51Z",
+   "horas": 53.8
   },
   "h24": {
    "playCount": 1681,
@@ -5398,8 +5411,8 @@
    "avgWatchedPct": 35.31,
    "skipRate": 31,
    "durationSeconds": 34,
-   "coletado": "2026-11-28T14:52Z",
-   "horas": 41.9
+   "coletado": "2026-11-28T20:51Z",
+   "horas": 47.9
   },
   "h24": {
    "playCount": 1310,
@@ -5428,8 +5441,8 @@
    "avgWatchedPct": 37.57,
    "skipRate": 38.5,
    "durationSeconds": 32,
-   "coletado": "2026-11-28T14:52Z",
-   "horas": 38.9
+   "coletado": "2026-11-28T20:51Z",
+   "horas": 44.9
   },
   "h24": {
    "playCount": 698,
@@ -5449,51 +5462,81 @@
   "publicado": "2026-11-27T15:00:25.000Z",
   "legenda": "",
   "atual": {
-   "playCount": 1324,
+   "playCount": 1325,
    "likeCount": 72,
    "commentCount": 0,
    "shares": 1,
    "saves": 4,
-   "avgWatchTimeMs": 17685,
-   "avgWatchedPct": 50.53,
+   "avgWatchTimeMs": 17670,
+   "avgWatchedPct": 50.49,
    "skipRate": 39,
    "durationSeconds": 35,
-   "coletado": "2026-11-28T14:52Z",
-   "horas": 23.9
+   "coletado": "2026-11-28T20:51Z",
+   "horas": 29.9
+  },
+  "h24": {
+   "playCount": 1325,
+   "likeCount": 72,
+   "commentCount": 0,
+   "shares": 1,
+   "saves": 4,
+   "avgWatchTimeMs": 17670,
+   "avgWatchedPct": 50.49,
+   "skipRate": 39,
+   "durationSeconds": 35,
+   "coletado": "2026-11-28T20:51Z",
+   "horas": 29.9
   }
  },
  "DgQl8dit7AR": {
   "publicado": "2026-11-27T20:59:09.000Z",
   "legenda": "",
   "atual": {
-   "playCount": 1702,
+   "playCount": 1704,
    "likeCount": 51,
    "commentCount": 1,
    "shares": 0,
    "saves": 3,
-   "avgWatchTimeMs": 18591,
-   "avgWatchedPct": 51.64,
+   "avgWatchTimeMs": 18583,
+   "avgWatchedPct": 51.62,
    "skipRate": 30.3,
    "durationSeconds": 36,
-   "coletado": "2026-11-28T14:52Z",
-   "horas": 17.9
+   "coletado": "2026-11-28T20:51Z",
+   "horas": 23.9
   }
  },
  "DgQ6gowA28w": {
   "publicado": "2026-11-27T23:58:50.000Z",
   "legenda": "",
   "atual": {
-   "playCount": 1781,
+   "playCount": 1786,
    "likeCount": 23,
    "commentCount": 1,
    "shares": 0,
    "saves": 1,
-   "avgWatchTimeMs": 13545,
-   "avgWatchedPct": 35.64,
+   "avgWatchTimeMs": 13547,
+   "avgWatchedPct": 35.65,
    "skipRate": 35.5,
    "durationSeconds": 38,
-   "coletado": "2026-11-28T14:52Z",
-   "horas": 14.9
+   "coletado": "2026-11-28T20:51Z",
+   "horas": 20.9
+  }
+ },
+ "DgSh5y1IeBZ": {
+  "publicado": "2026-11-28T15:02:34.000Z",
+  "legenda": "GTA 6 tem uma ARMA SECRETA escondida num motel 😳🔫 é o easter egg de Scarface… ma",
+  "atual": {
+   "playCount": 663,
+   "likeCount": 24,
+   "commentCount": 0,
+   "shares": 6,
+   "saves": 22,
+   "avgWatchTimeMs": 12351,
+   "avgWatchedPct": 32.5,
+   "skipRate": 31.5,
+   "durationSeconds": 38,
+   "coletado": "2026-11-28T20:51Z",
+   "horas": 5.8
   }
  }
 }
