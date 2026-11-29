@@ -5318,11 +5318,11 @@
    "shares": 1,
    "saves": 1,
    "avgWatchTimeMs": 14794,
-   "avgWatchedPct": 41.09444444444444,
+   "avgWatchedPct": 41.09,
    "skipRate": 32.2,
    "durationSeconds": 36,
-   "coletado": "2026-11-29T14:51Z",
-   "horas": 89.9
+   "coletado": "2026-11-29T20:51Z",
+   "horas": 95.9
   },
   "h24": {
    "playCount": 1378,
@@ -5361,11 +5361,11 @@
    "shares": 4,
    "saves": 18,
    "avgWatchTimeMs": 22167,
-   "avgWatchedPct": 54.06585365853659,
+   "avgWatchedPct": 54.07,
    "skipRate": 33.3,
    "durationSeconds": 41,
-   "coletado": "2026-11-29T14:51Z",
-   "horas": 86.9
+   "coletado": "2026-11-29T20:51Z",
+   "horas": 92.9
   },
   "h24": {
    "playCount": 2974,
@@ -5404,11 +5404,11 @@
    "shares": 8,
    "saves": 3,
    "avgWatchTimeMs": 17426,
-   "avgWatchedPct": 48.40555555555556,
+   "avgWatchedPct": 48.41,
    "skipRate": 30,
    "durationSeconds": 36,
-   "coletado": "2026-11-29T14:51Z",
-   "horas": 71.8
+   "coletado": "2026-11-29T20:51Z",
+   "horas": 77.8
   },
   "h24": {
    "playCount": 1681,
@@ -5422,6 +5422,19 @@
    "durationSeconds": 36,
    "coletado": "2026-11-27T20:52Z",
    "horas": 29.8
+  },
+  "h72": {
+   "playCount": 1682,
+   "likeCount": 48,
+   "commentCount": 3,
+   "shares": 8,
+   "saves": 3,
+   "avgWatchTimeMs": 17426,
+   "avgWatchedPct": 48.41,
+   "skipRate": 30,
+   "durationSeconds": 36,
+   "coletado": "2026-11-29T20:51Z",
+   "horas": 77.8
   }
  },
  "DgOBJs-ivSM": {
@@ -5434,11 +5447,11 @@
    "shares": 11,
    "saves": 11,
    "avgWatchTimeMs": 12005,
-   "avgWatchedPct": 35.30882352941177,
+   "avgWatchedPct": 35.31,
    "skipRate": 31,
    "durationSeconds": 34,
-   "coletado": "2026-11-29T14:51Z",
-   "horas": 65.9
+   "coletado": "2026-11-29T20:51Z",
+   "horas": 71.9
   },
   "h24": {
    "playCount": 1310,
@@ -5464,11 +5477,11 @@
    "shares": 0,
    "saves": 2,
    "avgWatchTimeMs": 12024,
-   "avgWatchedPct": 37.575,
+   "avgWatchedPct": 37.57,
    "skipRate": 38.5,
    "durationSeconds": 32,
-   "coletado": "2026-11-29T14:51Z",
-   "horas": 62.9
+   "coletado": "2026-11-29T20:51Z",
+   "horas": 68.9
   },
   "h24": {
    "playCount": 698,
@@ -5494,11 +5507,11 @@
    "shares": 1,
    "saves": 4,
    "avgWatchTimeMs": 17657,
-   "avgWatchedPct": 50.448571428571434,
+   "avgWatchedPct": 50.45,
    "skipRate": 39.1,
    "durationSeconds": 35,
-   "coletado": "2026-11-29T14:51Z",
-   "horas": 47.9
+   "coletado": "2026-11-29T20:51Z",
+   "horas": 53.9
   },
   "h24": {
    "playCount": 1325,
@@ -5524,11 +5537,11 @@
    "shares": 0,
    "saves": 3,
    "avgWatchTimeMs": 18582,
-   "avgWatchedPct": 51.61666666666667,
+   "avgWatchedPct": 51.62,
    "skipRate": 30.3,
    "durationSeconds": 36,
-   "coletado": "2026-11-29T14:51Z",
-   "horas": 41.9
+   "coletado": "2026-11-29T20:51Z",
+   "horas": 47.9
   },
   "h24": {
    "playCount": 1706,
@@ -5548,17 +5561,17 @@
   "publicado": "2026-11-27T23:58:50.000Z",
   "legenda": "",
   "atual": {
-   "playCount": 1791,
+   "playCount": 1792,
    "likeCount": 23,
    "commentCount": 1,
    "shares": 0,
    "saves": 1,
-   "avgWatchTimeMs": 13559,
-   "avgWatchedPct": 35.68157894736842,
-   "skipRate": 35.4,
+   "avgWatchTimeMs": 13574,
+   "avgWatchedPct": 35.72,
+   "skipRate": 35.5,
    "durationSeconds": 38,
-   "coletado": "2026-11-29T14:51Z",
-   "horas": 38.9
+   "coletado": "2026-11-29T20:51Z",
+   "horas": 44.9
   },
   "h24": {
    "playCount": 1791,
@@ -5578,51 +5591,81 @@
   "publicado": "2026-11-28T15:02:34.000Z",
   "legenda": "GTA 6 tem uma ARMA SECRETA escondida num motel 😳🔫 é o easter egg de Scarface… ma",
   "atual": {
-   "playCount": 1377,
+   "playCount": 1378,
    "likeCount": 65,
    "commentCount": 0,
    "shares": 16,
    "saves": 61,
-   "avgWatchTimeMs": 12752,
-   "avgWatchedPct": 33.5578947368421,
-   "skipRate": 33.7,
+   "avgWatchTimeMs": 12733,
+   "avgWatchedPct": 33.51,
+   "skipRate": 33.8,
    "durationSeconds": 38,
-   "coletado": "2026-11-29T14:51Z",
-   "horas": 23.8
+   "coletado": "2026-11-29T20:51Z",
+   "horas": 29.8
+  },
+  "h24": {
+   "playCount": 1378,
+   "likeCount": 65,
+   "commentCount": 0,
+   "shares": 16,
+   "saves": 61,
+   "avgWatchTimeMs": 12733,
+   "avgWatchedPct": 33.51,
+   "skipRate": 33.8,
+   "durationSeconds": 38,
+   "coletado": "2026-11-29T20:51Z",
+   "horas": 29.8
   }
  },
  "DgTLFNHAD2L": {
   "publicado": "2026-11-28T21:02:06.000Z",
   "legenda": "",
   "atual": {
-   "playCount": 1484,
+   "playCount": 1503,
    "likeCount": 51,
    "commentCount": 0,
    "shares": 4,
    "saves": 5,
-   "avgWatchTimeMs": 18077,
-   "avgWatchedPct": 48.85675675675676,
-   "skipRate": 30.6,
+   "avgWatchTimeMs": 18065,
+   "avgWatchedPct": 48.82,
+   "skipRate": 30.3,
    "durationSeconds": 37,
-   "coletado": "2026-11-29T14:51Z",
-   "horas": 17.8
+   "coletado": "2026-11-29T20:51Z",
+   "horas": 23.8
   }
  },
  "DgTfnO2h7tB": {
   "publicado": "2026-11-29T00:01:29.000Z",
   "legenda": "",
   "atual": {
-   "playCount": 1489,
-   "likeCount": 36,
+   "playCount": 1668,
+   "likeCount": 45,
    "commentCount": 0,
-   "shares": 11,
-   "saves": 27,
-   "avgWatchTimeMs": 9469,
-   "avgWatchedPct": 29.590625,
-   "skipRate": 41,
+   "shares": 14,
+   "saves": 36,
+   "avgWatchTimeMs": 9546,
+   "avgWatchedPct": 29.83,
+   "skipRate": 41.1,
    "durationSeconds": 32,
-   "coletado": "2026-11-29T14:51Z",
-   "horas": 14.8
+   "coletado": "2026-11-29T20:51Z",
+   "horas": 20.8
+  }
+ },
+ "DgVGY1dTEro": {
+  "publicado": "2026-11-29T14:59:52.000Z",
+  "legenda": "A casa do Jason de GTA 6 tá À VENDA na vida real?",
+  "atual": {
+   "playCount": 1793,
+   "likeCount": 54,
+   "commentCount": 0,
+   "shares": 0,
+   "saves": 6,
+   "avgWatchTimeMs": 14450,
+   "avgWatchedPct": 49.83,
+   "skipRate": 28.8,
+   "durationSeconds": 29,
+   "coletado": "2026-11-29T20:51Z",
+   "horas": 5.9
   }
  }
 }
