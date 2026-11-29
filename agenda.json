@@ -2931,14 +2931,23 @@
     {
       "data": "2026-11-28",
       "hora": "21:00",
-      "status": "pendente",
+      "status": "postado",
       "pasta": "producao/2026-11-28_2100",
       "arquivo": "radar_v140_gta6_palhaco_elevador.mp4",
       "formato": "corte",
       "tema": "Easter egg do palhaço assassino em GTA 6: prédio Haymarket (Portside Lane, oeste de Ocean Beach), porta de vidro, virar à esquerda no saguão, elevador ao lado do banco de madeira, com balões dentro; escolher Roof e ficar dentro; susto, balões estouram, porta abre; fazer antes da pegadinha do helicóptero no Big House Storage dá fala extra (GTA BOOM 27/11, guia com prints)",
       "capa": "Palhaço no elevador",
       "capa_t": 0.8,
-      "roteiro": "Mano, GTA 6 tem um easter egg de palhaço assassino escondido num elevador. Vai até o prédio Haymarket, no oeste de Ocean Beach. Entra pela porta de vidro e vira à esquerda no saguão. Chama o elevador do lado do banco de madeira. Se tiver balão dentro, é esse. Escolhe o terraço e não sai de jeito nenhum. No caminho vem o susto, os balões estouram e só aí a porta abre. Dica: faz isso antes da pegadinha do helicóptero no Big House Storage, que aí rola fala extra. Você teria coragem? Manda pra quem vai jogar GTA 6 com você e segue o Radar."
+      "roteiro": "Mano, GTA 6 tem um easter egg de palhaço assassino escondido num elevador. Vai até o prédio Haymarket, no oeste de Ocean Beach. Entra pela porta de vidro e vira à esquerda no saguão. Chama o elevador do lado do banco de madeira. Se tiver balão dentro, é esse. Escolhe o terraço e não sai de jeito nenhum. No caminho vem o susto, os balões estouram e só aí a porta abre. Dica: faz isso antes da pegadinha do helicóptero no Big House Storage, que aí rola fala extra. Você teria coragem? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
+      "link": "https://www.instagram.com/reel/DgTfnO2h7tB/",
+      "capa_embutida": true,
+      "legenda": "GTA 6 tem um PALHAÇO ASSASSINO escondido num elevador 🤡🎈 é easter egg de susto… manda pra quem vai jogar com você 🎮\n\n🏢 Vai até o prédio Haymarket, no oeste de Ocean Beach, e entra pela porta de vidro.\n⬅️ Vira à esquerda no saguão e chama o elevador do lado do banco de madeira.\n🎈 Se tiver balão dentro, é esse: escolhe o terraço e não sai.\n😱 No caminho vem o susto, os balões estouram e só aí a porta abre.\n🚁 Dica: faz antes da pegadinha do helicóptero no Big House Storage, que rola fala extra.\n\nVocê teria coragem de subir? 👇\n\nFonte: GTA BOOM (guia com prints do jogo)\n\n#gta6 #gtavi #easteregg #gta6brasil #rockstargames",
+      "ficha": {
+        "formato": "corte",
+        "tema": "easter egg do palhaço assassino no elevador do Haymarket",
+        "gancho": "GTA 6 tem um easter egg de palhaço assassino escondido num elevador",
+        "origem": "GTA BOOM 27/11"
+      }
     }
   ]
 }
