@@ -5235,8 +5235,8 @@
    "avgWatchedPct": 41.09,
    "skipRate": 30.7,
    "durationSeconds": 49,
-   "coletado": "2026-11-28T20:51Z",
-   "horas": 92.8
+   "coletado": "2026-11-28T23:53Z",
+   "horas": 95.9
   },
   "h24": {
    "playCount": 1745,
@@ -5278,8 +5278,8 @@
    "avgWatchedPct": 52.89,
    "skipRate": 25.8,
    "durationSeconds": 34,
-   "coletado": "2026-11-28T20:51Z",
-   "horas": 77.9
+   "coletado": "2026-11-28T23:53Z",
+   "horas": 80.9
   },
   "h24": {
    "playCount": 1329,
@@ -5321,8 +5321,8 @@
    "avgWatchedPct": 41.09,
    "skipRate": 32.2,
    "durationSeconds": 36,
-   "coletado": "2026-11-28T20:51Z",
-   "horas": 71.9
+   "coletado": "2026-11-28T23:53Z",
+   "horas": 74.9
   },
   "h24": {
    "playCount": 1378,
@@ -5336,23 +5336,36 @@
    "durationSeconds": 36,
    "coletado": "2026-11-26T23:51Z",
    "horas": 26.9
+  },
+  "h72": {
+   "playCount": 1380,
+   "likeCount": 17,
+   "commentCount": 2,
+   "shares": 1,
+   "saves": 1,
+   "avgWatchTimeMs": 14794,
+   "avgWatchedPct": 41.09,
+   "skipRate": 32.2,
+   "durationSeconds": 36,
+   "coletado": "2026-11-28T23:53Z",
+   "horas": 74.9
   }
  },
  "DgLw_9dxiBB": {
   "publicado": "2026-11-25T23:59:29.000Z",
   "legenda": "GTA 6 contou o que aconteceu com Michael, Franklin e Trevor",
   "atual": {
-   "playCount": 2978,
+   "playCount": 2980,
    "likeCount": 110,
    "commentCount": 0,
    "shares": 4,
    "saves": 18,
-   "avgWatchTimeMs": 22181,
-   "avgWatchedPct": 54.1,
+   "avgWatchTimeMs": 22167,
+   "avgWatchedPct": 54.07,
    "skipRate": 33.3,
    "durationSeconds": 41,
-   "coletado": "2026-11-28T20:51Z",
-   "horas": 68.9
+   "coletado": "2026-11-28T23:53Z",
+   "horas": 71.9
   },
   "h24": {
    "playCount": 2974,
@@ -5381,8 +5394,8 @@
    "avgWatchedPct": 48.44,
    "skipRate": 29.9,
    "durationSeconds": 36,
-   "coletado": "2026-11-28T20:51Z",
-   "horas": 53.8
+   "coletado": "2026-11-28T23:53Z",
+   "horas": 56.8
   },
   "h24": {
    "playCount": 1681,
@@ -5411,8 +5424,8 @@
    "avgWatchedPct": 35.31,
    "skipRate": 31,
    "durationSeconds": 34,
-   "coletado": "2026-11-28T20:51Z",
-   "horas": 47.9
+   "coletado": "2026-11-28T23:53Z",
+   "horas": 50.9
   },
   "h24": {
    "playCount": 1310,
@@ -5441,8 +5454,8 @@
    "avgWatchedPct": 37.57,
    "skipRate": 38.5,
    "durationSeconds": 32,
-   "coletado": "2026-11-28T20:51Z",
-   "horas": 44.9
+   "coletado": "2026-11-28T23:53Z",
+   "horas": 47.9
   },
   "h24": {
    "playCount": 698,
@@ -5462,17 +5475,17 @@
   "publicado": "2026-11-27T15:00:25.000Z",
   "legenda": "",
   "atual": {
-   "playCount": 1325,
+   "playCount": 1326,
    "likeCount": 72,
    "commentCount": 0,
    "shares": 1,
    "saves": 4,
-   "avgWatchTimeMs": 17670,
-   "avgWatchedPct": 50.49,
-   "skipRate": 39,
+   "avgWatchTimeMs": 17657,
+   "avgWatchedPct": 50.45,
+   "skipRate": 39.1,
    "durationSeconds": 35,
-   "coletado": "2026-11-28T20:51Z",
-   "horas": 29.9
+   "coletado": "2026-11-28T23:53Z",
+   "horas": 32.9
   },
   "h24": {
    "playCount": 1325,
@@ -5492,51 +5505,81 @@
   "publicado": "2026-11-27T20:59:09.000Z",
   "legenda": "",
   "atual": {
-   "playCount": 1704,
-   "likeCount": 51,
+   "playCount": 1706,
+   "likeCount": 52,
    "commentCount": 1,
    "shares": 0,
    "saves": 3,
-   "avgWatchTimeMs": 18583,
+   "avgWatchTimeMs": 18582,
    "avgWatchedPct": 51.62,
    "skipRate": 30.3,
    "durationSeconds": 36,
-   "coletado": "2026-11-28T20:51Z",
-   "horas": 23.9
+   "coletado": "2026-11-28T23:53Z",
+   "horas": 26.9
+  },
+  "h24": {
+   "playCount": 1706,
+   "likeCount": 52,
+   "commentCount": 1,
+   "shares": 0,
+   "saves": 3,
+   "avgWatchTimeMs": 18582,
+   "avgWatchedPct": 51.62,
+   "skipRate": 30.3,
+   "durationSeconds": 36,
+   "coletado": "2026-11-28T23:53Z",
+   "horas": 26.9
   }
  },
  "DgQ6gowA28w": {
   "publicado": "2026-11-27T23:58:50.000Z",
   "legenda": "",
   "atual": {
-   "playCount": 1786,
+   "playCount": 1791,
    "likeCount": 23,
    "commentCount": 1,
    "shares": 0,
    "saves": 1,
    "avgWatchTimeMs": 13547,
    "avgWatchedPct": 35.65,
-   "skipRate": 35.5,
+   "skipRate": 35.4,
    "durationSeconds": 38,
-   "coletado": "2026-11-28T20:51Z",
-   "horas": 20.9
+   "coletado": "2026-11-28T23:53Z",
+   "horas": 23.9
   }
  },
  "DgSh5y1IeBZ": {
   "publicado": "2026-11-28T15:02:34.000Z",
   "legenda": "GTA 6 tem uma ARMA SECRETA escondida num motel 😳🔫 é o easter egg de Scarface… ma",
   "atual": {
-   "playCount": 663,
-   "likeCount": 24,
+   "playCount": 1327,
+   "likeCount": 62,
    "commentCount": 0,
-   "shares": 6,
-   "saves": 22,
-   "avgWatchTimeMs": 12351,
-   "avgWatchedPct": 32.5,
-   "skipRate": 31.5,
+   "shares": 16,
+   "saves": 59,
+   "avgWatchTimeMs": 12782,
+   "avgWatchedPct": 33.64,
+   "skipRate": 33.4,
    "durationSeconds": 38,
-   "coletado": "2026-11-28T20:51Z",
-   "horas": 5.8
+   "coletado": "2026-11-28T23:53Z",
+   "horas": 8.9
+  }
+ },
+ "DgTLFNHAD2L": {
+  "publicado": "2026-11-28T21:02:06.000Z",
+  "legenda": "",
+  "atual": {
+   "playCount": 1402,
+   "likeCount": 48,
+   "commentCount": 0,
+   "shares": 0,
+   "saves": 5,
+   "avgWatchTimeMs": 17995,
+   "avgWatchedPct": 48.64,
+   "skipRate": 31,
+   "durationSeconds": 37,
+   "coletado": "2026-11-28T23:53Z",
+   "horas": 2.9
   }
  }
 }

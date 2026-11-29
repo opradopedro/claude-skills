@@ -1,6 +1,6 @@
 # O que está funcionando no @radar.gta6br
 
-Atualizado em 28/11/2026 17:51 (Brasília) com 136 Reels com nota. Média geral: 59.4/100.
+Atualizado em 28/11/2026 20:53 (Brasília) com 136 Reels com nota. Média geral: 59.5/100.
 Gerado por `pipeline/aprendizado.py relatorio`; não editar à mão.
 
 Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% alcance.
@@ -10,7 +10,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 
 | Opção | Posts | Média | Ajustada | |
 |---|---|---|---|---|
-| corte | 133 | 60.1 | 60.0 |  |
+| corte | 133 | 60.1 | 60.1 |  |
 | painel | 3 | 32.4 | 43.2 | pausado |
 
 ## Tema
@@ -23,8 +23,8 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | recursos cortados de GTA 6 | 1 | 76.6 | 65.2 |  |
 | combate não letal / jogar GTA 6 sem matar | 1 | 76.5 | 65.1 |  |
 | mecanica/polemica: sem replay de missao | 1 | 76.3 | 65.1 |  |
+| briga de casal: ex ligou pra polícia por GTA 6 na conta Xbox | 1 | 75.0 | 64.6 |  |
 | Igor Sarzynski, diretor criativo de Cyberpunk 2 (Project Orion, CD Projekt Red), postou no Bluesky que GTA 6 deu 'depressão de dev de mundo aberto', chamou o jogo de 'provavelmente a maior conquista artística da história' (escala, densidade, coerência, cuidado) e brincou 'Cyberpunk 2 está cancelado, vou varrer folhas no quintal'; depois disse que o time faz algo com sabor próprio; o jogo segue em produção (GTA BOOM 23/11) | 1 | 74.5 | 64.5 |  |
-| briga de casal: ex ligou pra polícia por GTA 6 na conta Xbox | 1 | 74.6 | 64.5 |  |
 | premiacao | 1 | 73.2 | 64.0 |  |
 | personagens/polemica | 1 | 73.0 | 64.0 |  |
 | personagens/historia | 1 | 72.8 | 63.9 |  |
@@ -48,9 +48,9 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | noticia/mercado | 1 | 68.7 | 62.5 |  |
 | classificação etária 18+ no mundo todo e crítica da USK | 1 | 68.3 | 62.4 |  |
 | Miami-Dade aprova acordo de US$ 3,9 mi com a Rockstar (luzes no aeroporto, metrô, semáforos) | 1 | 67.8 | 62.2 |  |
+| preco_compra | 2 | 64.5 | 62.0 |  |
 | pré-download oficial dia 10 e 212 GB | 1 | 67.0 | 62.0 |  |
 | polemica/censura | 1 | 67.2 | 62.0 |  |
-| preco_compra | 2 | 64.5 | 61.9 |  |
 | lista/personagens | 1 | 66.0 | 61.6 |  |
 | sistema de nojo e NPCs com memória | 1 | 65.9 | 61.6 |  |
 | possível censura do GTA 6 no Japão (CERO Z sem aviso de sexo/drogas, download menor) | 1 | 65.9 | 61.6 |  |
@@ -95,9 +95,9 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | trailer | 3 | 56.7 | 57.8 |  |
 | noticia/review | 2 | 56.2 | 57.8 |  |
 | Take-Two confirma GTA 6 pronto (desenvolvimento acabou) + pré-download começou (209,8 GB no PS5) | 1 | 53.7 | 57.5 |  |
+| musica/trilha | 2 | 55.2 | 57.4 |  |
 | evento oficial: festival de música do GTA 6 em Miami | 1 | 53.3 | 57.4 |  |
 | GTA 6 derrubando console velho (superaquecimento) | 1 | 53.2 | 57.4 |  |
-| musica/trilha | 2 | 55.2 | 57.3 |  |
 | noticia/recorde | 1 | 52.5 | 57.1 |  |
 | curiosidade/comunidade | 1 | 52.0 | 57.0 |  |
 | gameplay/policia | 1 | 51.4 | 56.8 |  |
@@ -112,14 +112,14 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | Miami Heat vira Vice City em 18/11 (véspera do GTA 6) | 1 | 47.0 | 55.3 |  |
 | Rockstar lançou de surpresa em 23/11 a Deluxe Edition de Grand Theft Auto VI: The Album (Atlantic Records), com 23 faixas novas; Anitta tem a faixa 'Touch & Go'; também Travis Scott (abre com 'Burn This Shit Down'), Offset, Latto, Kodak Black, 21 Savage; com o álbum normal de 20/11 (34 faixas) são 57; só streaming, não destrava nada no jogo; trilha original do Justice em 11/12 (GTA BOOM 23/11) | 1 | 47.1 | 55.3 |  |
 | noticias | 5 | 53.6 | 55.2 |  |
+| console_tecnico | 2 | 48.9 | 54.2 |  |
 | chefe da Take-Two fala de pirataria antes do GTA 6 | 1 | 43.6 | 54.2 |  |
-| console_tecnico | 2 | 48.9 | 54.1 |  |
 | gameplay novo no South Park (cena real) | 1 | 43.3 | 54.1 |  |
 | vendas/numeros | 4 | 51.3 | 54.0 | pausado |
-| gameplay/bastidores | 2 | 48.2 | 53.8 |  |
+| gameplay/bastidores | 2 | 48.2 | 53.9 |  |
 | evento/crossover | 1 | 42.5 | 53.8 |  |
 | GTA 6 x Hollywood (Jogos Vorazes) | 1 | 41.1 | 53.3 |  |
-| marketing | 2 | 46.2 | 52.8 |  |
+| marketing | 2 | 46.2 | 52.9 |  |
 | mito | 1 | 35.0 | 51.3 |  |
 | Premiê da Grécia, Kyriakos Mitsotakis, sugeriu no TikTok (20/11) pedir GTA 6 de Natal aos avós ao divulgar auxílio de 400 euros para 2 mi de aposentados, com logo e música do jogo; GTA 6 é PEGI 18 e o governo quer limitar rede social para menores de 15; PASOK criticou no mesmo dia e o ex-premiê Alexis Tsipras pediu aos avós que não comprem (GTA BOOM 23/11) | 1 | 33.4 | 50.8 |  |
 | marketing/bastidores | 1 | 26.1 | 48.3 |  |
@@ -170,9 +170,9 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | 39 imagens novas hoje | 1 | 60.3 | 59.7 |  |
 | GTA 6 sai em 1 semana e os funcionários da Rockstar tão votando por um sindicato | 1 | 60.3 | 59.7 |  |
 | numero chocante | 6 | 59.7 | 59.6 |  |
+| polemica | 3 | 59.0 | 59.2 |  |
 | GTA 6 vai rodar a 30 FPS até no PS5 Pro | 1 | 58.8 | 59.2 |  |
 | comparacao | 4 | 59.0 | 59.1 |  |
-| polemica | 3 | 58.8 | 59.1 |  |
 | O hacker que vazou GTA 6 pegou sete anos e saiu livre no mesmo dia | 1 | 58.4 | 59.1 |  |
 | a polícia zoou um cara que vai passar o lançamento do GTA 6 na cadeia | 1 | 58.1 | 59.0 |  |
 | GTA 6 tem uma caixa de quase 400 dólares e o jogo nem vem dentro | 1 | 57.5 | 58.8 |  |
@@ -216,8 +216,8 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | GTABase (Rob Nelson, Rockstar North) | 1 | 76.5 | 65.1 |  |
 | GTA BOOM 13/11 + teaser oficial no X | 1 | 76.0 | 65.0 |  |
 | RockstarINTEL 26/10 (NateTheHate) | 1 | 75.2 | 64.7 |  |
+| GTA BOOM 25/11 (TikTok de Ciara Benson) | 1 | 75.0 | 64.6 |  |
 | GamesRadar 16/10 | 1 | 74.7 | 64.5 |  |
-| GTA BOOM 25/11 (TikTok de Ciara Benson) | 1 | 74.6 | 64.5 |  |
 | GTA BOOM 22/11 | 2 | 69.2 | 64.3 |  |
 | Kotaku 15/10 (FAQ do The Game Awards) | 1 | 73.2 | 64.0 |  |
 | GTA BOOM 20/11 (créditos oficiais) | 1 | 73.0 | 64.0 |  |
@@ -317,7 +317,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | YouTube Blog + GTA BOOM 12/11 | 1 | 43.7 | 54.2 |  |
 | VGTimes 30/10; cena do episódio via YouTube QH-XIqBDbwo | 1 | 43.3 | 54.1 |  |
 | Mezha/Gfinity 14/10 | 1 | 42.8 | 53.9 |  |
-| TechRadar (Jason Schreier/Bloomberg) 20/10 | 2 | 48.2 | 53.8 |  |
+| TechRadar (Jason Schreier/Bloomberg) 20/10 | 2 | 48.2 | 53.9 |  |
 | 2K Newsroom via GTA BOOM 16/11 + trailer oficial 2K | 1 | 42.5 | 53.8 |  |
 | autoral | 9 | 52.4 | 53.7 |  |
 | Rockstar (pre-load 12/11) via Khel Now/Shacknews 19/10 | 1 | 42.3 | 53.7 |  |
@@ -353,8 +353,8 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | 2026-11-18 | [Df5bA1CCBAe](https://www.instagram.com/reel/Df5bA1CCBAe/) | corte | mecanica/polemica: sem replay de missao | GTA 6 não deixa você jogar de novo uma missão | 2465 | 32.2% | 50% | 65 | 0 | 3 | 12 | 76.3 (h72) |
 | 2026-11-13 | [Dfs-fCfBUbU](https://www.instagram.com/reel/Dfs-fCfBUbU/) | corte | curiosidade/marketing | revelacao | 1873 | 29.9% | 46% | 110 | 3 | 8 | 22 | 76.0 (h72) |
 | 2026-10-26 | [De-OrZegc5E](https://www.instagram.com/reel/De-OrZegc5E/) | corte | noticia/review | noticia | 1316 | 35.9% | 60% | 60 | 0 | 2 | 10 | 75.2 (h72) |
+| 2026-11-27 | [DgQl8dit7AR](https://www.instagram.com/reel/DgQl8dit7AR/) | corte | briga de casal: ex ligou pra polícia por GTA 6 na conta Xbox | polemica | 1706 | 30.3% | 52% | 52 | 1 | 3 | 0 | 75.0 (h24) |
 | 2026-10-17 | [DemXZASj3oQ](https://www.instagram.com/reel/DemXZASj3oQ/) | corte | bastidores | noticia | 1463 | 31.3% | 48% | 52 | 0 | 2 | 1 | 74.7 (h72) |
-| 2026-11-27 | [DgQl8dit7AR](https://www.instagram.com/reel/DgQl8dit7AR/) | corte | briga de casal: ex ligou pra polícia por GTA 6 na conta Xbox | polemica | 1704 | 30.3% | 52% | 51 | 1 | 3 | 0 | 74.6 (provisória) |
 | 2026-11-24 | [DgJMhdxtde0](https://www.instagram.com/reel/DgJMhdxtde0/) | corte | Igor Sarzynski, diretor criativo de Cyberpunk 2 (Project Orion, CD Projekt Red), postou no Bluesky que GTA 6 deu 'depressão de dev de mundo aberto', chamou o jogo de 'provavelmente a maior conquista artística da história' (escala, densidade, coerência, cuidado) e brincou 'Cyberpunk 2 está cancelado, vou varrer folhas no quintal'; depois disse que o time faz algo com sabor próprio; o jogo segue em produção (GTA BOOM 23/11) | O diretor de Cyberpunk 2 viu GTA 6 e disse que o jogo dele foi cancelado | 1746 | 30.7% | 41% | 59 | 0 | 5 | 4 | 74.5 (h72) |
 | 2026-10-17 | [DenAhZZCOCA](https://www.instagram.com/reel/DenAhZZCOCA/) | corte | premiacao | enquete | 1871 | 36.9% | 44% | 49 | 0 | 3 | 15 | 73.2 (h72) |
 | 2026-11-21 | [DgAgKmetW2K](https://www.instagram.com/reel/DgAgKmetW2K/) | corte | personagens/polemica | meme famoso entrou no jogo | 1977 | 26.2% | 50% | 59 | 0 | 2 | 0 | 73.0 (h72) |
@@ -432,7 +432,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | 2026-10-31 | [DfKcAJ2AvuU](https://www.instagram.com/reel/DfKcAJ2AvuU/) | corte | boate NINE1NINE de verdade em Miami | revelacao | 221 | 41.9% | 33% | 8 | 0 | 0 | 0 | 56.9 (h72) |
 | 2026-11-02 | [DfPqb20ASNX](https://www.instagram.com/reel/DfPqb20ASNX/) | corte | milionário faz a conta: GTA 6 economiza US$ 5 mil | numero chocante | 94 | 34.5% | 38% | 3 | 0 | 0 | 0 | 56.9 (h72) |
 | 2026-10-24 | [De5CXvGlF4f](https://www.instagram.com/reel/De5CXvGlF4f/) | corte | curiosidade/marketing | vida real | 1237 | 41.5% | 31% | 32 | 0 | 1 | 0 | 56.8 (h72) |
-| 2026-11-25 | [DgLcin2SXCF](https://www.instagram.com/reel/DgLcin2SXCF/) | corte | Take-Two (DMCA de 24/11 publicado pelo GitHub) derrubou o Leonida, projeto de recompilação para rodar no Windows a build de Xbox de GTA 6 que vazou (Cyberleek, build 1.0.2.1; .exe saiu 23/11): repositório ItsNotRexed e 2.900+ forks, 3.007 repositórios bloqueados; modders fizeram o jogo abrir no PC até os menus de configuração em poucas horas; Take-Two chamou de obra derivada e disse que o aviso de 'sem arquivos do jogo' era 'intencionalmente enganoso'; Rockstar não anunciou versão de PC (heise 25/11, GamesRadar) | A Take-Two derrubou mais de três mil projetos do GitHub de uma vez só, por causa de GTA 6 | 1378 | 32.3% | 41% | 17 | 2 | 1 | 1 | 56.8 (h24) |
+| 2026-11-25 | [DgLcin2SXCF](https://www.instagram.com/reel/DgLcin2SXCF/) | corte | Take-Two (DMCA de 24/11 publicado pelo GitHub) derrubou o Leonida, projeto de recompilação para rodar no Windows a build de Xbox de GTA 6 que vazou (Cyberleek, build 1.0.2.1; .exe saiu 23/11): repositório ItsNotRexed e 2.900+ forks, 3.007 repositórios bloqueados; modders fizeram o jogo abrir no PC até os menus de configuração em poucas horas; Take-Two chamou de obra derivada e disse que o aviso de 'sem arquivos do jogo' era 'intencionalmente enganoso'; Rockstar não anunciou versão de PC (heise 25/11, GamesRadar) | A Take-Two derrubou mais de três mil projetos do GitHub de uma vez só, por causa de GTA 6 | 1380 | 32.2% | 41% | 17 | 2 | 1 | 1 | 56.8 (h72) |
 | 2026-10-27 | [DfBGKv3IIsZ](https://www.instagram.com/reel/DfBGKv3IIsZ/) | corte | GTA 6 no PC em 6-7 meses segundo Pachter | GTA 6 no PC pode chegar bem mais rápido do que você imagina | 486 | 49% | 23% | 18 | 0 | 2 | 3 | 56.6 (h72) |
 | 2026-10-21 | [DexT2DJDFHW](https://www.instagram.com/reel/DexT2DJDFHW/) | corte | novidade oficial | revelacao | 141 | 46.1% | 26% | 9 | 0 | 1 | 2 | 56.3 (h72) |
 | 2026-11-14 | [DfvcYQBOrqx](https://www.instagram.com/reel/DfvcYQBOrqx/) | corte | gameplay/sistemas | revelacao | 145 | 48.8% | 29% | 7 | 0 | 1 | 0 | 56.1 (h72) |
@@ -441,7 +441,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | 2026-11-04 | [DfUvNfAEewa](https://www.instagram.com/reel/DfUvNfAEewa/) | corte | vendas/numeros: 7,7 mi de reservas e US$ 751 mi (Sensor Tower 03/11) | numero_choque | 443 | 38.6% | 30% | 14 | 0 | 0 | 0 | 55.3 (h72) |
 | 2026-11-10 | [DfkMqqny8gW](https://www.instagram.com/reel/DfkMqqny8gW/) | corte | Take-Two confirma GTA 6 pronto (desenvolvimento acabou) + pré-download começou (209,8 GB no PS5) | GTA 6 tá pronto e o desenvolvimento acabou | 157 | 42.6% | 35% | 5 | 0 | 0 | 0 | 53.7 (h72) |
 | 2026-11-09 | [DfiSpullC2Y](https://www.instagram.com/reel/DfiSpullC2Y/) | corte | evento oficial: festival de música do GTA 6 em Miami | pergunta | 172 | 50.6% | 20% | 8 | 0 | 1 | 0 | 53.3 (h72) |
-| 2026-11-27 | [DgQ6gowA28w](https://www.instagram.com/reel/DgQ6gowA28w/) | corte | GTA 6 derrubando console velho (superaquecimento) | alerta/utilidade | 1786 | 35.5% | 36% | 23 | 1 | 1 | 0 | 53.2 (provisória) |
+| 2026-11-27 | [DgQ6gowA28w](https://www.instagram.com/reel/DgQ6gowA28w/) | corte | GTA 6 derrubando console velho (superaquecimento) | alerta/utilidade | 1791 | 35.4% | 36% | 23 | 1 | 1 | 0 | 53.2 (provisória) |
 | 2026-11-19 | [Df8UCeohVPh](https://www.instagram.com/reel/Df8UCeohVPh/) | corte | vendas/numeros | recorde | 310 | 32.1% | 31% | 5 | 0 | 1 | 0 | 52.7 (h72) |
 | 2026-11-14 | [DfuettnReuI](https://www.instagram.com/reel/DfuettnReuI/) | corte | noticia/recorde | revelacao | 147 | 33.1% | 31% | 4 | 0 | 0 | 0 | 52.5 (h72) |
 | 2026-11-22 | [DgDFn3Buuca](https://www.instagram.com/reel/DgDFn3Buuca/) | corte | curiosidade/comunidade | idosos de asilo francês largaram o Scrabble pra jogar GTA 6 | 485 | 48.2% | 25% | 13 | 0 | 1 | 0 | 52.0 (h72) |
@@ -481,4 +481,5 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 
 ## Recentes (menos de 12 h, ainda sem nota)
 
-- [DgSh5y1IeBZ](https://www.instagram.com/reel/DgSh5y1IeBZ/): 5.8 h no ar, 663 views, 31.5% pularam, 32% assistido, 24 curtidas
+- [DgSh5y1IeBZ](https://www.instagram.com/reel/DgSh5y1IeBZ/): 8.9 h no ar, 1327 views, 33.4% pularam, 34% assistido, 62 curtidas
+- [DgTLFNHAD2L](https://www.instagram.com/reel/DgTLFNHAD2L/): 2.9 h no ar, 1402 views, 31% pularam, 49% assistido, 48 curtidas
