@@ -2952,7 +2952,7 @@
   {
    "data": "2026-11-29",
    "hora": "12:00",
-   "status": "pendente",
+   "status": "postado",
    "pasta": "producao/2026-11-29_1200",
    "arquivo": "radar_v141_gta6_casa_jason_venda.mp4",
    "formato": "corte",
@@ -2967,7 +2967,8 @@
     "tema": "casa do Jason à venda na vida real",
     "gancho": "uma casa de verdade na Flórida tá à venda como se fosse a casa do Jason",
     "origem": "GTA BOOM 26/11"
-   }
+   },
+   "link": "https://www.instagram.com/reel/DgVGY1dTEro/"
   }
  ]
 }
