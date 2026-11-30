@@ -1,0 +1,1030 @@
+{
+ "audio": "voz.mp3",
+ "out": "radar_v144_gta6_patch_chuva.mp4",
+ "font": "../../assets/fonts/Anton.ttf",
+ "handle": "@radar.gta6br",
+ "scenes": [
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_123.mp4",
+   "start": 0.0,
+   "end": 1.692,
+   "layout": "full",
+   "cx": 0.724,
+   "pan": 1,
+   "ss": 1.47
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_330.mp4",
+   "start": 1.692,
+   "end": 3.633,
+   "layout": "full",
+   "pan": -1,
+   "ss": 0.3
+  },
+  {
+   "src": "chuva2.jpg",
+   "start": 3.633,
+   "end": 5.375,
+   "layout": "full"
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_320.mp4",
+   "start": 5.375,
+   "end": 7.717,
+   "layout": "full",
+   "pan": -1,
+   "ss": 0.3
+  },
+  {
+   "src": "chuva1.jpg",
+   "start": 7.717,
+   "end": 10.019,
+   "layout": "full"
+  },
+  {
+   "src": "chuva3.jpg",
+   "start": 10.019,
+   "end": 12.201,
+   "layout": "full"
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_237.mp4",
+   "start": 12.201,
+   "end": 13.622,
+   "layout": "full",
+   "cx": 0.874,
+   "pan": 1,
+   "ss": 1.98
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_300.mp4",
+   "start": 13.622,
+   "end": 15.844,
+   "layout": "full",
+   "pan": -1,
+   "ss": 0.3
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_280.mp4",
+   "start": 15.844,
+   "end": 17.585,
+   "layout": "full",
+   "pan": 1,
+   "ss": 0.3
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_140.mp4",
+   "start": 17.585,
+   "end": 19.707,
+   "layout": "full",
+   "pan": -1,
+   "ss": 0.3
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_089.mp4",
+   "start": 19.707,
+   "end": 21.289,
+   "layout": "full",
+   "cx": 0.902,
+   "pan": 1,
+   "ss": 0.38
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_212.mp4",
+   "start": 21.289,
+   "end": 23.671,
+   "layout": "full",
+   "cx": 0.258,
+   "pan": -1,
+   "ss": 0.59
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_254.mp4",
+   "start": 23.671,
+   "end": 25.672,
+   "layout": "full",
+   "cx": 0.486,
+   "pan": 1,
+   "ss": 0.59
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_200.mp4",
+   "start": 25.672,
+   "end": 27.494,
+   "layout": "full",
+   "cx": 0.619,
+   "pan": -1,
+   "ss": 2.07
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_149.mp4",
+   "start": 27.494,
+   "end": 29.276,
+   "layout": "full",
+   "cx": 0.637,
+   "pan": 1,
+   "ss": 0.87
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_260.mp4",
+   "start": 29.276,
+   "end": 30.997,
+   "layout": "full",
+   "pan": -1,
+   "ss": 0.3
+  },
+  {
+   "src": "chuva2.jpg",
+   "start": 30.997,
+   "end": 32.719,
+   "layout": "full"
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_170.mp4",
+   "start": 32.719,
+   "end": 34.34,
+   "layout": "full",
+   "pan": -1,
+   "ss": 0.3
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_287.mp4",
+   "start": 34.34,
+   "end": 36.304,
+   "layout": "full",
+   "cx": 0.587,
+   "pan": 1,
+   "ss": 0.17
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.03,
+   "end": 0.671,
+   "text": "MANO",
+   "hl": false,
+   "w": [
+    0.03
+   ]
+  },
+  {
+   "start": 0.671,
+   "end": 1.692,
+   "text": "SAIU A SEGUNDA",
+   "hl": false,
+   "w": [
+    0.671,
+    1.071,
+    1.211
+   ]
+  },
+  {
+   "start": 1.692,
+   "end": 3.633,
+   "text": "ATUALIZAÇÃO DE GTA 6",
+   "hl": true,
+   "w": [
+    1.692,
+    2.372,
+    2.492,
+    2.492
+   ]
+  },
+  {
+   "start": 3.633,
+   "end": 4.214,
+   "text": "E A CHUVA",
+   "hl": false,
+   "w": [
+    3.633,
+    3.713,
+    3.833
+   ]
+  },
+  {
+   "start": 4.214,
+   "end": 5.375,
+   "text": "FINALMENTE TÁ DO",
+   "hl": false,
+   "w": [
+    4.214,
+    4.994,
+    5.175
+   ]
+  },
+  {
+   "start": 5.375,
+   "end": 6.516,
+   "text": "JEITO CERTO",
+   "hl": false,
+   "w": [
+    5.375,
+    5.795
+   ]
+  },
+  {
+   "start": 6.516,
+   "end": 7.717,
+   "text": "DEPOIS DO TEMPORAL",
+   "hl": false,
+   "w": [
+    6.516,
+    6.916,
+    7.036
+   ]
+  },
+  {
+   "start": 7.717,
+   "end": 8.377,
+   "text": "A RUA FICA",
+   "hl": false,
+   "w": [
+    7.717,
+    7.837,
+    8.117
+   ]
+  },
+  {
+   "start": 8.377,
+   "end": 10.019,
+   "text": "MOLHADA DE VERDADE",
+   "hl": false,
+   "w": [
+    8.377,
+    8.938,
+    9.118
+   ]
+  },
+  {
+   "start": 10.019,
+   "end": 10.92,
+   "text": "COM POÇA E",
+   "hl": false,
+   "w": [
+    10.019,
+    10.259,
+    10.819
+   ]
+  },
+  {
+   "start": 10.92,
+   "end": 12.201,
+   "text": "REFLEXO NO ASFALTO",
+   "hl": false,
+   "w": [
+    10.92,
+    11.5,
+    11.6
+   ]
+  },
+  {
+   "start": 12.201,
+   "end": 13.622,
+   "text": "EM TODA LEONIDA",
+   "hl": false,
+   "w": [
+    12.201,
+    12.401,
+    12.741
+   ]
+  },
+  {
+   "start": 13.622,
+   "end": 14.543,
+   "text": "ANTES O CLIMA",
+   "hl": false,
+   "w": [
+    13.622,
+    14.122,
+    14.202
+   ]
+  },
+  {
+   "start": 14.543,
+   "end": 15.844,
+   "text": "TRAVAVA OU MUDAVA",
+   "hl": false,
+   "w": [
+    14.543,
+    15.263,
+    15.383
+   ]
+  },
+  {
+   "start": 15.844,
+   "end": 16.925,
+   "text": "RÁPIDO DEMAIS",
+   "hl": false,
+   "w": [
+    15.844,
+    16.204
+   ]
+  },
+  {
+   "start": 16.925,
+   "end": 17.585,
+   "text": "SÃO MAIS DE",
+   "hl": false,
+   "w": [
+    16.925,
+    17.125,
+    17.365
+   ]
+  },
+  {
+   "start": 17.585,
+   "end": 18.706,
+   "text": "CEM CORREÇÕES",
+   "hl": false,
+   "w": [
+    17.585,
+    17.826
+   ]
+  },
+  {
+   "start": 18.706,
+   "end": 19.707,
+   "text": "MISSÃO QUE TRAVAVA",
+   "hl": false,
+   "w": [
+    18.706,
+    19.147,
+    19.287
+   ]
+  },
+  {
+   "start": 19.707,
+   "end": 20.428,
+   "text": "A HISTÓRIA",
+   "hl": false,
+   "w": [
+    19.707,
+    19.747
+   ]
+  },
+  {
+   "start": 20.428,
+   "end": 21.289,
+   "text": "TELA PRETA",
+   "hl": false,
+   "w": [
+    20.428,
+    20.728
+   ]
+  },
+  {
+   "start": 21.289,
+   "end": 22.35,
+   "text": "CRASH E ÁUDIO",
+   "hl": false,
+   "w": [
+    21.289,
+    21.889,
+    22.049
+   ]
+  },
+  {
+   "start": 22.35,
+   "end": 23.671,
+   "text": "FORA DE SINCRONIA",
+   "hl": false,
+   "w": [
+    22.35,
+    22.65,
+    22.79
+   ]
+  },
+  {
+   "start": 23.671,
+   "end": 24.471,
+   "text": "NO XBOX",
+   "hl": false,
+   "w": [
+    23.671,
+    23.811
+   ]
+  },
+  {
+   "start": 24.471,
+   "end": 25.672,
+   "text": "ARRUMARAM O FPS",
+   "hl": false,
+   "w": [
+    24.471,
+    24.972,
+    25.132
+   ]
+  },
+  {
+   "start": 25.672,
+   "end": 26.553,
+   "text": "ERRADO DEPOIS DO",
+   "hl": false,
+   "w": [
+    25.672,
+    26.093,
+    26.433
+   ]
+  },
+  {
+   "start": 26.553,
+   "end": 27.494,
+   "text": "QUICK RESUME",
+   "hl": false,
+   "w": [
+    26.553,
+    26.773
+   ]
+  },
+  {
+   "start": 27.494,
+   "end": 28.095,
+   "text": "MAS O GLITCH",
+   "hl": false,
+   "w": [
+    27.494,
+    27.714,
+    27.774
+   ]
+  },
+  {
+   "start": 28.095,
+   "end": 29.276,
+   "text": "DE DUPLICAR BOLSA",
+   "hl": false,
+   "w": [
+    28.095,
+    28.215,
+    28.735
+   ]
+  },
+  {
+   "start": 29.276,
+   "end": 30.136,
+   "text": "AINDA NÃO FOI",
+   "hl": false,
+   "w": [
+    29.276,
+    29.716,
+    29.956
+   ]
+  },
+  {
+   "start": 30.136,
+   "end": 30.997,
+   "text": "CORRIGIDO",
+   "hl": false,
+   "w": [
+    30.136
+   ]
+  },
+  {
+   "start": 30.997,
+   "end": 31.738,
+   "text": "A CHUVA NOVA",
+   "hl": false,
+   "w": [
+    30.997,
+    31.117,
+    31.418
+   ]
+  },
+  {
+   "start": 31.738,
+   "end": 32.719,
+   "text": "FICOU MELHOR?",
+   "hl": false,
+   "w": [
+    31.738,
+    31.998
+   ]
+  },
+  {
+   "start": 32.719,
+   "end": 33.259,
+   "text": "MANDA PRA QUEM",
+   "hl": false,
+   "w": [
+    32.719,
+    32.959,
+    33.099
+   ]
+  },
+  {
+   "start": 33.259,
+   "end": 34.34,
+   "text": "VAI JOGAR GTA 6",
+   "hl": true,
+   "w": [
+    33.259,
+    33.419,
+    33.72,
+    33.72
+   ]
+  },
+  {
+   "start": 34.34,
+   "end": 35.161,
+   "text": "COM VOCÊ E",
+   "hl": false,
+   "w": [
+    34.34,
+    34.46,
+    35.021
+   ]
+  },
+  {
+   "start": 35.161,
+   "end": 35.811,
+   "text": "SEGUE O RADAR",
+   "hl": false,
+   "w": [
+    35.161,
+    35.441,
+    35.501
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "txt": "Mano,",
+   "falado": "Mano",
+   "tela": 0.03
+  },
+  {
+   "txt": "saiu",
+   "falado": "saiu",
+   "tela": 0.671
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 1.071
+  },
+  {
+   "txt": "segunda",
+   "falado": "segunda",
+   "tela": 1.211
+  },
+  {
+   "txt": "atualização",
+   "falado": "atualização",
+   "tela": 1.692
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 2.372
+  },
+  {
+   "txt": "GTA 6",
+   "falado": "ge te a seis",
+   "tela": 2.492
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 3.633
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 3.713
+  },
+  {
+   "txt": "chuva",
+   "falado": "chuva",
+   "tela": 3.833
+  },
+  {
+   "txt": "finalmente",
+   "falado": "finalmente",
+   "tela": 4.214
+  },
+  {
+   "txt": "tá",
+   "falado": "tá",
+   "tela": 4.994
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 5.175
+  },
+  {
+   "txt": "jeito",
+   "falado": "jeito",
+   "tela": 5.375
+  },
+  {
+   "txt": "certo.",
+   "falado": "certo",
+   "tela": 5.795
+  },
+  {
+   "txt": "Depois",
+   "falado": "Depois",
+   "tela": 6.516
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 6.916
+  },
+  {
+   "txt": "temporal,",
+   "falado": "temporal",
+   "tela": 7.036
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 7.717
+  },
+  {
+   "txt": "rua",
+   "falado": "rua",
+   "tela": 7.837
+  },
+  {
+   "txt": "fica",
+   "falado": "fica",
+   "tela": 8.117
+  },
+  {
+   "txt": "molhada",
+   "falado": "molhada",
+   "tela": 8.377
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 8.938
+  },
+  {
+   "txt": "verdade,",
+   "falado": "verdade",
+   "tela": 9.118
+  },
+  {
+   "txt": "com",
+   "falado": "com",
+   "tela": 10.019
+  },
+  {
+   "txt": "poça",
+   "falado": "poça",
+   "tela": 10.259
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 10.819
+  },
+  {
+   "txt": "reflexo",
+   "falado": "reflexo",
+   "tela": 10.92
+  },
+  {
+   "txt": "no",
+   "falado": "no",
+   "tela": 11.5
+  },
+  {
+   "txt": "asfalto",
+   "falado": "asfalto",
+   "tela": 11.6
+  },
+  {
+   "txt": "em",
+   "falado": "em",
+   "tela": 12.201
+  },
+  {
+   "txt": "toda",
+   "falado": "toda",
+   "tela": 12.401
+  },
+  {
+   "txt": "Leonida.",
+   "falado": "le o ní da",
+   "tela": 12.741
+  },
+  {
+   "txt": "Antes",
+   "falado": "Antes",
+   "tela": 13.622
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 14.122
+  },
+  {
+   "txt": "clima",
+   "falado": "clima",
+   "tela": 14.202
+  },
+  {
+   "txt": "travava",
+   "falado": "travava",
+   "tela": 14.543
+  },
+  {
+   "txt": "ou",
+   "falado": "ou",
+   "tela": 15.263
+  },
+  {
+   "txt": "mudava",
+   "falado": "mudava",
+   "tela": 15.383
+  },
+  {
+   "txt": "rápido",
+   "falado": "rápido",
+   "tela": 15.844
+  },
+  {
+   "txt": "demais.",
+   "falado": "demais",
+   "tela": 16.204
+  },
+  {
+   "txt": "São",
+   "falado": "São",
+   "tela": 16.925
+  },
+  {
+   "txt": "mais",
+   "falado": "mais",
+   "tela": 17.125
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 17.365
+  },
+  {
+   "txt": "cem",
+   "falado": "cem",
+   "tela": 17.585
+  },
+  {
+   "txt": "correções:",
+   "falado": "correções",
+   "tela": 17.826
+  },
+  {
+   "txt": "missão",
+   "falado": "missão",
+   "tela": 18.706
+  },
+  {
+   "txt": "que",
+   "falado": "que",
+   "tela": 19.147
+  },
+  {
+   "txt": "travava",
+   "falado": "travava",
+   "tela": 19.287
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 19.707
+  },
+  {
+   "txt": "história,",
+   "falado": "história",
+   "tela": 19.747
+  },
+  {
+   "txt": "tela",
+   "falado": "tela",
+   "tela": 20.428
+  },
+  {
+   "txt": "preta,",
+   "falado": "preta",
+   "tela": 20.728
+  },
+  {
+   "txt": "crash",
+   "falado": "crash",
+   "tela": 21.289
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 21.889
+  },
+  {
+   "txt": "áudio",
+   "falado": "áudio",
+   "tela": 22.049
+  },
+  {
+   "txt": "fora",
+   "falado": "fora",
+   "tela": 22.35
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 22.65
+  },
+  {
+   "txt": "sincronia.",
+   "falado": "sincronia",
+   "tela": 22.79
+  },
+  {
+   "txt": "No",
+   "falado": "No",
+   "tela": 23.671
+  },
+  {
+   "txt": "Xbox,",
+   "falado": "equis box",
+   "tela": 23.811
+  },
+  {
+   "txt": "arrumaram",
+   "falado": "arrumaram",
+   "tela": 24.471
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 24.972
+  },
+  {
+   "txt": "FPS",
+   "falado": "FPS",
+   "tela": 25.132
+  },
+  {
+   "txt": "errado",
+   "falado": "errado",
+   "tela": 25.672
+  },
+  {
+   "txt": "depois",
+   "falado": "depois",
+   "tela": 26.093
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 26.433
+  },
+  {
+   "txt": "Quick",
+   "falado": "cuíc",
+   "tela": 26.553
+  },
+  {
+   "txt": "Resume.",
+   "falado": "ri ziúm",
+   "tela": 26.773
+  },
+  {
+   "txt": "Mas",
+   "falado": "Mas",
+   "tela": 27.494
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 27.714
+  },
+  {
+   "txt": "glitch",
+   "falado": "glitch",
+   "tela": 27.774
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 28.095
+  },
+  {
+   "txt": "duplicar",
+   "falado": "duplicar",
+   "tela": 28.215
+  },
+  {
+   "txt": "bolsa",
+   "falado": "bolsa",
+   "tela": 28.735
+  },
+  {
+   "txt": "ainda",
+   "falado": "ainda",
+   "tela": 29.276
+  },
+  {
+   "txt": "não",
+   "falado": "não",
+   "tela": 29.716
+  },
+  {
+   "txt": "foi",
+   "falado": "foi",
+   "tela": 29.956
+  },
+  {
+   "txt": "corrigido.",
+   "falado": "corrigido",
+   "tela": 30.136
+  },
+  {
+   "txt": "A",
+   "falado": "A",
+   "tela": 30.997
+  },
+  {
+   "txt": "chuva",
+   "falado": "chuva",
+   "tela": 31.117
+  },
+  {
+   "txt": "nova",
+   "falado": "nova",
+   "tela": 31.418
+  },
+  {
+   "txt": "ficou",
+   "falado": "ficou",
+   "tela": 31.738
+  },
+  {
+   "txt": "melhor?",
+   "falado": "melhor",
+   "tela": 31.998
+  },
+  {
+   "txt": "Manda",
+   "falado": "Manda",
+   "tela": 32.719
+  },
+  {
+   "txt": "pra",
+   "falado": "pra",
+   "tela": 32.959
+  },
+  {
+   "txt": "quem",
+   "falado": "quem",
+   "tela": 33.099
+  },
+  {
+   "txt": "vai",
+   "falado": "vai",
+   "tela": 33.259
+  },
+  {
+   "txt": "jogar",
+   "falado": "jogar",
+   "tela": 33.419
+  },
+  {
+   "txt": "GTA 6",
+   "falado": "ge te a seis",
+   "tela": 33.72
+  },
+  {
+   "txt": "com",
+   "falado": "com",
+   "tela": 34.34
+  },
+  {
+   "txt": "você",
+   "falado": "você",
+   "tela": 34.46
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 35.021
+  },
+  {
+   "txt": "segue",
+   "falado": "segue",
+   "tela": 35.161
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 35.441
+  },
+  {
+   "txt": "Radar.",
+   "falado": "Radar",
+   "tela": 35.501
+  }
+ ]
+}
