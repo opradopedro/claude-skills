@@ -1,6 +1,6 @@
 # O que está funcionando no @radar.gta6br
 
-Atualizado em 30/11/2026 11:59 (Brasília) com 142 Reels com nota. Média geral: 59.2/100.
+Atualizado em 30/11/2026 17:54 (Brasília) com 142 Reels com nota. Média geral: 59.2/100.
 Gerado por `pipeline/aprendizado.py relatorio`; não editar à mão.
 
 Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% alcance.
@@ -34,7 +34,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | horário de lançamento: meia-noite local, Nova Zelândia 16 h antes do Brasil | 1 | 71.6 | 63.3 |  |
 | notas/reviews: 99 no Metacritic | 1 | 71.6 | 63.3 |  |
 | bastidores/desenvolvimento | 2 | 67.2 | 63.2 |  |
-| famoso jogando GTA 6 | 1 | 71.2 | 63.2 |  |
+| famoso jogando GTA 6 | 1 | 71.1 | 63.2 |  |
 | profecia viral: internet acaba 2 dias antes de GTA 6 | 1 | 70.8 | 63.1 |  |
 | GTA 6 pode perder o GOTY no The Game Awards pelo calendário | 1 | 70.5 | 63.0 |  |
 | noticia/vazamentos | 1 | 70.4 | 62.9 |  |
@@ -109,7 +109,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | vazamentos | 2 | 53.6 | 56.4 |  |
 | mídia física: caixas nas lojas, 230 GB no verso e ícone online | 1 | 50.9 | 56.4 |  |
 | tênis Nike x Travis Scott de GTA 6 (vazamento) | 1 | 50.2 | 56.2 |  |
-| recordes de venda física na Europa sem disco | 1 | 49.8 | 56.1 |  |
+| recordes de venda física na Europa sem disco | 1 | 49.7 | 56.0 |  |
 | mapa | 1 | 49.2 | 55.9 |  |
 | piloto desenha a arte do GTA VI no céu com a rota do avião | 1 | 49.3 | 55.9 |  |
 | marketing/mundo real | 1 | 48.5 | 55.6 |  |
@@ -199,7 +199,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | idosos de asilo francês largaram o Scrabble pra jogar GTA 6 | 1 | 51.8 | 56.7 |  |
 | enquete | 7 | 55.8 | 56.6 |  |
 | as caixas do GTA 6 já começaram a chegar nas lojas | 1 | 50.9 | 56.4 |  |
-| GTA 6 nem vem com disco na caixa e mesmo assim quebrou recorde de venda física | 1 | 49.8 | 56.1 |  |
+| GTA 6 nem vem com disco na caixa e mesmo assim quebrou recorde de venda física | 1 | 49.7 | 56.0 |  |
 | um piloto desenhou o GTA 6 no céu dos Estados Unidos | 1 | 49.3 | 55.9 |  |
 | mentira_verdade | 2 | 52.3 | 55.8 |  |
 | curiosidade + preço | 1 | 48.5 | 55.6 |  |
@@ -209,7 +209,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | alerta | 3 | 51.6 | 54.6 |  |
 | o chefão da dona do GTA 6 falou de pirataria | 1 | 43.3 | 53.9 |  |
 | lista | 3 | 49.4 | 53.3 | pausado |
-| curiosidade | 6 | 50.0 | 52.3 | pausado |
+| curiosidade | 6 | 49.9 | 52.3 | pausado |
 | GTA 6 virou presente de Natal indicado por um primeiro-ministro | 1 | 33.2 | 50.5 |  |
 | o álbum de GTA 6 fez uma coisa que nenhum jogo da história tinha feito | 1 | 25.9 | 48.1 |  |
 | Arthur Morgan vai jogar GTA 6 | 1 | 17.0 | 45.1 |  |
@@ -238,7 +238,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | TMZ via GTA BOOM 18/11 | 1 | 71.8 | 63.4 |  |
 | vice.com/en/article/gta-6-midnight-release-times-file-size-preload (03/11) | 1 | 71.6 | 63.3 |  |
 | GTA BOOM 18/11 (Metacritic) | 1 | 71.6 | 63.3 |  |
-| GTA BOOM 27/11 (live do Verstappen na Twitch) | 1 | 71.2 | 63.2 |  |
+| GTA BOOM 27/11 (live do Verstappen na Twitch) | 1 | 71.1 | 63.2 |  |
 | VGTimes 03/11 (post viral no X) | 1 | 70.8 | 63.1 |  |
 | GTA BOOM 27/10 (Ray Ampoloquio) | 1 | 70.5 | 63.0 |  |
 | VGTimes 28/10 (Jeremy Conrad/ManaByte; Tom Henderson) | 1 | 70.4 | 62.9 |  |
@@ -362,7 +362,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | 2026-11-19 | [Df7_gJ4BX79](https://www.instagram.com/reel/Df7_gJ4BX79/) | corte | bastidores | revelacao | 1699 | 25.1% | 52% | 60 | 0 | 2 | 1 | 78.4 (h72) |
 | 2026-11-22 | [DgEDP_EByh3](https://www.instagram.com/reel/DgEDP_EByh3/) | corte | noticia/polemica | bônus de pré-venda virou DLC paga de US$ 4,99 um dia depois do lançamento | 3516 | 25% | 51% | 96 | 4 | 9 | 1 | 77.5 (h72) |
 | 2026-11-24 | [DgI3lu4sRpK](https://www.instagram.com/reel/DgI3lu4sRpK/) | corte | NPC imortal do sniper (easter egg de terror) | GTA 6 tem um NPC que não morre e caça você pela mira do sniper | 1823 | 34.5% | 58% | 75 | 0 | 11 | 9 | 77.3 (h72) |
-| 2026-11-29 | [DgVGY1dTEro](https://www.instagram.com/reel/DgVGY1dTEro/) | corte | casa do Jason à venda na vida real | uma casa de verdade na Flórida tá à venda como se fosse a casa do Jason | 1823 | 29.2% | 50% | 55 | 0 | 6 | 0 | 77.1 (provisória) |
+| 2026-11-29 | [DgVGY1dTEro](https://www.instagram.com/reel/DgVGY1dTEro/) | corte | casa do Jason à venda na vida real | uma casa de verdade na Flórida tá à venda como se fosse a casa do Jason | 1824 | 29.2% | 50% | 55 | 0 | 6 | 0 | 77.1 (h24) |
 | 2026-11-25 | [DgLw_9dxiBB](https://www.instagram.com/reel/DgLw_9dxiBB/) | corte | podcast Final Act: destino de Michael, Franklin e Trevor | GTA 6 finalmente contou o que aconteceu com Michael, Franklin e Trevor | 2980 | 33.3% | 54% | 110 | 0 | 18 | 4 | 76.9 (h72) |
 | 2026-11-21 | [DgBeNkupg-G](https://www.instagram.com/reel/DgBeNkupg-G/) | corte | curiosidade/numeros | numero gigante (8 horas) + comparação com Fortnite | 1884 | 31.4% | 50% | 90 | 1 | 2 | 2 | 76.6 (h72) |
 | 2026-11-03 | [DfTIKM8FcaF](https://www.instagram.com/reel/DfTIKM8FcaF/) | corte | combate não letal / jogar GTA 6 sem matar | dá pra fazer um assalto em GTA 6 sem matar ninguém | 219 | 34.9% | 428% | 5 | 0 | 1 | 0 | 76.4 (h72) |
@@ -381,7 +381,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | 2026-11-19 | [Df7W5eqzSR5](https://www.instagram.com/reel/Df7W5eqzSR5/) | corte | polemica | pergunta | 1338 | 34.7% | 47% | 45 | 1 | 3 | 1 | 71.8 (h72) |
 | 2026-11-05 | [DfYRV6llI_F](https://www.instagram.com/reel/DfYRV6llI_F/) | corte | horário de lançamento: meia-noite local, Nova Zelândia 16 h antes do Brasil | tem gente que vai jogar 16 horas antes de você | 1485 | 32.1% | 39% | 48 | 0 | 7 | 5 | 71.6 (h72) |
 | 2026-11-18 | [Df4yyzdODQR](https://www.instagram.com/reel/Df4yyzdODQR/) | corte | notas/reviews: 99 no Metacritic | GTA 6 acabou de tirar 99 no Metacritic | 1477 | 31.2% | 38% | 94 | 2 | 4 | 16 | 71.6 (h72) |
-| 2026-11-27 | [DgP83-JyVPK](https://www.instagram.com/reel/DgP83-JyVPK/) | corte | famoso jogando GTA 6 | curiosidade | 1325 | 39% | 50% | 72 | 0 | 4 | 1 | 71.2 (h24) |
+| 2026-11-27 | [DgP83-JyVPK](https://www.instagram.com/reel/DgP83-JyVPK/) | corte | famoso jogando GTA 6 | curiosidade | 1327 | 39.1% | 50% | 72 | 0 | 4 | 1 | 71.1 (h72) |
 | 2026-11-02 | [DfQjmtGlDM_](https://www.instagram.com/reel/DfQjmtGlDM_/) | corte | profecia viral: internet acaba 2 dias antes de GTA 6 | um brasileiro jurou que a internet vai acabar dois dias antes do GTA 6 | 1521 | 24% | 41% | 37 | 0 | 3 | 2 | 70.8 (h72) |
 | 2026-11-01 | [DfN-d34Eow-](https://www.instagram.com/reel/DfN-d34Eow-/) | corte | GTA 6 pode perder o GOTY no The Game Awards pelo calendário | GTA 6 pode perder o Jogo do Ano | 1268 | 35.6% | 45% | 51 | 0 | 1 | 0 | 70.5 (h24) |
 | 2026-10-28 | [DfCwKjElOi0](https://www.instagram.com/reel/DfCwKjElOi0/) | corte | noticia/vazamentos | revelacao | 1484 | 36.8% | 41% | 48 | 0 | 3 | 5 | 70.4 (h72) |
@@ -473,7 +473,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | 2026-11-07 | [Dfcd6XfoRdx](https://www.instagram.com/reel/Dfcd6XfoRdx/) | corte | mídia física: caixas nas lojas, 230 GB no verso e ícone online | as caixas do GTA 6 já começaram a chegar nas lojas | 1347 | 42.7% | 34% | 27 | 0 | 0 | 0 | 50.9 (h72) |
 | 2026-10-28 | [DfDXVFojWfX](https://www.instagram.com/reel/DfDXVFojWfX/) | corte | musica/trilha | numero chocante | 121 | 44.5% | 22% | 4 | 0 | 0 | 0 | 50.3 (h72) |
 | 2026-11-02 | [DfQOlcviOh7](https://www.instagram.com/reel/DfQOlcviOh7/) | corte | tênis Nike x Travis Scott de GTA 6 (vazamento) | revelacao | 414 | 44.1% | 27% | 12 | 0 | 0 | 0 | 50.2 (h72) |
-| 2026-11-29 | [DgVvuwAx-ES](https://www.instagram.com/reel/DgVvuwAx-ES/) | corte | recordes de venda física na Europa sem disco | GTA 6 nem vem com disco na caixa e mesmo assim quebrou recorde de venda física | 1643 | 36.3% | 32% | 17 | 0 | 2 | 0 | 49.8 (provisória) |
+| 2026-11-29 | [DgVvuwAx-ES](https://www.instagram.com/reel/DgVvuwAx-ES/) | corte | recordes de venda física na Europa sem disco | GTA 6 nem vem com disco na caixa e mesmo assim quebrou recorde de venda física | 1646 | 36.4% | 32% | 17 | 0 | 2 | 0 | 49.7 (provisória) |
 | 2026-11-09 | [DfhoXVXmSCd](https://www.instagram.com/reel/DfhoXVXmSCd/) | corte | piloto desenha a arte do GTA VI no céu com a rota do avião | um piloto desenhou o GTA 6 no céu dos Estados Unidos | 146 | 62.6% | 22% | 5 | 0 | 1 | 2 | 49.3 (h72) |
 | 2026-10-16 | [DejyjUvD27e](https://www.instagram.com/reel/DejyjUvD27e/) | corte | mapa | lista | 126 | 64.3% | 25% | 5 | 0 | 0 | 0 | 49.2 (h72) |
 | 2026-10-23 | [De10O6vgais](https://www.instagram.com/reel/De10O6vgais/) | corte | marketing/mundo real | curiosidade + preço | 149 | 42.1% | 29% | 4 | 0 | 0 | 0 | 48.5 (h72) |
@@ -501,3 +501,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | 2026-10-25 | [De7oXfrik3d](https://www.instagram.com/reel/De7oXfrik3d/) | corte | marketing/bastidores | revelacao | 134 | 54.3% | 15% | 1 | 0 | 0 | 0 | 26.1 (h24) |
 | 2026-11-29 | [DgWEV7ihw6v](https://www.instagram.com/reel/DgWEV7ihw6v/) | corte | álbum de GTA 6 em 1º na Billboard 200 | o álbum de GTA 6 fez uma coisa que nenhum jogo da história tinha feito | 8 | 66.7% | 57% | 0 | 0 | 0 | 0 | 25.9 (provisória) |
 | 2026-11-17 | [Df3LR72Aqvw](https://www.instagram.com/reel/Df3LR72Aqvw/) | corte | criadores/streamers | Arthur Morgan vai jogar GTA 6 | 118 | 64.2% | 15% | 0 | 0 | 0 | 0 | 17.0 (h72) |
+
+## Recentes (menos de 12 h, ainda sem nota)
+
+- [DgXsXB8qXga](https://www.instagram.com/reel/DgXsXB8qXga/): 5.7 h no ar, 1591 views, 38.3% pularam, 37% assistido, 37 curtidas

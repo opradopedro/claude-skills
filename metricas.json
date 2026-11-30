@@ -5527,17 +5527,17 @@
   "publicado": "2026-11-27T15:00:25.000Z",
   "legenda": "",
   "atual": {
-   "playCount": 1326,
+   "playCount": 1327,
    "likeCount": 72,
    "commentCount": 0,
    "shares": 1,
    "saves": 4,
-   "avgWatchTimeMs": 17657,
-   "avgWatchedPct": 50.45,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": 50.41,
    "skipRate": 39.1,
-   "durationSeconds": 35,
-   "coletado": "2026-11-30T14:59Z",
-   "horas": 72.0
+   "durationSeconds": null,
+   "coletado": "2026-11-30T20:54Z",
+   "horas": 77.9
   },
   "h24": {
    "playCount": 1325,
@@ -5551,6 +5551,19 @@
    "durationSeconds": 35,
    "coletado": "2026-11-28T20:51Z",
    "horas": 29.9
+  },
+  "h72": {
+   "playCount": 1327,
+   "likeCount": 72,
+   "commentCount": 0,
+   "shares": 1,
+   "saves": 4,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": 50.41,
+   "skipRate": 39.1,
+   "durationSeconds": null,
+   "coletado": "2026-11-30T20:54Z",
+   "horas": 77.9
   }
  },
  "DgQl8dit7AR": {
@@ -5562,12 +5575,12 @@
    "commentCount": 1,
    "shares": 0,
    "saves": 3,
-   "avgWatchTimeMs": 18561,
+   "avgWatchTimeMs": null,
    "avgWatchedPct": 51.56,
    "skipRate": 30.3,
-   "durationSeconds": 36,
-   "coletado": "2026-11-30T14:59Z",
-   "horas": 66.0
+   "durationSeconds": null,
+   "coletado": "2026-11-30T20:54Z",
+   "horas": 71.9
   },
   "h24": {
    "playCount": 1706,
@@ -5592,12 +5605,12 @@
    "commentCount": 1,
    "shares": 0,
    "saves": 1,
-   "avgWatchTimeMs": 13569,
+   "avgWatchTimeMs": null,
    "avgWatchedPct": 35.71,
    "skipRate": 35.4,
-   "durationSeconds": 38,
-   "coletado": "2026-11-30T14:59Z",
-   "horas": 63.0
+   "durationSeconds": null,
+   "coletado": "2026-11-30T20:54Z",
+   "horas": 68.9
   },
   "h24": {
    "playCount": 1791,
@@ -5622,12 +5635,12 @@
    "commentCount": 0,
    "shares": 16,
    "saves": 61,
-   "avgWatchTimeMs": 12631,
+   "avgWatchTimeMs": null,
    "avgWatchedPct": 33.24,
    "skipRate": 34.3,
-   "durationSeconds": 38,
-   "coletado": "2026-11-30T14:59Z",
-   "horas": 47.9
+   "durationSeconds": null,
+   "coletado": "2026-11-30T20:54Z",
+   "horas": 53.9
   },
   "h24": {
    "playCount": 1378,
@@ -5652,12 +5665,12 @@
    "commentCount": 0,
    "shares": 4,
    "saves": 5,
-   "avgWatchTimeMs": 18066,
+   "avgWatchTimeMs": null,
    "avgWatchedPct": 48.83,
    "skipRate": 30.3,
-   "durationSeconds": 37,
-   "coletado": "2026-11-30T14:59Z",
-   "horas": 42.0
+   "durationSeconds": null,
+   "coletado": "2026-11-30T20:54Z",
+   "horas": 47.9
   },
   "h24": {
    "playCount": 1504,
@@ -5677,17 +5690,17 @@
   "publicado": "2026-11-29T00:01:29.000Z",
   "legenda": "",
   "atual": {
-   "playCount": 1696,
+   "playCount": 1702,
    "likeCount": 45,
    "commentCount": 0,
    "shares": 14,
    "saves": 36,
-   "avgWatchTimeMs": 9465,
-   "avgWatchedPct": 29.58,
-   "skipRate": 41.6,
-   "durationSeconds": 32,
-   "coletado": "2026-11-30T14:59Z",
-   "horas": 39.0
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": 29.66,
+   "skipRate": 41.7,
+   "durationSeconds": null,
+   "coletado": "2026-11-30T20:54Z",
+   "horas": 44.9
   },
   "h24": {
    "playCount": 1696,
@@ -5707,34 +5720,47 @@
   "publicado": "2026-11-29T14:59:52.000Z",
   "legenda": "A casa do Jason de GTA 6 tá À VENDA na vida real?",
   "atual": {
-   "playCount": 1823,
+   "playCount": 1824,
    "likeCount": 55,
    "commentCount": 0,
    "shares": 0,
    "saves": 6,
-   "avgWatchTimeMs": 14378,
-   "avgWatchedPct": 49.58,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": 49.55,
    "skipRate": 29.2,
-   "durationSeconds": 29,
-   "coletado": "2026-11-30T14:59Z",
-   "horas": 24.0
+   "durationSeconds": null,
+   "coletado": "2026-11-30T20:54Z",
+   "horas": 29.9
+  },
+  "h24": {
+   "playCount": 1824,
+   "likeCount": 55,
+   "commentCount": 0,
+   "shares": 0,
+   "saves": 6,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": 49.55,
+   "skipRate": 29.2,
+   "durationSeconds": null,
+   "coletado": "2026-11-30T20:54Z",
+   "horas": 29.9
   }
  },
  "DgVvuwAx-ES": {
   "publicado": "2026-11-29T21:00:49.000Z",
   "legenda": "GTA 6 veio SEM DISCO na caixa… e mesmo assim quebrou recorde de venda física na ",
   "atual": {
-   "playCount": 1643,
+   "playCount": 1646,
    "likeCount": 17,
    "commentCount": 0,
    "shares": 0,
    "saves": 2,
-   "avgWatchTimeMs": 11320,
-   "avgWatchedPct": 32.34,
-   "skipRate": 36.3,
-   "durationSeconds": 35,
-   "coletado": "2026-11-30T14:59Z",
-   "horas": 18.0
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": 32.3,
+   "skipRate": 36.4,
+   "durationSeconds": null,
+   "coletado": "2026-11-30T20:54Z",
+   "horas": 23.9
   }
  },
  "DgWEV7ihw6v": {
@@ -5746,12 +5772,29 @@
    "commentCount": 0,
    "shares": 0,
    "saves": 0,
-   "avgWatchTimeMs": 18721,
-   "avgWatchedPct": 56.73,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": 56.7,
    "skipRate": 66.7,
-   "durationSeconds": 33,
-   "coletado": "2026-11-30T14:59Z",
-   "horas": 15.0
+   "durationSeconds": null,
+   "coletado": "2026-11-30T20:54Z",
+   "horas": 20.9
+  }
+ },
+ "DgXsXB8qXga": {
+  "publicado": "2026-11-30T15:10:17Z",
+  "legenda": "GTA 6 recebeu a 2ª atualização e a CHUVA",
+  "atual": {
+   "playCount": 1591,
+   "likeCount": 37,
+   "commentCount": 0,
+   "shares": 13,
+   "saves": 5,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": 36.99,
+   "skipRate": 38.3,
+   "durationSeconds": null,
+   "coletado": "2026-11-30T20:54Z",
+   "horas": 5.7
   }
  }
 }
