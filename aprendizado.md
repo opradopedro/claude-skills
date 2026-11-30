@@ -1,6 +1,6 @@
 # O que está funcionando no @radar.gta6br
 
-Atualizado em 29/11/2026 17:51 (Brasília) com 139 Reels com nota. Média geral: 59.6/100.
+Atualizado em 29/11/2026 20:52 (Brasília) com 139 Reels com nota. Média geral: 59.6/100.
 Gerado por `pipeline/aprendizado.py relatorio`; não editar à mão.
 
 Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% alcance.
@@ -50,7 +50,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | noticia/mercado | 1 | 68.5 | 62.6 |  |
 | classificação etária 18+ no mundo todo e crítica da USK | 1 | 68.0 | 62.4 |  |
 | Miami-Dade aprova acordo de US$ 3,9 mi com a Rockstar (luzes no aeroporto, metrô, semáforos) | 1 | 67.6 | 62.3 |  |
-| easter egg do palhaço assassino no elevador do Haymarket | 1 | 67.7 | 62.3 |  |
+| easter egg do palhaço assassino no elevador do Haymarket | 1 | 67.6 | 62.3 |  |
 | polemica/censura | 1 | 67.2 | 62.1 |  |
 | preco_compra | 2 | 64.3 | 62.0 |  |
 | pré-download oficial dia 10 e 212 GB | 1 | 66.8 | 62.0 |  |
@@ -152,7 +152,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | GTA 6 quebrou recorde antes de sair | 1 | 69.8 | 63.0 |  |
 | GTA 6 tem uma arma secreta escondida num motel | 1 | 69.5 | 62.9 |  |
 | GTA 6 é proibido pra menor de dezoito no mundo inteiro | 1 | 68.0 | 62.4 |  |
-| GTA 6 tem um easter egg de palhaço assassino escondido num elevador | 1 | 67.7 | 62.3 |  |
+| GTA 6 tem um easter egg de palhaço assassino escondido num elevador | 1 | 67.6 | 62.3 |  |
 | noticia | 5 | 63.1 | 62.1 |  |
 | censura bizarra | 1 | 67.2 | 62.1 |  |
 | a Rockstar confirmou: GTA 6 vai pedir até 212 gigas | 1 | 66.8 | 62.0 |  |
@@ -249,7 +249,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | GTABoom / Insider Gaming (calendário da Take-Two) | 1 | 68.1 | 62.4 |  |
 | gtaboom.com/gta-6-is-now-rated-adults-only-in-every-major-market (17/10); USK | 1 | 68.0 | 62.4 |  |
 | GTA BOOM 29/10 + comunicado de Miami-Dade | 1 | 67.6 | 62.3 |  |
-| GTA BOOM 27/11 | 1 | 67.7 | 62.3 |  |
+| GTA BOOM 27/11 | 1 | 67.6 | 62.3 |  |
 | GTA BOOM 20/11 (Game*Spark) | 1 | 67.2 | 62.1 |  |
 | Rockstar via VGTimes 03/11 | 1 | 66.8 | 62.0 |  |
 | gtaintel (GamesRadar, comunicado da Rockstar sobre pré-download) | 1 | 66.6 | 61.9 |  |
@@ -361,7 +361,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | 2026-11-18 | [Df5bA1CCBAe](https://www.instagram.com/reel/Df5bA1CCBAe/) | corte | mecanica/polemica: sem replay de missao | GTA 6 não deixa você jogar de novo uma missão | 2465 | 32.2% | 50% | 65 | 0 | 3 | 12 | 76.3 (h72) |
 | 2026-11-26 | [DgNYWwIN7DD](https://www.instagram.com/reel/DgNYWwIN7DD/) | corte | recursos cortados de GTA 6 | revelacao | 1682 | 30% | 48% | 48 | 3 | 3 | 8 | 76.3 (h72) |
 | 2026-11-13 | [Dfs-fCfBUbU](https://www.instagram.com/reel/Dfs-fCfBUbU/) | corte | curiosidade/marketing | revelacao | 1873 | 29.9% | 46% | 110 | 3 | 8 | 22 | 76.0 (h72) |
-| 2026-11-28 | [DgTLFNHAD2L](https://www.instagram.com/reel/DgTLFNHAD2L/) | corte | deputada real sósia da senadora Camila Fuentes | GTA 6 colocou uma deputada de verdade dentro do jogo? | 1503 | 30.3% | 49% | 51 | 0 | 5 | 4 | 75.2 (provisória) |
+| 2026-11-28 | [DgTLFNHAD2L](https://www.instagram.com/reel/DgTLFNHAD2L/) | corte | deputada real sósia da senadora Camila Fuentes | GTA 6 colocou uma deputada de verdade dentro do jogo? | 1504 | 30.3% | 49% | 51 | 0 | 5 | 4 | 75.2 (h24) |
 | 2026-10-26 | [De-OrZegc5E](https://www.instagram.com/reel/De-OrZegc5E/) | corte | noticia/review | noticia | 1316 | 35.9% | 60% | 60 | 0 | 2 | 10 | 75.0 (h72) |
 | 2026-11-27 | [DgQl8dit7AR](https://www.instagram.com/reel/DgQl8dit7AR/) | corte | briga de casal: ex ligou pra polícia por GTA 6 na conta Xbox | polemica | 1706 | 30.3% | 52% | 52 | 1 | 3 | 0 | 74.8 (h24) |
 | 2026-10-17 | [DemXZASj3oQ](https://www.instagram.com/reel/DemXZASj3oQ/) | corte | bastidores | noticia | 1463 | 31.3% | 48% | 52 | 0 | 2 | 1 | 74.5 (h72) |
@@ -376,7 +376,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | 2026-11-02 | [DfQjmtGlDM_](https://www.instagram.com/reel/DfQjmtGlDM_/) | corte | profecia viral: internet acaba 2 dias antes de GTA 6 | um brasileiro jurou que a internet vai acabar dois dias antes do GTA 6 | 1521 | 24% | 41% | 37 | 0 | 3 | 2 | 71.3 (h72) |
 | 2026-11-01 | [DfN-d34Eow-](https://www.instagram.com/reel/DfN-d34Eow-/) | corte | GTA 6 pode perder o GOTY no The Game Awards pelo calendário | GTA 6 pode perder o Jogo do Ano | 1268 | 35.6% | 45% | 51 | 0 | 1 | 0 | 71.0 (h24) |
 | 2026-10-28 | [DfCwKjElOi0](https://www.instagram.com/reel/DfCwKjElOi0/) | corte | noticia/vazamentos | revelacao | 1484 | 36.8% | 41% | 48 | 0 | 3 | 5 | 70.9 (h72) |
-| 2026-11-26 | [DgOBJs-ivSM](https://www.instagram.com/reel/DgOBJs-ivSM/) | corte | jogar GTA 6 de graça (PlayMyPS5) | pegadinha | 1310 | 31% | 35% | 37 | 1 | 11 | 11 | 70.5 (h24) |
+| 2026-11-26 | [DgOBJs-ivSM](https://www.instagram.com/reel/DgOBJs-ivSM/) | corte | jogar GTA 6 de graça (PlayMyPS5) | pegadinha | 1310 | 31% | 35% | 37 | 1 | 11 | 11 | 70.5 (h72) |
 | 2026-10-21 | [DewqpXtD8qE](https://www.instagram.com/reel/DewqpXtD8qE/) | corte | bastidores | pergunta | 1311 | 33.5% | 38% | 64 | 0 | 7 | 10 | 70.4 (h72) |
 | 2026-10-30 | [DfIUyYgAtdc](https://www.instagram.com/reel/DfIUyYgAtdc/) | corte | prévia Edge: mapa cedo, combustível, transporte | mentira_verdade | 1462 | 39.8% | 43% | 65 | 1 | 3 | 35 | 70.2 (h72) |
 | 2026-10-12 | [DeZjgTSD3Aw](https://www.instagram.com/reel/DeZjgTSD3Aw/) | corte | preco_compra | comparacao | 1237 | 35.7% | 42% | 44 | 0 | 2 | 1 | 70.0 (h24) |
@@ -390,8 +390,8 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | 2026-10-27 | [DfAJwl_AlTW](https://www.instagram.com/reel/DfAJwl_AlTW/) | corte | noticia/mercado | revelacao | 1300 | 35% | 33% | 43 | 0 | 0 | 6 | 68.5 (h72) |
 | 2026-11-06 | [Dfa2CD_l5n8](https://www.instagram.com/reel/Dfa2CD_l5n8/) | corte | noticias | pergunta | 1372 | 38.1% | 34% | 61 | 0 | 2 | 1 | 68.1 (h72) |
 | 2026-11-07 | [DfdHAA5E7_7](https://www.instagram.com/reel/DfdHAA5E7_7/) | corte | classificação etária 18+ no mundo todo e crítica da USK | GTA 6 é proibido pra menor de dezoito no mundo inteiro | 1684 | 39.4% | 42% | 54 | 0 | 0 | 2 | 68.0 (h72) |
-| 2026-11-28 | [DgTfnO2h7tB](https://www.instagram.com/reel/DgTfnO2h7tB/) | corte | easter egg do palhaço assassino no elevador do Haymarket | GTA 6 tem um easter egg de palhaço assassino escondido num elevador | 1668 | 41.1% | 30% | 45 | 0 | 36 | 14 | 67.7 (provisória) |
 | 2026-10-31 | [DfLFD2VjsfZ](https://www.instagram.com/reel/DfLFD2VjsfZ/) | corte | Miami-Dade aprova acordo de US$ 3,9 mi com a Rockstar (luzes no aeroporto, metrô, semáforos) | revelacao | 1323 | 43.5% | 41% | 64 | 0 | 5 | 3 | 67.6 (h72) |
+| 2026-11-28 | [DgTfnO2h7tB](https://www.instagram.com/reel/DgTfnO2h7tB/) | corte | easter egg do palhaço assassino no elevador do Haymarket | GTA 6 tem um easter egg de palhaço assassino escondido num elevador | 1692 | 41.5% | 30% | 45 | 0 | 36 | 14 | 67.6 (provisória) |
 | 2026-11-20 | [Df-kuGrBda_](https://www.instagram.com/reel/Df-kuGrBda_/) | corte | polemica/censura | censura bizarra | 3036 | 28.7% | 57% | 50 | 1 | 3 | 4 | 67.2 (h72) |
 | 2026-10-13 | [DectbiBAgte](https://www.instagram.com/reel/DectbiBAgte/) | corte | gameplay | comparacao | 1329 | 38.3% | 33% | 52 | 0 | 0 | 0 | 66.8 (h24) |
 | 2026-11-03 | [DfS3D5sgJwX](https://www.instagram.com/reel/DfS3D5sgJwX/) | corte | pré-download oficial dia 10 e 212 GB | a Rockstar confirmou: GTA 6 vai pedir até 212 gigas | 1311 | 39.1% | 32% | 43 | 0 | 4 | 4 | 66.8 (h72) |
@@ -493,4 +493,5 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 
 ## Recentes (menos de 12 h, ainda sem nota)
 
-- [DgVGY1dTEro](https://www.instagram.com/reel/DgVGY1dTEro/): 5.9 h no ar, 1793 views, 28.8% pularam, 50% assistido, 54 curtidas
+- [DgVGY1dTEro](https://www.instagram.com/reel/DgVGY1dTEro/): 8.9 h no ar, 1805 views, 29% pularam, 50% assistido, 55 curtidas
+- [DgVvuwAx-ES](https://www.instagram.com/reel/DgVvuwAx-ES/): 2.9 h no ar, 1614 views, 36.1% pularam, 32% assistido, 17 curtidas
