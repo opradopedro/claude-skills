@@ -2994,7 +2994,7 @@
     {
       "data": "2026-11-29",
       "hora": "21:00",
-      "status": "pendente",
+      "status": "postado",
       "pasta": "producao/2026-11-29_2100",
       "arquivo": "radar_v143_gta6_album_billboard.mp4",
       "formato": "corte",
@@ -3009,7 +3009,8 @@
         "tema": "álbum de GTA 6 em 1º na Billboard 200",
         "gancho": "o álbum de GTA 6 fez uma coisa que nenhum jogo da história tinha feito",
         "origem": "GTA BOOM 29/11"
-      }
+      },
+      "link": "https://www.instagram.com/reel/DgWEV7ihw6v/"
     }
   ]
 }
