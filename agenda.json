@@ -3100,7 +3100,7 @@
     {
       "data": "2026-12-01",
       "hora": "18:00",
-      "status": "pendente",
+      "status": "postado",
       "pasta": "producao/2026-12-01_1800",
       "arquivo": "radar_v148_gta6_policia_chamados_cairam.mp4",
       "formato": "corte",
@@ -3115,7 +3115,9 @@
         "gancho": "curiosidade_real",
         "origem": "GTA BOOM 01/12 19h20Z (Greensboro Police no X)"
       },
-      "capa_embutida": true
+      "capa_embutida": true,
+      "link": "https://www.instagram.com/reel/Dga5xGHhbOM/",
+      "postado_em": "2026-12-01T21:04Z"
     }
   ]
 }
