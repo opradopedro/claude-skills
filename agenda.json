@@ -3096,6 +3096,26 @@
         "gancho": "mentira_verdade",
         "origem": "GTA BOOM 01/12 00h25Z (Kotaku, Bloomberg)"
       }
+    },
+    {
+      "data": "2026-12-01",
+      "hora": "18:00",
+      "status": "pendente",
+      "pasta": "producao/2026-12-01_1800",
+      "arquivo": "radar_v148_gta6_policia_chamados_cairam.mp4",
+      "formato": "corte",
+      "tema": "Polícia de Greensboro (Carolina do Norte) diz no X (01/12) que chamados caíram na semana depois do lançamento de GTA 6: roubo de carro -33%, assalto -50%, briga -50%, vandalismo -25%, arrombamento de veículo -6%; não confirma a causa (feriado de Ação de Graças no meio); agradeceu quem ajudou a Lucia nas tarefas (GTA BOOM 01/12 19h20Z; gráfico do post e og:image)",
+      "capa": "A polícia agradeceu",
+      "capa_t": 28.5,
+      "roteiro": "Mano, uma polícia de verdade nos Estados Unidos disse que os chamados caíram depois que GTA 6 saiu. Foi a polícia de Greensboro, na Carolina do Norte, que antes do lançamento pediu pro jogo sair logo, pra galera ficar em casa. E olha o gráfico que eles postaram: roubo de carro caiu trinta e três por cento. Assalto e briga caíram pela metade. Eles mesmos dizem que não dá pra provar que foi o jogo, até porque teve feriado no meio. Mas agradeceram quem ficou em casa ajudando a Lucia nas tarefas. Você acha que foi o GTA? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
+      "legenda": "Uma POLÍCIA de verdade disse que os chamados CAÍRAM depois que GTA 6 saiu 😳🚔 e mostrou o gráfico… manda pra quem vai jogar com você 🎮\n\n📉 A polícia de Greensboro (Carolina do Norte, EUA) comparou a semana antes com a semana depois do lançamento: roubo de carro -33%, assalto -50%, briga -50%, vandalismo -25%.\n🙏 Antes do lançamento, eles tinham pedido pro jogo sair logo \"pra galera ficar em casa\".\n🤔 Eles mesmos dizem que não dá pra confirmar que foi o GTA 6, e a semana teve o feriado de Ação de Graças no meio.\n🏠 Mas agradeceram quem ficou em casa ajudando a Lucia nas tarefas e consertando a casa do Jason.\n\nE aí, foi o GTA? Comenta 👇\n\nFonte: Greensboro Police (X) / GTA BOOM\n\n#gta6 #gtavi #rockstargames #gta #policia #gamer #jogos #radargta6",
+      "ficha": {
+        "formato": "corte",
+        "tema": "polícia real x GTA 6 / chamados caíram",
+        "gancho": "curiosidade_real",
+        "origem": "GTA BOOM 01/12 19h20Z (Greensboro Police no X)"
+      },
+      "capa_embutida": true
     }
   ]
 }

@@ -1,6 +1,6 @@
 # O que está funcionando no @radar.gta6br
 
-Atualizado em 01/12/2026 11:52 (Brasília) com 145 Reels com nota. Média geral: 59.0/100.
+Atualizado em 01/12/2026 17:51 (Brasília) com 145 Reels com nota. Média geral: 59.0/100.
 Gerado por `pipeline/aprendizado.py relatorio`; não editar à mão.
 
 Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% alcance.
@@ -24,7 +24,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | casa do Jason à venda na vida real | 1 | 76.5 | 64.8 |  |
 | modelo real da capa (bastidores da arte) | 1 | 76.0 | 64.7 |  |
 | recursos cortados de GTA 6 | 1 | 75.2 | 64.4 |  |
-| Preso dizendo ser o Jason Duval | 1 | 75.0 | 64.3 |  |
+| Preso dizendo ser o Jason Duval | 1 | 75.2 | 64.4 |  |
 | deputada real sósia da senadora Camila Fuentes | 1 | 74.3 | 64.1 |  |
 | briga de casal: ex ligou pra polícia por GTA 6 na conta Xbox | 1 | 73.8 | 63.9 |  |
 | Igor Sarzynski, diretor criativo de Cyberpunk 2 (Project Orion, CD Projekt Red), postou no Bluesky que GTA 6 deu 'depressão de dev de mundo aberto', chamou o jogo de 'provavelmente a maior conquista artística da história' (escala, densidade, coerência, cuidado) e brincou 'Cyberpunk 2 está cancelado, vou varrer folhas no quintal'; depois disse que o time faz algo com sabor próprio; o jogo segue em produção (GTA BOOM 23/11) | 1 | 73.5 | 63.8 |  |
@@ -48,7 +48,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | recorde de pré-venda na PlayStation Store + recursos do PS5 Pro | 1 | 69.0 | 62.3 |  |
 | 2ª atualização de GTA 6 arruma a chuva | 1 | 69.0 | 62.3 |  |
 | gameplay | 2 | 65.4 | 62.2 |  |
-| easter egg Scarface / arma secreta Little Friend W-10 | 1 | 68.6 | 62.2 |  |
+| easter egg Scarface / arma secreta Little Friend W-10 | 1 | 68.5 | 62.2 |  |
 | curiosidade/economia | 1 | 68.2 | 62.1 |  |
 | noticia/mercado | 1 | 67.7 | 61.9 |  |
 | classificação etária 18+ no mundo todo e crítica da USK | 1 | 67.0 | 61.7 |  |
@@ -146,7 +146,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | numero gigante (8 horas) + comparação com Fortnite | 1 | 76.3 | 64.8 |  |
 | uma casa de verdade na Flórida tá à venda como se fosse a casa do Jason | 1 | 76.5 | 64.8 |  |
 | a mina da capa de GTA 6 é de verdade | 1 | 76.0 | 64.7 |  |
-| um cara foi preso nos Estados Unidos dizendo que era o Jason Duval, de GTA 6 | 1 | 75.0 | 64.3 |  |
+| um cara foi preso nos Estados Unidos dizendo que era o Jason Duval, de GTA 6 | 1 | 75.2 | 64.4 |  |
 | GTA 6 colocou uma deputada de verdade dentro do jogo? | 1 | 74.3 | 64.1 |  |
 | O diretor de Cyberpunk 2 viu GTA 6 e disse que o jogo dele foi cancelado | 1 | 73.5 | 63.8 |  |
 | meme famoso entrou no jogo | 1 | 73.0 | 63.7 |  |
@@ -159,7 +159,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | em GTA 6 você não vai poder usar código de trapaça logo de cara | 1 | 69.2 | 62.4 |  |
 | GTA 6 quebrou recorde antes de sair | 1 | 69.0 | 62.3 |  |
 | saiu a segunda atualização de GTA 6 e a chuva finalmente tá do jeito certo | 1 | 69.0 | 62.3 |  |
-| GTA 6 tem uma arma secreta escondida num motel | 1 | 68.6 | 62.2 |  |
+| GTA 6 tem uma arma secreta escondida num motel | 1 | 68.5 | 62.2 |  |
 | GTA 6 é proibido pra menor de dezoito no mundo inteiro | 1 | 67.0 | 61.7 |  |
 | censura bizarra | 1 | 67.2 | 61.7 |  |
 | noticia | 5 | 62.6 | 61.6 |  |
@@ -253,7 +253,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | noticia (Edge via GTA BOOM/GTABase) | 1 | 69.3 | 62.4 |  |
 | PlayStation Blog 10/11 | 1 | 69.0 | 62.3 |  |
 | GTA BOOM 22/10 (Rob Nelson, Jennifer Kolbe) | 1 | 68.7 | 62.2 |  |
-| GTA BOOM 27/11 (guia com prints do jogo) | 1 | 68.6 | 62.2 |  |
+| GTA BOOM 27/11 (guia com prints do jogo) | 1 | 68.5 | 62.2 |  |
 | IBTimes UK (José García Montalvo, Universidade Pompeu Fabra) | 1 | 68.2 | 62.1 |  |
 | VGTimes 27/10 (PlayStation Game Size, banco da PSN) | 1 | 68.2 | 62.1 |  |
 | noticia Beebom 13/11 (update 01.002.000 no PS5) | 1 | 68.4 | 62.1 |  |
@@ -283,8 +283,8 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | gringa | 1 | 63.4 | 60.5 |  |
 | Mediaweek via GTA BOOM 16/11 | 1 | 63.6 | 60.5 |  |
 | Bloomberg (Jason Schreier na Rockstar North) via Player.One/ComicBook 26/10 | 1 | 63.2 | 60.4 |  |
+| GTA BOOM 30/11 | 3 | 60.6 | 60.0 |  |
 | Unwind Media via VGTimes 03/11 | 1 | 61.6 | 59.9 |  |
-| GTA BOOM 30/11 | 3 | 60.5 | 59.9 |  |
 | bgr.com/2308410/sony-offers-money-for-used-ps5-before-gta-6 (05/11); hothardware; tweaktown | 1 | 61.4 | 59.8 |  |
 | VGTimes 28/10 (concurso Virgin Media Ireland) | 1 | 60.7 | 59.6 |  |
 | GTA BOOM 11/11 / Selfridges | 1 | 60.7 | 59.6 |  |
@@ -377,7 +377,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | 2026-11-25 | [DgKzPrmq6e1](https://www.instagram.com/reel/DgKzPrmq6e1/) | corte | modelo real da capa (bastidores da arte) | a mina da capa de GTA 6 é de verdade | 1329 | 25.8% | 53% | 45 | 0 | 9 | 1 | 76.0 (h72) |
 | 2026-11-13 | [Dfs-fCfBUbU](https://www.instagram.com/reel/Dfs-fCfBUbU/) | corte | curiosidade/marketing | revelacao | 1873 | 29.9% | 46% | 110 | 3 | 8 | 22 | 75.7 (h72) |
 | 2026-11-26 | [DgNYWwIN7DD](https://www.instagram.com/reel/DgNYWwIN7DD/) | corte | recursos cortados de GTA 6 | revelacao | 1682 | 30% | 48% | 48 | 3 | 3 | 8 | 75.2 (h72) |
-| 2026-11-30 | [DgYUX6RBwSx](https://www.instagram.com/reel/DgYUX6RBwSx/) | corte | Preso dizendo ser o Jason Duval | um cara foi preso nos Estados Unidos dizendo que era o Jason Duval, de GTA 6 | 1368 | 30.1% | 54% | 45 | 1 | 4 | 1 | 75.0 (provisória) |
+| 2026-11-30 | [DgYUX6RBwSx](https://www.instagram.com/reel/DgYUX6RBwSx/) | corte | Preso dizendo ser o Jason Duval | um cara foi preso nos Estados Unidos dizendo que era o Jason Duval, de GTA 6 | 1462 | 30.5% | 53% | 49 | 1 | 4 | 1 | 75.2 (provisória) |
 | 2026-11-28 | [DgTLFNHAD2L](https://www.instagram.com/reel/DgTLFNHAD2L/) | corte | deputada real sósia da senadora Camila Fuentes | GTA 6 colocou uma deputada de verdade dentro do jogo? | 1504 | 30.3% | 49% | 51 | 0 | 5 | 4 | 74.3 (h24) |
 | 2026-10-26 | [De-OrZegc5E](https://www.instagram.com/reel/De-OrZegc5E/) | corte | noticia/review | noticia | 1316 | 35.9% | 60% | 60 | 0 | 2 | 10 | 74.2 (h72) |
 | 2026-11-27 | [DgQl8dit7AR](https://www.instagram.com/reel/DgQl8dit7AR/) | corte | briga de casal: ex ligou pra polícia por GTA 6 na conta Xbox | polemica | 1706 | 30.3% | 52% | 52 | 1 | 3 | 0 | 73.8 (h24) |
@@ -399,9 +399,9 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | 2026-10-12 | [DeZjgTSD3Aw](https://www.instagram.com/reel/DeZjgTSD3Aw/) | corte | preco_compra | comparacao | 1237 | 35.7% | 42% | 44 | 0 | 2 | 1 | 69.2 (h24) |
 | 2026-11-18 | [Df5v6ZZK41B](https://www.instagram.com/reel/Df5v6ZZK41B/) | corte | mecanica/polemica: cheats so depois de zerar | em GTA 6 você não vai poder usar código de trapaça logo de cara | 1379 | 30.9% | 45% | 32 | 1 | 1 | 4 | 69.2 (h72) |
 | 2026-11-10 | [Dfk13A_BR61](https://www.instagram.com/reel/Dfk13A_BR61/) | corte | recorde de pré-venda na PlayStation Store + recursos do PS5 Pro | GTA 6 quebrou recorde antes de sair | 1313 | 42.2% | 49% | 32 | 1 | 1 | 5 | 69.0 (h72) |
-| 2026-11-30 | [DgXsXB8qXga](https://www.instagram.com/reel/DgXsXB8qXga/) | corte | 2ª atualização de GTA 6 arruma a chuva | saiu a segunda atualização de GTA 6 e a chuva finalmente tá do jeito certo | 1613 | 38.7% | 37% | 38 | 0 | 5 | 13 | 69.0 (provisória) |
+| 2026-11-30 | [DgXsXB8qXga](https://www.instagram.com/reel/DgXsXB8qXga/) | corte | 2ª atualização de GTA 6 arruma a chuva | saiu a segunda atualização de GTA 6 e a chuva finalmente tá do jeito certo | 1616 | 38.7% | 37% | 38 | 0 | 5 | 13 | 69.0 (h24) |
 | 2026-10-25 | [De787TrEaru](https://www.instagram.com/reel/De787TrEaru/) | corte | bastidores/desenvolvimento | revelacao | 1285 | 38.8% | 43% | 39 | 1 | 3 | 1 | 68.7 (h72) |
-| 2026-11-28 | [DgSh5y1IeBZ](https://www.instagram.com/reel/DgSh5y1IeBZ/) | corte | easter egg Scarface / arma secreta Little Friend W-10 | GTA 6 tem uma arma secreta escondida num motel | 1378 | 33.8% | 34% | 65 | 0 | 61 | 16 | 68.6 (h24) |
+| 2026-11-28 | [DgSh5y1IeBZ](https://www.instagram.com/reel/DgSh5y1IeBZ/) | corte | easter egg Scarface / arma secreta Little Friend W-10 | GTA 6 tem uma arma secreta escondida num motel | 1400 | 34.4% | 33% | 65 | 0 | 61 | 16 | 68.5 (h72) |
 | 2026-11-13 | [DfsjObMhd4q](https://www.instagram.com/reel/DfsjObMhd4q/) | corte | console_tecnico | pergunta | 1885 | 35.6% | 43% | 34 | 0 | 1 | 9 | 68.4 (h72) |
 | 2026-10-22 | [De0NOukCfyi](https://www.instagram.com/reel/De0NOukCfyi/) | corte | curiosidade/economia | numero chocante | 1450 | 38.9% | 37% | 43 | 1 | 0 | 6 | 68.2 (h72) |
 | 2026-10-27 | [DfA0VzqASHS](https://www.instagram.com/reel/DfA0VzqASHS/) | corte | alerta/utilidade | numero chocante | 1485 | 38.2% | 36% | 53 | 0 | 3 | 17 | 68.2 (h72) |
@@ -511,3 +511,7 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | 2026-10-25 | [De7oXfrik3d](https://www.instagram.com/reel/De7oXfrik3d/) | corte | marketing/bastidores | revelacao | 134 | 54.3% | 15% | 1 | 0 | 0 | 0 | 26.0 (h24) |
 | 2026-11-29 | [DgWEV7ihw6v](https://www.instagram.com/reel/DgWEV7ihw6v/) | corte | álbum de GTA 6 em 1º na Billboard 200 | o álbum de GTA 6 fez uma coisa que nenhum jogo da história tinha feito | 8 | 66.7% | 57% | 0 | 0 | 0 | 0 | 25.9 (h24) |
 | 2026-11-17 | [Df3LR72Aqvw](https://www.instagram.com/reel/Df3LR72Aqvw/) | corte | criadores/streamers | Arthur Morgan vai jogar GTA 6 | 118 | 64.2% | 15% | 0 | 0 | 0 | 0 | 17.0 (h72) |
+
+## Recentes (menos de 12 h, ainda sem nota)
+
+- [DgaQEa9hNr7](https://www.instagram.com/reel/DgaQEa9hNr7/): 5.9 h no ar, 1998 views, 34.2% pularam, 49% assistido, 37 curtidas
