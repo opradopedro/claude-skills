@@ -5728,9 +5728,9 @@
    "avgWatchTimeMs": null,
    "avgWatchedPct": 49.55,
    "skipRate": 29.2,
-   "durationSeconds": null,
-   "coletado": "2026-11-30T20:54Z",
-   "horas": 29.9
+   "durationSeconds": 29,
+   "coletado": "2026-12-01T00:00Z",
+   "horas": 33.0
   },
   "h24": {
    "playCount": 1824,
@@ -5750,17 +5750,30 @@
   "publicado": "2026-11-29T21:00:49.000Z",
   "legenda": "GTA 6 veio SEM DISCO na caixa… e mesmo assim quebrou recorde de venda física na ",
   "atual": {
-   "playCount": 1646,
+   "playCount": 1647,
    "likeCount": 17,
    "commentCount": 0,
    "shares": 0,
    "saves": 2,
    "avgWatchTimeMs": null,
-   "avgWatchedPct": 32.3,
-   "skipRate": 36.4,
-   "durationSeconds": null,
-   "coletado": "2026-11-30T20:54Z",
-   "horas": 23.9
+   "avgWatchedPct": 32.28,
+   "skipRate": 36.5,
+   "durationSeconds": 35,
+   "coletado": "2026-12-01T00:00Z",
+   "horas": 27.0
+  },
+  "h24": {
+   "playCount": 1647,
+   "likeCount": 17,
+   "commentCount": 0,
+   "shares": 0,
+   "saves": 2,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": 32.28,
+   "skipRate": 36.5,
+   "durationSeconds": 35,
+   "coletado": "2026-12-01T00:00Z",
+   "horas": 27.0
   }
  },
  "DgWEV7ihw6v": {
@@ -5773,28 +5786,58 @@
    "shares": 0,
    "saves": 0,
    "avgWatchTimeMs": null,
-   "avgWatchedPct": 56.7,
+   "avgWatchedPct": 56.73,
    "skipRate": 66.7,
-   "durationSeconds": null,
-   "coletado": "2026-11-30T20:54Z",
-   "horas": 20.9
+   "durationSeconds": 33,
+   "coletado": "2026-12-01T00:00Z",
+   "horas": 24.0
+  },
+  "h24": {
+   "playCount": 8,
+   "likeCount": 0,
+   "commentCount": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": 56.73,
+   "skipRate": 66.7,
+   "durationSeconds": 33,
+   "coletado": "2026-12-01T00:00Z",
+   "horas": 24.0
   }
  },
  "DgXsXB8qXga": {
   "publicado": "2026-11-30T15:10:17Z",
   "legenda": "GTA 6 recebeu a 2ª atualização e a CHUVA",
   "atual": {
-   "playCount": 1591,
-   "likeCount": 37,
+   "playCount": 1607,
+   "likeCount": 38,
    "commentCount": 0,
    "shares": 13,
    "saves": 5,
    "avgWatchTimeMs": null,
-   "avgWatchedPct": 36.99,
-   "skipRate": 38.3,
-   "durationSeconds": null,
-   "coletado": "2026-11-30T20:54Z",
-   "horas": 5.7
+   "avgWatchedPct": 37.24,
+   "skipRate": 38.6,
+   "durationSeconds": 36,
+   "coletado": "2026-12-01T00:00Z",
+   "horas": 8.8
+  }
+ },
+ "DgYUX6RBwSx": {
+  "publicado": "2026-11-30T20:59:30+0000",
+  "legenda": "",
+  "atual": {
+   "playCount": 217,
+   "likeCount": 3,
+   "commentCount": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": 39.34,
+   "skipRate": 32.8,
+   "durationSeconds": 32,
+   "coletado": "2026-12-01T00:00Z",
+   "horas": 3.0
   }
  }
 }
