@@ -5856,10 +5856,10 @@
    "saves": 5,
    "avgWatchTimeMs": null,
    "avgWatchedPct": 37.1,
-   "skipRate": null,
-   "durationSeconds": null,
-   "coletado": "2026-12-01T23:51Z",
-   "horas": 32.7
+   "skipRate": 38.7,
+   "durationSeconds": 36,
+   "coletado": "2026-12-02T14:52Z",
+   "horas": 47.7
   },
   "h24": {
    "playCount": 1616,
@@ -5879,17 +5879,17 @@
   "publicado": "2026-11-30T20:59:30+0000",
   "legenda": "",
   "atual": {
-   "playCount": 1462,
+   "playCount": 1464,
    "likeCount": 49,
    "commentCount": 1,
    "shares": 1,
    "saves": 4,
    "avgWatchTimeMs": null,
    "avgWatchedPct": 53.3,
-   "skipRate": null,
-   "durationSeconds": null,
-   "coletado": "2026-12-01T23:51Z",
-   "horas": 26.9
+   "skipRate": 30.7,
+   "durationSeconds": 32,
+   "coletado": "2026-12-02T14:52Z",
+   "horas": 41.9
   },
   "h24": {
    "playCount": 1462,
@@ -5916,44 +5916,74 @@
    "saves": 0,
    "avgWatchTimeMs": null,
    "avgWatchedPct": 25.8,
-   "skipRate": null,
-   "durationSeconds": null,
-   "coletado": "2026-12-01T23:51Z",
-   "horas": 23.7
+   "skipRate": 45.4,
+   "durationSeconds": 37,
+   "coletado": "2026-12-02T14:52Z",
+   "horas": 38.7
+  },
+  "h24": {
+   "playCount": 202,
+   "likeCount": 3,
+   "commentCount": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": 25.8,
+   "skipRate": 45.4,
+   "durationSeconds": 37,
+   "coletado": "2026-12-02T14:52Z",
+   "horas": 38.7
   }
  },
  "DgaQEa9hNr7": {
   "publicado": "2026-12-01T15:00:23Z",
   "legenda": "",
   "atual": {
-   "playCount": 2028,
-   "likeCount": 38,
+   "playCount": 2094,
+   "likeCount": 39,
    "commentCount": 0,
    "shares": 7,
-   "saves": 4,
+   "saves": 5,
    "avgWatchTimeMs": null,
-   "avgWatchedPct": 48.8,
-   "skipRate": null,
-   "durationSeconds": null,
-   "coletado": "2026-12-01T23:51Z",
-   "horas": 8.9
+   "avgWatchedPct": 49.1,
+   "skipRate": 33.9,
+   "durationSeconds": 34,
+   "coletado": "2026-12-02T14:52Z",
+   "horas": 23.9
   }
  },
  "Dga5xGHhbOM": {
   "publicado": "2026-12-01T21:04:46Z",
   "legenda": "",
   "atual": {
-   "playCount": 1307,
-   "likeCount": 42,
+   "playCount": 1691,
+   "likeCount": 51,
    "commentCount": 0,
-   "shares": 11,
-   "saves": 4,
+   "shares": 20,
+   "saves": 6,
    "avgWatchTimeMs": null,
-   "avgWatchedPct": 40.6,
-   "skipRate": null,
-   "durationSeconds": null,
-   "coletado": "2026-12-01T23:51Z",
-   "horas": 2.8
+   "avgWatchedPct": 42.0,
+   "skipRate": 38.6,
+   "durationSeconds": 36,
+   "coletado": "2026-12-02T14:52Z",
+   "horas": 17.8
+  }
+ },
+ "DgbOMWghQr8": {
+  "publicado": "2026-12-02T00:03:15+0000",
+  "legenda": "",
+  "atual": {
+   "playCount": 2036,
+   "likeCount": 33,
+   "commentCount": 0,
+   "shares": 2,
+   "saves": 0,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": 52.9,
+   "skipRate": 26.4,
+   "durationSeconds": 33,
+   "coletado": "2026-12-02T14:52Z",
+   "horas": 14.8
   }
  }
 }
