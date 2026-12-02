@@ -5764,12 +5764,12 @@
    "commentCount": 0,
    "shares": 0,
    "saves": 6,
-   "avgWatchTimeMs": null,
-   "avgWatchedPct": 49.6,
-   "skipRate": null,
-   "durationSeconds": null,
-   "coletado": "2026-12-01T23:51Z",
-   "horas": 56.9
+   "avgWatchTimeMs": 14393,
+   "avgWatchedPct": 49.63,
+   "skipRate": 29.4,
+   "durationSeconds": 29,
+   "coletado": "2026-12-02T20:51Z",
+   "horas": 77.9
   },
   "h24": {
    "playCount": 1824,
@@ -5783,6 +5783,19 @@
    "durationSeconds": null,
    "coletado": "2026-11-30T20:54Z",
    "horas": 29.9
+  },
+  "h72": {
+   "playCount": null,
+   "likeCount": null,
+   "commentCount": null,
+   "shares": 0,
+   "saves": 6,
+   "avgWatchTimeMs": 14393,
+   "avgWatchedPct": 49.63,
+   "skipRate": 29.4,
+   "durationSeconds": 29,
+   "coletado": "2026-12-02T20:51Z",
+   "horas": 77.9
   }
  },
  "DgVvuwAx-ES": {
@@ -5794,12 +5807,12 @@
    "commentCount": 0,
    "shares": 0,
    "saves": 2,
-   "avgWatchTimeMs": null,
-   "avgWatchedPct": 32.3,
-   "skipRate": null,
-   "durationSeconds": null,
-   "coletado": "2026-12-01T23:51Z",
-   "horas": 50.8
+   "avgWatchTimeMs": 11298,
+   "avgWatchedPct": 32.28,
+   "skipRate": 36.5,
+   "durationSeconds": 35,
+   "coletado": "2026-12-02T20:51Z",
+   "horas": 71.9
   },
   "h24": {
    "playCount": 1647,
@@ -5824,12 +5837,12 @@
    "commentCount": 0,
    "shares": 0,
    "saves": 0,
-   "avgWatchTimeMs": null,
-   "avgWatchedPct": 56.7,
-   "skipRate": null,
-   "durationSeconds": null,
-   "coletado": "2026-12-01T23:51Z",
-   "horas": 47.8
+   "avgWatchTimeMs": 18721,
+   "avgWatchedPct": 56.73,
+   "skipRate": 66.7,
+   "durationSeconds": 33,
+   "coletado": "2026-12-02T20:51Z",
+   "horas": 68.8
   },
   "h24": {
    "playCount": 8,
@@ -5854,12 +5867,12 @@
    "commentCount": 0,
    "shares": 13,
    "saves": 5,
-   "avgWatchTimeMs": null,
+   "avgWatchTimeMs": 13356,
    "avgWatchedPct": 37.1,
    "skipRate": 38.7,
    "durationSeconds": 36,
-   "coletado": "2026-12-02T14:52Z",
-   "horas": 47.7
+   "coletado": "2026-12-02T20:51Z",
+   "horas": 53.7
   },
   "h24": {
    "playCount": 1616,
@@ -5884,12 +5897,12 @@
    "commentCount": 1,
    "shares": 1,
    "saves": 4,
-   "avgWatchTimeMs": null,
-   "avgWatchedPct": 53.3,
+   "avgWatchTimeMs": 17041,
+   "avgWatchedPct": 53.25,
    "skipRate": 30.7,
    "durationSeconds": 32,
-   "coletado": "2026-12-02T14:52Z",
-   "horas": 41.9
+   "coletado": "2026-12-02T20:51Z",
+   "horas": 47.9
   },
   "h24": {
    "playCount": 1462,
@@ -5914,12 +5927,12 @@
    "commentCount": 0,
    "shares": 0,
    "saves": 0,
-   "avgWatchTimeMs": null,
-   "avgWatchedPct": 25.8,
+   "avgWatchTimeMs": 9539,
+   "avgWatchedPct": 25.78,
    "skipRate": 45.4,
    "durationSeconds": 37,
-   "coletado": "2026-12-02T14:52Z",
-   "horas": 38.7
+   "coletado": "2026-12-02T20:51Z",
+   "horas": 44.7
   },
   "h24": {
    "playCount": 202,
@@ -5939,51 +5952,81 @@
   "publicado": "2026-12-01T15:00:23Z",
   "legenda": "",
   "atual": {
-   "playCount": 2094,
+   "playCount": 2102,
    "likeCount": 39,
    "commentCount": 0,
    "shares": 7,
    "saves": 5,
-   "avgWatchTimeMs": null,
-   "avgWatchedPct": 49.1,
+   "avgWatchTimeMs": 16684,
+   "avgWatchedPct": 49.07,
    "skipRate": 33.9,
    "durationSeconds": 34,
-   "coletado": "2026-12-02T14:52Z",
-   "horas": 23.9
+   "coletado": "2026-12-02T20:51Z",
+   "horas": 29.9
+  },
+  "h24": {
+   "playCount": null,
+   "likeCount": null,
+   "commentCount": null,
+   "shares": 7,
+   "saves": 5,
+   "avgWatchTimeMs": 16684,
+   "avgWatchedPct": 49.07,
+   "skipRate": 33.9,
+   "durationSeconds": 34,
+   "coletado": "2026-12-02T20:51Z",
+   "horas": 29.9
   }
  },
  "Dga5xGHhbOM": {
   "publicado": "2026-12-01T21:04:46Z",
   "legenda": "",
   "atual": {
-   "playCount": 1691,
+   "playCount": 1707,
    "likeCount": 51,
    "commentCount": 0,
    "shares": 20,
-   "saves": 6,
-   "avgWatchTimeMs": null,
-   "avgWatchedPct": 42.0,
-   "skipRate": 38.6,
+   "saves": 7,
+   "avgWatchTimeMs": 15151,
+   "avgWatchedPct": 42.09,
+   "skipRate": 38.5,
    "durationSeconds": 36,
-   "coletado": "2026-12-02T14:52Z",
-   "horas": 17.8
+   "coletado": "2026-12-02T20:51Z",
+   "horas": 23.8
   }
  },
  "DgbOMWghQr8": {
   "publicado": "2026-12-02T00:03:15+0000",
   "legenda": "",
   "atual": {
-   "playCount": 2036,
+   "playCount": 2042,
    "likeCount": 33,
    "commentCount": 0,
    "shares": 2,
    "saves": 0,
-   "avgWatchTimeMs": null,
-   "avgWatchedPct": 52.9,
-   "skipRate": 26.4,
+   "avgWatchTimeMs": 17427,
+   "avgWatchedPct": 52.81,
+   "skipRate": 26.5,
    "durationSeconds": 33,
-   "coletado": "2026-12-02T14:52Z",
-   "horas": 14.8
+   "coletado": "2026-12-02T20:51Z",
+   "horas": 20.8
+  }
+ },
+ "Dgc05PQBEbp": {
+  "publicado": "2026-12-02T15:00:38Z",
+  "legenda": "3 PROFISSIONAIS de verdade foram conferir os detalhes de GTA 6",
+  "atual": {
+   "playCount": 144,
+   "likeCount": 0,
+   "commentCount": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatchTimeMs": 15575,
+   "avgWatchedPct": 40.99,
+   "skipRate": 44.8,
+   "durationSeconds": 38,
+   "coletado": "2026-12-02T20:51Z",
+   "horas": 5.9
   }
  }
 }
