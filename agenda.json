@@ -3252,7 +3252,7 @@
     {
       "data": "2026-12-03",
       "hora": "21:00",
-      "status": "pendente",
+      "status": "postado",
       "pasta": "producao/2026-12-03_2100",
       "arquivo": "radar_v155_gta6_quase_tres_protagonistas.mp4",
       "formato": "corte",
@@ -3260,7 +3260,16 @@
       "capa": "Era pra ter 3 protagonistas",
       "capa_t": 12.2,
       "roteiro": "Mano, GTA 6 quase teve três protagonistas, igual o GTA 5. Quem contou foi o Rob Nelson, um dos chefes da Rockstar. A ideia inicial era um trio, cada um com a sua vida, todos ligados. Depois eles pensaram em voltar pra um personagem só, e aí veio a pergunta: e se fosse um casal? Ele disse que esse foi o momento de virada. E tem mais: a galera achou nos arquivos do jogo umas texturas chamadas jogador três, com dois rostos e uma camisa havaiana. Você preferia o trio ou o casal? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
-      "capa_embutida": true
+      "capa_embutida": true,
+      "link": "https://www.instagram.com/reel/DggXKpcofaU/",
+      "postado_em": "2026-12-03T23:58Z",
+      "legenda": "GTA 6 era pra ter 3 PROTAGONISTAS, igual o GTA 5 😳👥 até a Rockstar mudar tudo pro casal… manda pra quem vai jogar com você 🎮\n\n🎙️ Rob Nelson, um dos chefes da Rockstar North, contou à Slant Magazine que o plano inicial era repetir o trio: três personagens com vidas separadas, mas ligadas.\n🔄 Depois o time pensou em voltar pra um protagonista só, e daí veio a pergunta: e se fosse um casal? Ele chamou isso de \"momento a-ha\".\n🤔 Em agosto ele já tinha dito à IGN que mais de três personagens diluiria a ligação do jogador com cada um.\n🗂️ No GTAForums, um usuário achou nos arquivos do jogo texturas chamadas \"player_three\", com dois rostos de idades diferentes e uma camisa havaiana azul. Só as texturas, nada jogável, então não dá pra cravar que eram desse trio.\n\nVocê preferia o trio ou o casal Jason e Lucia? Conta aqui 👇\n\nFonte: Rob Nelson à Slant Magazine, via GTA BOOM\n\n#gta6 #gtavi #rockstargames #jasonelucia #radargta6",
+      "ficha": {
+        "formato": "corte",
+        "tema": "bastidores/personagens",
+        "gancho": "revelacao_bastidor",
+        "origem": "GTA BOOM 03/12 (Rob Nelson à Slant Magazine)"
+      }
     }
   ]
 }
