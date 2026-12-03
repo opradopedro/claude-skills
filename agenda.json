@@ -3230,7 +3230,7 @@
     {
       "data": "2026-12-03",
       "hora": "18:00",
-      "status": "pendente",
+      "status": "postado",
       "pasta": "producao/2026-12-03_1800",
       "arquivo": "radar_v154_gta6_esvaziou_outros_jogos.mp4",
       "formato": "corte",
@@ -3245,7 +3245,9 @@
         "gancho": "numero_chocante",
         "origem": "GTA BOOM 03/12 16h36Z (Sensor Tower)"
       },
-      "capa_embutida": true
+      "capa_embutida": true,
+      "link": "https://www.instagram.com/reel/DggCbY3uMZs/",
+      "postado_em": "2026-12-03T20:57Z"
     }
   ]
 }
