@@ -5911,11 +5911,11 @@
    "shares": 1,
    "saves": 4,
    "avgWatchTimeMs": null,
-   "avgWatchedPct": 53.29,
+   "avgWatchedPct": 53.3,
    "skipRate": 30.7,
    "durationSeconds": null,
-   "coletado": "2026-12-03T20:51Z",
-   "horas": 71.9
+   "coletado": "2026-12-03T23:51Z",
+   "horas": 74.9
   },
   "h24": {
    "playCount": 1462,
@@ -5929,6 +5929,19 @@
    "durationSeconds": null,
    "coletado": "2026-12-01T23:51Z",
    "horas": 26.9
+  },
+  "h72": {
+   "playCount": 1465,
+   "likeCount": 49,
+   "commentCount": 1,
+   "shares": 1,
+   "saves": 4,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": 53.3,
+   "skipRate": 30.7,
+   "durationSeconds": null,
+   "coletado": "2026-12-03T23:51Z",
+   "horas": 74.9
   }
  },
  "DgYp8tlhUQp": {
@@ -5941,11 +5954,11 @@
    "shares": 0,
    "saves": 0,
    "avgWatchTimeMs": null,
-   "avgWatchedPct": 25.78,
+   "avgWatchedPct": 25.8,
    "skipRate": 45.4,
    "durationSeconds": null,
-   "coletado": "2026-12-03T20:51Z",
-   "horas": 68.7
+   "coletado": "2026-12-03T23:51Z",
+   "horas": 71.7
   },
   "h24": {
    "playCount": 202,
@@ -5971,11 +5984,11 @@
    "shares": 7,
    "saves": 5,
    "avgWatchTimeMs": null,
-   "avgWatchedPct": 49.02,
+   "avgWatchedPct": 49.0,
    "skipRate": 34,
    "durationSeconds": null,
-   "coletado": "2026-12-03T20:51Z",
-   "horas": 53.9
+   "coletado": "2026-12-03T23:51Z",
+   "horas": 56.9
   },
   "h24": {
    "playCount": null,
@@ -6001,11 +6014,11 @@
    "shares": 20,
    "saves": 7,
    "avgWatchTimeMs": null,
-   "avgWatchedPct": 42.16,
+   "avgWatchedPct": 42.2,
    "skipRate": 38.5,
    "durationSeconds": null,
-   "coletado": "2026-12-03T20:51Z",
-   "horas": 47.8
+   "coletado": "2026-12-03T23:51Z",
+   "horas": 50.8
   },
   "h24": {
    "playCount": 1710,
@@ -6031,11 +6044,11 @@
    "shares": 2,
    "saves": 0,
    "avgWatchTimeMs": null,
-   "avgWatchedPct": 52.79,
+   "avgWatchedPct": 52.8,
    "skipRate": 26.4,
    "durationSeconds": null,
-   "coletado": "2026-12-03T20:51Z",
-   "horas": 44.8
+   "coletado": "2026-12-03T23:51Z",
+   "horas": 47.8
   },
   "h24": {
    "playCount": 2044,
@@ -6061,11 +6074,11 @@
    "shares": 0,
    "saves": 0,
    "avgWatchTimeMs": null,
-   "avgWatchedPct": 43.33,
+   "avgWatchedPct": 43.3,
    "skipRate": 39.6,
    "durationSeconds": null,
-   "coletado": "2026-12-03T20:51Z",
-   "horas": 29.8
+   "coletado": "2026-12-03T23:51Z",
+   "horas": 32.9
   },
   "h24": {
    "playCount": 234,
@@ -6085,34 +6098,34 @@
   "publicado": "2026-12-03T14:58:46Z",
   "legenda": "GTA 6 virou caça ao tesouro: uma empresa vai pagar 25 MIL",
   "atual": {
-   "playCount": 733,
-   "likeCount": 12,
+   "playCount": 1231,
+   "likeCount": 36,
    "commentCount": 0,
-   "shares": 2,
-   "saves": 6,
+   "shares": 4,
+   "saves": 18,
    "avgWatchTimeMs": null,
-   "avgWatchedPct": 46.96,
-   "skipRate": 30.7,
+   "avgWatchedPct": 48.25,
+   "skipRate": 32.7,
    "durationSeconds": null,
-   "coletado": "2026-12-03T20:51Z",
-   "horas": 5.9
+   "coletado": "2026-12-03T23:51Z",
+   "horas": 8.9
   }
  },
  "DgdygNghlnG": {
   "publicado": "2026-12-02T23:59:22Z",
   "legenda": "GTA 6 pode ter custado até 16 MILHÕES",
   "atual": {
-   "playCount": 1221,
+   "playCount": 1225,
    "likeCount": 30,
    "commentCount": 1,
    "shares": 2,
    "saves": 1,
    "avgWatchTimeMs": null,
-   "avgWatchedPct": 42.55,
-   "skipRate": 34.2,
+   "avgWatchedPct": 42.5,
+   "skipRate": 34.3,
    "durationSeconds": null,
-   "coletado": "2026-12-03T20:51Z",
-   "horas": 20.9
+   "coletado": "2026-12-03T23:51Z",
+   "horas": 23.9
   }
  },
  "DgdeB-ozzcA": {
@@ -6125,11 +6138,41 @@
    "shares": 2,
    "saves": 4,
    "avgWatchTimeMs": null,
-   "avgWatchedPct": 47.17,
+   "avgWatchedPct": 47.2,
    "skipRate": 32.6,
    "durationSeconds": null,
-   "coletado": "2026-12-03T20:51Z",
-   "horas": 23.9
+   "coletado": "2026-12-03T23:51Z",
+   "horas": 26.9
+  },
+  "h24": {
+   "playCount": 1244,
+   "likeCount": 61,
+   "commentCount": 0,
+   "shares": 2,
+   "saves": 4,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": 47.2,
+   "skipRate": 32.6,
+   "durationSeconds": null,
+   "coletado": "2026-12-03T23:51Z",
+   "horas": 26.9
+  }
+ },
+ "DggCbY3uMZs": {
+  "publicado": "2026-12-03T20:56:49Z",
+  "legenda": "",
+  "atual": {
+   "playCount": 1240,
+   "likeCount": 53,
+   "commentCount": 1,
+   "shares": 0,
+   "saves": 2,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": 41.7,
+   "skipRate": 37,
+   "durationSeconds": null,
+   "coletado": "2026-12-03T23:51Z",
+   "horas": 2.9
   }
  }
 }
