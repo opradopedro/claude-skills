@@ -3296,7 +3296,7 @@
     {
       "data": "2026-12-04",
       "hora": "18:00",
-      "status": "pendente",
+      "status": "postado",
       "pasta": "producao/2026-12-04_1800",
       "arquivo": "radar_v157_gta6_esgota_ps5_recondicionado.mp4",
       "formato": "corte",
@@ -3304,7 +3304,16 @@
       "capa": "PS5 esgotou de vez",
       "capa_t": 4.0,
       "roteiro": "Mano, o GTA 6 tá esgotando PlayStation. A Sony vai vender PS5 recondicionado pra dar conta. O PS5 Slim digital sai por quatrocentos e noventa e nove dólares, cem a menos que o novo, e chega dia dezoito de dezembro. E os números assustam: o GTA 6 foi o primeiro jogo em setenta por cento dos PS5 novos na semana do lançamento, e passou de trinta e nove milhões de jogadores em quatro dias. Você compraria um console recondicionado? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
-      "capa_embutida": true
+      "capa_embutida": true,
+      "link": "https://www.instagram.com/reel/DgioLPLtqkF/",
+      "postado_em": "2026-12-04T21:06Z",
+      "legenda": "GTA 6 tá ESGOTANDO o PS5 😳🎮 e a Sony vai vender console RECONDICIONADO pra dar conta… manda pra quem vai jogar com você 🎮\n\n🛒 No PlayStation Direct (EUA), o PS5 Slim digital recondicionado sai por US$ 499, cerca de US$ 100 a menos que o novo. O com disco sai por US$ 549, e o PS5 Pro por US$ 849.\n📅 Os Slim chegam dia 18 de dezembro, com 1 TB, garantia de 12 meses e aviso de que podem ter pequenas marcas de uso.\n📊 Segundo a Sony, GTA 6 foi o primeiro jogo em 70% dos PS5 novos na semana de lançamento e passou de 39 milhões de jogadores no PS5 em só 4 dias.\n🔥 O PS5 Pro já tinha esgotado nos EUA dias depois do trailer Extended Look.\n\nVocê compraria um console recondicionado pra jogar GTA 6? Conta aqui 👇\n\nFonte: PlayStation Direct e PlayStation Blog, via GTA BOOM\n\n#gta6 #gtavi #ps5 #playstation #radargta6",
+      "ficha": {
+        "formato": "corte",
+        "tema": "mercado/consoles",
+        "gancho": "numero_impacto",
+        "origem": "GTA BOOM 03/12 (PlayStation Direct + PlayStation Blog)"
+      }
     }
   ]
 }
