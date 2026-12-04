@@ -3292,6 +3292,19 @@
         "gancho": "numero_impacto",
         "origem": "GTA BOOM 03/12 (Rob Nelson ao Washington Post)"
       }
+    },
+    {
+      "data": "2026-12-04",
+      "hora": "18:00",
+      "status": "pendente",
+      "pasta": "producao/2026-12-04_1800",
+      "arquivo": "radar_v157_gta6_esgota_ps5_recondicionado.mp4",
+      "formato": "corte",
+      "tema": "GTA 6 continua esgotando o PS5 e a Sony vai vender consoles recondicionados no PlayStation Direct (Slim digital US$ 499, com disco US$ 549, Pro US$ 849; saem 18/12); GTA 6 foi o 1º jogo em 70% dos PS5 novos na semana de lançamento e teve 39 mi de jogadores no PS5 em 4 dias (GTA BOOM 03/12; b-roll)",
+      "capa": "PS5 esgotou de vez",
+      "capa_t": 4.0,
+      "roteiro": "Mano, o GTA 6 tá esgotando PlayStation. A Sony vai vender PS5 recondicionado pra dar conta. O PS5 Slim digital sai por quatrocentos e noventa e nove dólares, cem a menos que o novo, e chega dia dezoito de dezembro. E os números assustam: o GTA 6 foi o primeiro jogo em setenta por cento dos PS5 novos na semana do lançamento, e passou de trinta e nove milhões de jogadores em quatro dias. Você compraria um console recondicionado? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
+      "capa_embutida": true
     }
   ]
 }

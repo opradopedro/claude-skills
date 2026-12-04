@@ -1,0 +1,958 @@
+{
+ "audio": "voz.mp3",
+ "out": "radar_v157_gta6_esgota_ps5_recondicionado.mp4",
+ "font": "../../assets/fonts/Anton.ttf",
+ "handle": "@radar.gta6br",
+ "scenes": [
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_183.mp4",
+   "start": 0.0,
+   "end": 1.651,
+   "layout": "full",
+   "cx": 0.686,
+   "pan": 1,
+   "ss": 0.0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_300.mp4",
+   "start": 1.651,
+   "end": 3.313,
+   "layout": "full",
+   "cx": 0.418,
+   "pan": -1,
+   "ss": 0.3
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_278.mp4",
+   "start": 3.313,
+   "end": 5.655,
+   "layout": "full",
+   "cx": 0.532,
+   "pan": 1,
+   "ss": 1.3
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_389.mp4",
+   "start": 5.655,
+   "end": 7.736,
+   "layout": "full",
+   "cx": 0.306,
+   "pan": -1,
+   "ss": 0.0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_260.mp4",
+   "start": 7.736,
+   "end": 9.898,
+   "layout": "full",
+   "cx": 0.0,
+   "pan": 1,
+   "ss": 0.0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_180.mp4",
+   "start": 9.898,
+   "end": 11.82,
+   "layout": "full",
+   "cx": 0.566,
+   "pan": -1,
+   "ss": 0.51
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_027.mp4",
+   "start": 11.82,
+   "end": 13.161,
+   "layout": "full",
+   "cx": 0.015,
+   "pan": 1,
+   "ss": 0.73
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_089.mp4",
+   "start": 13.161,
+   "end": 14.802,
+   "layout": "full",
+   "cx": 0.153,
+   "pan": -1,
+   "ss": 0.68
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_143.mp4",
+   "start": 14.802,
+   "end": 16.463,
+   "layout": "full",
+   "cx": 0.645,
+   "pan": 1,
+   "ss": 0.0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/QdBZY2fkU-0_001.mp4",
+   "start": 16.463,
+   "end": 18.185,
+   "layout": "full",
+   "cx": 0.237,
+   "pan": -1,
+   "ss": 0.24
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_320.mp4",
+   "start": 18.185,
+   "end": 20.126,
+   "layout": "full",
+   "cx": 0.681,
+   "pan": 1,
+   "ss": 0.3
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_044.mp4",
+   "start": 20.126,
+   "end": 22.028,
+   "layout": "full",
+   "cx": 0.275,
+   "pan": -1,
+   "ss": 0.76
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_280.mp4",
+   "start": 22.028,
+   "end": 23.449,
+   "layout": "full",
+   "cx": 0.415,
+   "pan": 1,
+   "ss": 0.3
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_092.mp4",
+   "start": 23.449,
+   "end": 25.951,
+   "layout": "full",
+   "cx": 0.279,
+   "pan": -1,
+   "ss": 0.75
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_074.mp4",
+   "start": 25.951,
+   "end": 28.173,
+   "layout": "full",
+   "cx": 0.729,
+   "pan": 1,
+   "ss": 1.35
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_091.mp4",
+   "start": 28.173,
+   "end": 29.654,
+   "layout": "full",
+   "cx": 0.628,
+   "pan": -1,
+   "ss": 0.63
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_211.mp4",
+   "start": 29.654,
+   "end": 31.48,
+   "layout": "full",
+   "cx": 0.461,
+   "pan": 1,
+   "ss": 1.26
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.05,
+   "end": 0.591,
+   "text": "MANO",
+   "hl": false,
+   "w": [
+    0.05
+   ]
+  },
+  {
+   "start": 0.591,
+   "end": 1.651,
+   "text": "O GTA 6 TÁ",
+   "hl": true,
+   "w": [
+    0.591,
+    0.711,
+    0.711,
+    1.511
+   ]
+  },
+  {
+   "start": 1.651,
+   "end": 3.313,
+   "text": "ESGOTANDO PLAYSTATION",
+   "hl": false,
+   "w": [
+    1.651,
+    2.352
+   ]
+  },
+  {
+   "start": 3.313,
+   "end": 3.813,
+   "text": "A SONY VAI",
+   "hl": false,
+   "w": [
+    3.313,
+    3.433,
+    3.693
+   ]
+  },
+  {
+   "start": 3.813,
+   "end": 5.655,
+   "text": "VENDER PS5 RECONDICIONADO",
+   "hl": true,
+   "w": [
+    3.813,
+    4.113,
+    4.734
+   ]
+  },
+  {
+   "start": 5.655,
+   "end": 6.816,
+   "text": "PRA DAR CONTA",
+   "hl": false,
+   "w": [
+    5.655,
+    5.815,
+    5.975
+   ]
+  },
+  {
+   "start": 6.816,
+   "end": 7.736,
+   "text": "O PS5 SLIM",
+   "hl": true,
+   "w": [
+    6.816,
+    6.896,
+    7.516
+   ]
+  },
+  {
+   "start": 7.736,
+   "end": 8.637,
+   "text": "DIGITAL SAI POR",
+   "hl": false,
+   "w": [
+    7.736,
+    8.317,
+    8.497
+   ]
+  },
+  {
+   "start": 8.637,
+   "end": 9.898,
+   "text": "QUATROCENTOS E NOVENTA",
+   "hl": false,
+   "w": [
+    8.637,
+    9.398,
+    9.458
+   ]
+  },
+  {
+   "start": 9.898,
+   "end": 11.139,
+   "text": "E NOVE DÓLARES",
+   "hl": false,
+   "w": [
+    9.898,
+    9.978,
+    10.258
+   ]
+  },
+  {
+   "start": 11.139,
+   "end": 11.82,
+   "text": "CEM A MENOS",
+   "hl": false,
+   "w": [
+    11.139,
+    11.399,
+    11.499
+   ]
+  },
+  {
+   "start": 11.82,
+   "end": 12.56,
+   "text": "QUE O NOVO",
+   "hl": false,
+   "w": [
+    11.82,
+    11.92,
+    12.0
+   ]
+  },
+  {
+   "start": 12.56,
+   "end": 13.161,
+   "text": "E CHEGA DIA",
+   "hl": false,
+   "w": [
+    12.56,
+    12.66,
+    12.981
+   ]
+  },
+  {
+   "start": 13.161,
+   "end": 14.802,
+   "text": "DEZOITO DE DEZEMBRO",
+   "hl": false,
+   "w": [
+    13.161,
+    13.701,
+    13.821
+   ]
+  },
+  {
+   "start": 14.802,
+   "end": 15.543,
+   "text": "E OS NÚMEROS",
+   "hl": false,
+   "w": [
+    14.802,
+    14.902,
+    15.062
+   ]
+  },
+  {
+   "start": 15.543,
+   "end": 16.463,
+   "text": "ASSUSTAM",
+   "hl": false,
+   "w": [
+    15.543
+   ]
+  },
+  {
+   "start": 16.463,
+   "end": 17.364,
+   "text": "O GTA 6 FOI",
+   "hl": true,
+   "w": [
+    16.463,
+    16.544,
+    16.544,
+    17.204
+   ]
+  },
+  {
+   "start": 17.364,
+   "end": 18.185,
+   "text": "O PRIMEIRO JOGO",
+   "hl": false,
+   "w": [
+    17.364,
+    17.444,
+    17.905
+   ]
+  },
+  {
+   "start": 18.185,
+   "end": 19.046,
+   "text": "EM SETENTA POR",
+   "hl": false,
+   "w": [
+    18.185,
+    18.305,
+    18.845
+   ]
+  },
+  {
+   "start": 19.046,
+   "end": 20.126,
+   "text": "CENTO DOS PS5",
+   "hl": true,
+   "w": [
+    19.046,
+    19.326,
+    19.486
+   ]
+  },
+  {
+   "start": 20.126,
+   "end": 21.067,
+   "text": "NOVOS NA SEMANA",
+   "hl": false,
+   "w": [
+    20.126,
+    20.507,
+    20.647
+   ]
+  },
+  {
+   "start": 21.067,
+   "end": 22.028,
+   "text": "DO LANÇAMENTO",
+   "hl": false,
+   "w": [
+    21.067,
+    21.147
+   ]
+  },
+  {
+   "start": 22.028,
+   "end": 22.669,
+   "text": "E PASSOU DE",
+   "hl": false,
+   "w": [
+    22.028,
+    22.148,
+    22.508
+   ]
+  },
+  {
+   "start": 22.669,
+   "end": 23.449,
+   "text": "TRINTA E NOVE",
+   "hl": false,
+   "w": [
+    22.669,
+    23.009,
+    23.109
+   ]
+  },
+  {
+   "start": 23.449,
+   "end": 24.61,
+   "text": "MILHÕES DE JOGADORES",
+   "hl": false,
+   "w": [
+    23.449,
+    23.93,
+    24.03
+   ]
+  },
+  {
+   "start": 24.61,
+   "end": 25.951,
+   "text": "EM QUATRO DIAS",
+   "hl": false,
+   "w": [
+    24.61,
+    24.73,
+    25.111
+   ]
+  },
+  {
+   "start": 25.951,
+   "end": 26.712,
+   "text": "VOCÊ COMPRARIA UM",
+   "hl": false,
+   "w": [
+    25.951,
+    26.191,
+    26.652
+   ]
+  },
+  {
+   "start": 26.712,
+   "end": 28.173,
+   "text": "CONSOLE RECONDICIONADO?",
+   "hl": false,
+   "w": [
+    26.712,
+    27.092
+   ]
+  },
+  {
+   "start": 28.173,
+   "end": 28.734,
+   "text": "MANDA PRA QUEM",
+   "hl": false,
+   "w": [
+    28.173,
+    28.433,
+    28.573
+   ]
+  },
+  {
+   "start": 28.734,
+   "end": 29.654,
+   "text": "VAI JOGAR GTA 6",
+   "hl": true,
+   "w": [
+    28.734,
+    28.854,
+    29.134,
+    29.134
+   ]
+  },
+  {
+   "start": 29.654,
+   "end": 30.395,
+   "text": "COM VOCÊ E",
+   "hl": false,
+   "w": [
+    29.654,
+    29.774,
+    30.255
+   ]
+  },
+  {
+   "start": 30.395,
+   "end": 30.985,
+   "text": "SEGUE O RADAR",
+   "hl": false,
+   "w": [
+    30.395,
+    30.635,
+    30.675
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "txt": "Mano,",
+   "falado": "Mano",
+   "tela": 0.05
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 0.591
+  },
+  {
+   "txt": "GTA 6",
+   "falado": "ge te a seis",
+   "tela": 0.711
+  },
+  {
+   "txt": "tá",
+   "falado": "tá",
+   "tela": 1.511
+  },
+  {
+   "txt": "esgotando",
+   "falado": "esgotando",
+   "tela": 1.651
+  },
+  {
+   "txt": "PlayStation.",
+   "falado": "plei stei xon",
+   "tela": 2.352
+  },
+  {
+   "txt": "A",
+   "falado": "A",
+   "tela": 3.313
+  },
+  {
+   "txt": "Sony",
+   "falado": "Sony",
+   "tela": 3.433
+  },
+  {
+   "txt": "vai",
+   "falado": "vai",
+   "tela": 3.693
+  },
+  {
+   "txt": "vender",
+   "falado": "vender",
+   "tela": 3.813
+  },
+  {
+   "txt": "PS5",
+   "falado": "pe esse cinco",
+   "tela": 4.113
+  },
+  {
+   "txt": "recondicionado",
+   "falado": "recondicionado",
+   "tela": 4.734
+  },
+  {
+   "txt": "pra",
+   "falado": "pra",
+   "tela": 5.655
+  },
+  {
+   "txt": "dar",
+   "falado": "dar",
+   "tela": 5.815
+  },
+  {
+   "txt": "conta.",
+   "falado": "conta",
+   "tela": 5.975
+  },
+  {
+   "txt": "O",
+   "falado": "O",
+   "tela": 6.816
+  },
+  {
+   "txt": "PS5",
+   "falado": "pe esse cinco",
+   "tela": 6.896
+  },
+  {
+   "txt": "Slim",
+   "falado": "Slim",
+   "tela": 7.516
+  },
+  {
+   "txt": "digital",
+   "falado": "digital",
+   "tela": 7.736
+  },
+  {
+   "txt": "sai",
+   "falado": "sai",
+   "tela": 8.317
+  },
+  {
+   "txt": "por",
+   "falado": "por",
+   "tela": 8.497
+  },
+  {
+   "txt": "quatrocentos",
+   "falado": "quatrocentos",
+   "tela": 8.637
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 9.398
+  },
+  {
+   "txt": "noventa",
+   "falado": "noventa",
+   "tela": 9.458
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 9.898
+  },
+  {
+   "txt": "nove",
+   "falado": "nove",
+   "tela": 9.978
+  },
+  {
+   "txt": "dólares,",
+   "falado": "dólares",
+   "tela": 10.258
+  },
+  {
+   "txt": "cem",
+   "falado": "cem",
+   "tela": 11.139
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 11.399
+  },
+  {
+   "txt": "menos",
+   "falado": "menos",
+   "tela": 11.499
+  },
+  {
+   "txt": "que",
+   "falado": "que",
+   "tela": 11.82
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 11.92
+  },
+  {
+   "txt": "novo,",
+   "falado": "novo",
+   "tela": 12.0
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 12.56
+  },
+  {
+   "txt": "chega",
+   "falado": "chega",
+   "tela": 12.66
+  },
+  {
+   "txt": "dia",
+   "falado": "dia",
+   "tela": 12.981
+  },
+  {
+   "txt": "dezoito",
+   "falado": "dezoito",
+   "tela": 13.161
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 13.701
+  },
+  {
+   "txt": "dezembro.",
+   "falado": "dezembro",
+   "tela": 13.821
+  },
+  {
+   "txt": "E",
+   "falado": "E",
+   "tela": 14.802
+  },
+  {
+   "txt": "os",
+   "falado": "os",
+   "tela": 14.902
+  },
+  {
+   "txt": "números",
+   "falado": "números",
+   "tela": 15.062
+  },
+  {
+   "txt": "assustam:",
+   "falado": "assustam",
+   "tela": 15.543
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 16.463
+  },
+  {
+   "txt": "GTA 6",
+   "falado": "ge te a seis",
+   "tela": 16.544
+  },
+  {
+   "txt": "foi",
+   "falado": "foi",
+   "tela": 17.204
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 17.364
+  },
+  {
+   "txt": "primeiro",
+   "falado": "primeiro",
+   "tela": 17.444
+  },
+  {
+   "txt": "jogo",
+   "falado": "jogo",
+   "tela": 17.905
+  },
+  {
+   "txt": "em",
+   "falado": "em",
+   "tela": 18.185
+  },
+  {
+   "txt": "setenta",
+   "falado": "setenta",
+   "tela": 18.305
+  },
+  {
+   "txt": "por",
+   "falado": "por",
+   "tela": 18.845
+  },
+  {
+   "txt": "cento",
+   "falado": "cento",
+   "tela": 19.046
+  },
+  {
+   "txt": "dos",
+   "falado": "dos",
+   "tela": 19.326
+  },
+  {
+   "txt": "PS5",
+   "falado": "pe esse cinco",
+   "tela": 19.486
+  },
+  {
+   "txt": "novos",
+   "falado": "novos",
+   "tela": 20.126
+  },
+  {
+   "txt": "na",
+   "falado": "na",
+   "tela": 20.507
+  },
+  {
+   "txt": "semana",
+   "falado": "semana",
+   "tela": 20.647
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 21.067
+  },
+  {
+   "txt": "lançamento,",
+   "falado": "lançamento",
+   "tela": 21.147
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 22.028
+  },
+  {
+   "txt": "passou",
+   "falado": "passou",
+   "tela": 22.148
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 22.508
+  },
+  {
+   "txt": "trinta",
+   "falado": "trinta",
+   "tela": 22.669
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 23.009
+  },
+  {
+   "txt": "nove",
+   "falado": "nove",
+   "tela": 23.109
+  },
+  {
+   "txt": "milhões",
+   "falado": "milhões",
+   "tela": 23.449
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 23.93
+  },
+  {
+   "txt": "jogadores",
+   "falado": "jogadores",
+   "tela": 24.03
+  },
+  {
+   "txt": "em",
+   "falado": "em",
+   "tela": 24.61
+  },
+  {
+   "txt": "quatro",
+   "falado": "quatro",
+   "tela": 24.73
+  },
+  {
+   "txt": "dias.",
+   "falado": "dias",
+   "tela": 25.111
+  },
+  {
+   "txt": "Você",
+   "falado": "Você",
+   "tela": 25.951
+  },
+  {
+   "txt": "compraria",
+   "falado": "compraria",
+   "tela": 26.191
+  },
+  {
+   "txt": "um",
+   "falado": "um",
+   "tela": 26.652
+  },
+  {
+   "txt": "console",
+   "falado": "console",
+   "tela": 26.712
+  },
+  {
+   "txt": "recondicionado?",
+   "falado": "recondicionado",
+   "tela": 27.092
+  },
+  {
+   "txt": "Manda",
+   "falado": "Manda",
+   "tela": 28.173
+  },
+  {
+   "txt": "pra",
+   "falado": "pra",
+   "tela": 28.433
+  },
+  {
+   "txt": "quem",
+   "falado": "quem",
+   "tela": 28.573
+  },
+  {
+   "txt": "vai",
+   "falado": "vai",
+   "tela": 28.734
+  },
+  {
+   "txt": "jogar",
+   "falado": "jogar",
+   "tela": 28.854
+  },
+  {
+   "txt": "GTA 6",
+   "falado": "ge te a seis",
+   "tela": 29.134
+  },
+  {
+   "txt": "com",
+   "falado": "com",
+   "tela": 29.654
+  },
+  {
+   "txt": "você",
+   "falado": "você",
+   "tela": 29.774
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 30.255
+  },
+  {
+   "txt": "segue",
+   "falado": "segue",
+   "tela": 30.395
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 30.635
+  },
+  {
+   "txt": "Radar.",
+   "falado": "Radar",
+   "tela": 30.675
+  }
+ ]
+}
