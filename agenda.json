@@ -3342,7 +3342,7 @@
     {
       "data": "2026-12-05",
       "hora": "12:00",
-      "status": "pendente",
+      "status": "postado",
       "pasta": "producao/2026-12-05_1200",
       "arquivo": "radar_v159_gta6_site_roupas_gtafits.mp4",
       "formato": "corte",
@@ -3350,7 +3350,17 @@
       "capa": "Bota de 3.599 dólares",
       "capa_t": 13.8,
       "roteiro": "Mano, os fãs de GTA 6 criaram um site só pras roupas do jogo. Chama GTA Fits. Você sobe o seu look do Jason ou da Lucia, marca cada peça, e o site mostra em qual loja do jogo comprar. Tem mapa com mais de duzentos lugares, de loja de roupa a barbearia e estúdio de tatuagem. E olha o preço: um look da Lucia sai por três mil seiscentos e cinquenta dólares, e só a bota custa três mil quinhentos e noventa e nove. Você gastaria isso numa bota? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
-      "capa_embutida": true
+      "capa_embutida": true,
+      "link": "https://www.instagram.com/reel/Dgkkw3ZhO2m/",
+      "postado_em": "2026-12-05T12:15:00-03:00",
+      "legenda": "GTA 6 ganhou um site SÓ pras roupas do jogo 😳👢 e um look da Lucia custa 3.650 dólares, só a bota sai 3.599… manda pra quem vai jogar com você 🎮\n\n👕 O GTA Fits foi criado por fãs: você sobe o look do Jason ou da Lucia, marca cada peça e o site mostra em qual loja do jogo comprar.\n🗺️ Tem mapa com mais de 200 locais de Leonida: lojas de roupa, barbearias, salões e estúdios de tatuagem.\n🛍️ São 67 lojas de roupa no mapa, de brechó a loja de gala, e mais 17 de sapato.\n\nVocê gastaria tudo isso numa bota? 👇\n(fonte: GTA BOOM)\n\n#gta6 #gtavi #rockstargames #gamer #radargta6",
+      "ficha": {
+        "formato": "corte",
+        "tema": "site de fãs GTA Fits com as roupas do jogo",
+        "gancho": "bota de US$ 3.599 da Lucia",
+        "origem": "GTA BOOM 03/12",
+        "fonte": "https://www.gtaboom.com/gta-6-fans-built-a-site-that-shows-where-to-buy-every-in-game-outfit-1165"
+      }
     }
   ]
 }
