@@ -3338,6 +3338,19 @@
         "broll": "trocados _064 _106 _123 _199 _071 _085 por _300 _320 _280 _213 _140 _208",
         "media_id": "18122522723324248"
       }
+    },
+    {
+      "data": "2026-12-05",
+      "hora": "12:00",
+      "status": "pendente",
+      "pasta": "producao/2026-12-05_1200",
+      "arquivo": "radar_v159_gta6_site_roupas_gtafits.mp4",
+      "formato": "corte",
+      "tema": "Fãs criaram o GTA Fits (gtafits.com, de Daniel Luu/@squishguin, cofundador do Nookazon): sobe o look do Jason/Lucia, marca as peças e mostra a loja do jogo; mapa com 200+ locais (lojas, barbearias, tatuagem); look da Lucia de US$ 3.650 com bota de US$ 3.599 (GTA BOOM 03/12; b-roll)",
+      "capa": "Bota de 3.599 dólares",
+      "capa_t": 13.8,
+      "roteiro": "Mano, os fãs de GTA 6 criaram um site só pras roupas do jogo. Chama GTA Fits. Você sobe o seu look do Jason ou da Lucia, marca cada peça, e o site mostra em qual loja do jogo comprar. Tem mapa com mais de duzentos lugares, de loja de roupa a barbearia e estúdio de tatuagem. E olha o preço: um look da Lucia sai por três mil seiscentos e cinquenta dólares, e só a bota custa três mil quinhentos e noventa e nove. Você gastaria isso numa bota? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
+      "capa_embutida": true
     }
   ]
 }
