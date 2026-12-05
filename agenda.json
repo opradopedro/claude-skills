@@ -3384,6 +3384,27 @@
         "origem": "GTA BOOM 03/12 (Washington Post)",
         "fonte": "https://www.gtaboom.com/rob-nelson-reveals-the-hardest-choices-behind-gta-6-story-missions-e4ec"
       }
+    },
+    {
+      "data": "2026-12-05",
+      "hora": "21:00",
+      "status": "pendente",
+      "pasta": "producao/2026-12-05_2100",
+      "arquivo": "radar_v161_gta6_takedown_ports_pc.mp4",
+      "formato": "corte",
+      "tema": "Take-Two derrubou ~14 mil repositórios no GitHub (22 notificações desde 24/11: Leonida, VIctory, VIctory-NVIDIA, Vice-Tay) de ports não oficiais de PC feitos com o build vazado do console; notificações de dezembro falam em 'prior to Take-Two's commercial release', lido como dica do PC (GamesBeat: 1º tri 2027, sem anúncio); todo download de PC hoje é golpe/vazamento (GTA BOOM 05/12; b-roll)",
+      "capa": "14 mil piratas derrubados",
+      "capa_t": 23.8,
+      "roteiro": "Mano, a Take-Two tá derrubando os GTA 6 piratas de PC, e isso pode ser uma dica. Desde novembro, ela já mandou tirar do ar uns catorze mil repositórios com versões não oficiais, que tentavam rodar no computador o jogo vazado do console. O detalhe tá na notificação: ela fala em projetos feitos antes do lançamento comercial. Pra muita gente, é sinal de que o GTA 6 oficial de PC tá vindo, talvez no começo de dois mil e vinte e sete. E cuidado: todo download de GTA 6 pra PC hoje é golpe ou vazamento. Você espera o PC ou já joga no console? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
+      "legenda": "A Take-Two já derrubou 14 MIL versões piratas de GTA 6 pra PC 😳💻 e um detalhe na notificação pode ser dica da versão oficial… manda pra quem vai jogar com você 🎮\n\n🚫 Desde 24/11, a Take-Two mandou 22 notificações ao GitHub contra ports não oficiais feitos com o jogo vazado do console (Leonida, VIctory e outros): cerca de 14 mil repositórios fora do ar.\n🧐 Nas notificações de dezembro aparece a frase \"antes do lançamento comercial da Take-Two\", e muita gente leu isso como sinal do GTA 6 de PC. Fontes falam no começo de 2027, mas não tem anúncio oficial.\n⚠️ Hoje não existe GTA 6 oficial pra PC: qualquer download é vazamento ou golpe.\n\nVocê espera o PC ou já tá jogando no console? 👇\n\nFonte: GTA BOOM / notificações DMCA no GitHub\n\n#gta6 #gtavi #rockstargames #gamer #radargta6",
+      "ficha": {
+        "fonte": "https://www.gtaboom.com/take-two-just-hinted-at-gta-6-on-pc-while-taking-down-14000-unofficial-ports-2bd9",
+        "formato": "corte",
+        "tema": "Take-Two derruba ports piratas de PC",
+        "gancho": "Take-Two tá derrubando os GTA 6 piratas de PC, e isso pode ser uma dica",
+        "origem": "GTA BOOM 05/12"
+      },
+      "capa_embutida": true
     }
   ]
 }
