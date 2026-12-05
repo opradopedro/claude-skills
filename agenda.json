@@ -1615,7 +1615,7 @@
       "formato": "corte",
       "tema": "Sony e Back Market oferecem até US$ 400 por PS5 usado (excelente estado, 2 controles) antes do GTA 6; aviso pelo app PlayStation, só EUA, até 31/12 (BGR 05/11, HotHardware, TweakTown)",
       "capa": "Sony quer seu PS5 usado",
-      "capa_t": 8.5,
+      "capa_t": 4.0, "capa_embutida": true,
       "capa_embutida": true,
       "link": "https://www.instagram.com/reel/DfdblCrDJ6B/",
       "hora_real": "21:07",
@@ -1800,7 +1800,7 @@
       "formato": "corte",
       "tema": "GTA VI: The Goodtime State - Vice City Collection, caixa de merch de US$ 399,99 (£349,99) sem o jogo, só na Rockstar Store, 1 por pessoa, 11 itens, chega 19/11 (GTA BOOM, TechRadar)",
       "capa": "399 dólares sem jogo",
-      "capa_t": 8.5,
+      "capa_t": 4.0, "capa_embutida": true,
       "legenda": "GTA 6 tem uma caixa de quase 400 dólares… e o jogo nem vem dentro 💸😳 a Rockstar tá vendendo a Vice City Collection só na loja dela\n\n📦 US$ 399,99 (no Reino Unido, £349,99), uma por pessoa\n🐊 11 itens: boneco do jacaré Macca com esconderijo na base, óculos Oakley, boné New Era, bolsa, mapa oficial de Leonida, broches, adesivos e copinho de shot\n🚚 Chega dia 19/11, junto com o lançamento\n🎮 O jogo? Compra separado\n\nVale ou é loucura? 👇\nManda pra quem vai jogar GTA 6 com você 🎮\n\nFonte: Rockstar Store, via GTA BOOM e TechRadar\n\n#gta6 #gtavi #rockstargames #vicecity #games",
       "ficha": {
         "formato": "corte",
@@ -3302,7 +3302,7 @@
       "formato": "corte",
       "tema": "GTA 6 continua esgotando o PS5 e a Sony vai vender consoles recondicionados no PlayStation Direct (Slim digital US$ 499, com disco US$ 549, Pro US$ 849; saem 18/12); GTA 6 foi o 1º jogo em 70% dos PS5 novos na semana de lançamento e teve 39 mi de jogadores no PS5 em 4 dias (GTA BOOM 03/12; b-roll)",
       "capa": "PS5 esgotou de vez",
-      "capa_t": 4.0,
+      "capa_t": 4.0, "capa_embutida": true,
       "roteiro": "Mano, o GTA 6 tá esgotando PlayStation. A Sony vai vender PS5 recondicionado pra dar conta. O PS5 Slim digital sai por quatrocentos e noventa e nove dólares, cem a menos que o novo, e chega dia dezoito de dezembro. E os números assustam: o GTA 6 foi o primeiro jogo em setenta por cento dos PS5 novos na semana do lançamento, e passou de trinta e nove milhões de jogadores em quatro dias. Você compraria um console recondicionado? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
       "capa_embutida": true,
       "link": "https://www.instagram.com/reel/DgioLPLtqkF/",
@@ -3361,6 +3361,18 @@
         "origem": "GTA BOOM 03/12",
         "fonte": "https://www.gtaboom.com/gta-6-fans-built-a-site-that-shows-where-to-buy-every-in-game-outfit-1165"
       }
+    },
+    {
+      "data": "2026-12-05",
+      "hora": "18:00",
+      "status": "pendente",
+      "pasta": "producao/2026-12-05_1800",
+      "arquivo": "radar_v160_gta6_missao_mais_dificil_sem_tiro.mp4",
+      "formato": "corte",
+      "tema": "Rob Nelson (Rockstar) ao Washington Post: as missões mais difíceis de fazer em GTA 6 foram as do dia a dia sem tiro, como a festa de boas-vindas no bar Rusty Anchor ('ficamos nervosos com essa missão'); fuga da Lucia da polícia ia ter rota fixa e ele pediu procurado normal ('quero pular na água e ver o que acontece') (GTA BOOM 03/12; b-roll)",
+      "capa": "A missão mais difícil",
+      "capa_t": 4.0, "capa_embutida": true,
+      "roteiro": "Mano, a Rockstar revelou qual foi a missão mais difícil de fazer em GTA 6, e ela não tem tiro nenhum. Segundo o Rob Nelson, o pior foram as missões do dia a dia, tipo a festa de boas-vindas no bar Rusty Anchor, cheia de escolhas. Ele disse que a equipe ficou nervosa com essa. E tem mais: a fuga da Lucia da polícia ia ter caminho fixo, mas ele brigou pra virar procurado normal, pra você poder pular na água e ver o que acontece. Você prefere missão livre ou roteirizada? Manda pra quem vai jogar GTA 6 com você e segue o Radar."
     }
   ]
 }
