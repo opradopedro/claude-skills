@@ -3388,7 +3388,7 @@
     {
       "data": "2026-12-05",
       "hora": "21:00",
-      "status": "pendente",
+      "status": "postado",
       "pasta": "producao/2026-12-05_2100",
       "arquivo": "radar_v161_gta6_takedown_ports_pc.mp4",
       "formato": "corte",
@@ -3404,7 +3404,9 @@
         "gancho": "Take-Two tá derrubando os GTA 6 piratas de PC, e isso pode ser uma dica",
         "origem": "GTA BOOM 05/12"
       },
-      "capa_embutida": true
+      "capa_embutida": true,
+      "link": "https://www.instagram.com/reel/DglhHdqT17n/",
+      "postado_em": "2026-12-05T21:01:00-03:00"
     }
   ]
 }
