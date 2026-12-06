@@ -3411,14 +3411,26 @@
     {
       "data": "2026-12-06",
       "hora": "12:00",
-      "status": "pendente",
+      "status": "postado",
       "pasta": "producao/2026-12-06_1200",
       "arquivo": "radar_v162_gta6_merch_rockstar_store.mp4",
       "formato": "corte",
       "tema": "Rockstar Store põe 31 itens novos da coleção GTA VI, muitos antes exclusivos da loja temporária da Selfridges em Londres (9-28/11) e mais baratos online: jaqueta Starter Manatees US$ 199,99 (£280 lá), camisa Manatees esgotou em minutos, taco I Heart VC US$ 249,99, jaqueta Golden Bear US$ 799,99, pôster do mapa US$ 0,99 (GTA BOOM 03/12, Newswire)",
       "capa": "Jaqueta de 800 dólares",
       "capa_t": 25.6,
-      "roteiro": "Mano, a Rockstar Store colocou trinta e um produtos novos de GTA 6, e muita coisa só existia numa loja em Londres. As peças da loja temporária da Selfridges agora saem online, e mais baratas do que lá. A jaqueta dos Vice City Manatees custa duzentos dólares, a camisa do time esgotou em minutos, e tem até taco de beisebol I Heart VC por duzentos e cinquenta. O mais caro é a jaqueta Golden Bear, oitocentos dólares. E o pôster do mapa de Leonida sai por noventa e nove centavos. Você pagaria oitocentos dólares numa jaqueta de GTA, sim ou não? Manda pra quem vai jogar GTA 6 com você e segue o Radar."
+      "roteiro": "Mano, a Rockstar Store colocou trinta e um produtos novos de GTA 6, e muita coisa só existia numa loja em Londres. As peças da loja temporária da Selfridges agora saem online, e mais baratas do que lá. A jaqueta dos Vice City Manatees custa duzentos dólares, a camisa do time esgotou em minutos, e tem até taco de beisebol I Heart VC por duzentos e cinquenta. O mais caro é a jaqueta Golden Bear, oitocentos dólares. E o pôster do mapa de Leonida sai por noventa e nove centavos. Você pagaria oitocentos dólares numa jaqueta de GTA, sim ou não? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
+      "capa_embutida": true,
+      "link": "https://www.instagram.com/reel/DgnIOxCT07U/",
+      "postado_em": "2026-12-06T12:06:00-03:00",
+      "legenda": "GTA 6 ganhou 31 produtos novos na loja da Rockstar 😳🧥 e a jaqueta mais cara sai por 800 DÓLARES… manda pra quem vai jogar GTA 6 com você!",
+      "ficha": {
+        "formato": "corte",
+        "tema": "merch nova da coleção GTA VI na Rockstar Store",
+        "gancho": "preco_impacto (jaqueta de US$ 800)",
+        "origem": "GTA BOOM 03/12 + Rockstar Newswire",
+        "fonte": "https://gtaboom.com/new-gta-6-merch-brings-selfridges-exclusives-online-to-the-rockstar-store-3940",
+        "imagens": "fotos oficiais dos produtos (Rockstar) nas falas"
+      }
     }
   ]
 }
