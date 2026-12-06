@@ -3435,7 +3435,7 @@
     {
       "data": "2026-12-06",
       "hora": "18:00",
-      "status": "pendente",
+      "status": "postado",
       "pasta": "producao/2026-12-06_1800",
       "arquivo": "radar_v163_gta6_musica_game_awards.mp4",
       "formato": "corte",
@@ -3450,7 +3450,10 @@
         "tema": "Show da música de GTA 6 no The Game Awards",
         "gancho": "a música de GTA 6 vai subir no palco do The Game Awards",
         "origem": "GTA BOOM 06/12"
-      }
+      },
+      "capa_embutida": true,
+      "link": "https://www.instagram.com/reel/DgnxDbBPWZU/",
+      "postado_em": "2026-12-06T17:59:00-03:00"
     }
   ]
 }
