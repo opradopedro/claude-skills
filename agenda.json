@@ -3458,7 +3458,7 @@
     {
       "data": "2026-12-06",
       "hora": "21:00",
-      "status": "pendente",
+      "status": "postado",
       "pasta": "producao/2026-12-06_2100",
       "arquivo": "radar_v164_gta6_brian_15mil_falas.mp4",
       "formato": "corte",
@@ -3474,7 +3474,9 @@
         "gancho": "o ator do Brian em GTA 6 gravou quinze mil falas",
         "origem": "GTA BOOM 06/12"
       },
-      "capa_embutida": true
+      "capa_embutida": true,
+      "link": "https://www.instagram.com/reel/DgoGOyhz66l/",
+      "postado_em": "2026-12-06T21:04:00-03:00"
     }
   ]
 }
