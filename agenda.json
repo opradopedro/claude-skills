@@ -3500,6 +3500,18 @@
         "gancho": "revelacao",
         "origem": "noticia"
       }
+    },
+    {
+      "data": "2026-12-07",
+      "hora": "18:00",
+      "status": "pendente",
+      "pasta": "producao/2026-12-07_1800",
+      "arquivo": "radar_v166_gta6_dirigivel_goodyear.mp4",
+      "formato": "corte",
+      "tema": "Rockstar agradece à Goodyear pelo dirigível Vice City (Wingfoot Three, N3A, preto com 'Vice City' rosa) que voou sobre Miami de outubro ao fim de novembro: jogo Miami x Pitt 24/10, final da NASCAR em Homestead 08/11, Heat x Bucks 18/11; post da Rockstar no X em 07/12 com 6 fotos; Atomic Blimp de GTA V parodiava a Goodyear (GTA BOOM 07/12; fotos reais)",
+      "capa": "Dirigível de Vice City",
+      "capa_t": 1.0,
+      "roteiro": "Mano, a Rockstar passou treze anos zoando o dirigível da Goodyear, e agora a Goodyear pintou um de Vice City. O dirigível de verdade é preto, com Vice City em rosa, e voou sobre Miami de outubro até o fim de novembro. Passou por cima de jogo de futebol americano, da final da NASCAR e de jogo do Miami Heat. Hoje a Rockstar postou seis fotos e agradeceu a Goodyear. Em GTA 5, o Atomic Blimp era a paródia desse mesmo dirigível. Você queria ver isso no céu da sua cidade? Manda pra quem vai jogar GTA 6 com você e segue o Radar."
     }
   ]
 }

@@ -1,0 +1,1064 @@
+{
+ "audio": "voz.mp3",
+ "out": "radar_v166_gta6_dirigivel_goodyear.mp4",
+ "font": "../../assets/fonts/Anton.ttf",
+ "handle": "@radar.gta6br",
+ "scenes": [
+  {
+   "src": "cenas/c00.jpg",
+   "start": 0.0,
+   "end": 2.032,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 0,
+   "ss": 0.0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_193.mp4",
+   "start": 2.032,
+   "end": 4.054,
+   "layout": "full",
+   "cx": 0.402,
+   "pan": -1,
+   "ss": 1.5
+  },
+  {
+   "src": "nascar.jpg",
+   "start": 4.054,
+   "end": 5.515,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": -1,
+   "ss": 0.0
+  },
+  {
+   "src": "cenas/c03.jpg",
+   "start": 5.515,
+   "end": 7.878,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 0,
+   "ss": 0.0
+  },
+  {
+   "src": "nascar.jpg",
+   "start": 7.878,
+   "end": 9.9,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 1,
+   "ss": 0.0
+  },
+  {
+   "src": "cenas/c05.jpg",
+   "start": 9.9,
+   "end": 11.721,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 0,
+   "ss": 0.0
+  },
+  {
+   "src": "atomic.jpg",
+   "start": 11.721,
+   "end": 13.643,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 1,
+   "ss": 0.0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_089.mp4",
+   "start": 13.643,
+   "end": 15.145,
+   "layout": "full",
+   "cx": 0.253,
+   "pan": -1,
+   "ss": 0.23
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_143.mp4",
+   "start": 15.145,
+   "end": 17.567,
+   "layout": "full",
+   "cx": 0.634,
+   "pan": 1,
+   "ss": 0.0
+  },
+  {
+   "src": "cenas/c09.jpg",
+   "start": 17.567,
+   "end": 19.129,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 0,
+   "ss": 0.0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_196.mp4",
+   "start": 19.129,
+   "end": 20.59,
+   "layout": "full",
+   "cx": 0.564,
+   "pan": 1,
+   "ss": 0.99
+  },
+  {
+   "src": "blimp1.jpg",
+   "start": 20.59,
+   "end": 22.872,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": -1,
+   "ss": 0.0
+  },
+  {
+   "src": "cenas/c12.jpg",
+   "start": 22.872,
+   "end": 24.634,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 0,
+   "ss": 0.0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_133.mp4",
+   "start": 24.634,
+   "end": 26.916,
+   "layout": "full",
+   "cx": 0.196,
+   "pan": -1,
+   "ss": 0.0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_128.mp4",
+   "start": 26.916,
+   "end": 29.098,
+   "layout": "full",
+   "cx": 1.0,
+   "pan": 1,
+   "ss": 1.27
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_257.mp4",
+   "start": 29.098,
+   "end": 31.461,
+   "layout": "full",
+   "cx": 1.0,
+   "pan": -1,
+   "ss": 1.29
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_253.mp4",
+   "start": 31.461,
+   "end": 32.982,
+   "layout": "full",
+   "cx": 0.475,
+   "pan": 1,
+   "ss": 1.86
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_258.mp4",
+   "start": 32.982,
+   "end": 34.984,
+   "layout": "full",
+   "cx": 0.706,
+   "pan": -1,
+   "ss": 0.04
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.05,
+   "end": 0.811,
+   "text": "MANO",
+   "hl": false,
+   "w": [
+    0.05
+   ]
+  },
+  {
+   "start": 0.811,
+   "end": 2.032,
+   "text": "A ROCKSTAR PASSOU",
+   "hl": false,
+   "w": [
+    0.811,
+    0.931,
+    1.532
+   ]
+  },
+  {
+   "start": 2.032,
+   "end": 3.253,
+   "text": "TREZE ANOS ZOANDO",
+   "hl": false,
+   "w": [
+    2.032,
+    2.593,
+    2.873
+   ]
+  },
+  {
+   "start": 3.253,
+   "end": 4.054,
+   "text": "O DIRIGÍVEL DA",
+   "hl": false,
+   "w": [
+    3.253,
+    3.293,
+    3.854
+   ]
+  },
+  {
+   "start": 4.054,
+   "end": 4.875,
+   "text": "GOODYEAR",
+   "hl": false,
+   "w": [
+    4.054
+   ]
+  },
+  {
+   "start": 4.875,
+   "end": 5.515,
+   "text": "E AGORA A",
+   "hl": false,
+   "w": [
+    4.875,
+    4.995,
+    5.435
+   ]
+  },
+  {
+   "start": 5.515,
+   "end": 6.576,
+   "text": "GOODYEAR PINTOU UM",
+   "hl": false,
+   "w": [
+    5.515,
+    6.016,
+    6.476
+   ]
+  },
+  {
+   "start": 6.576,
+   "end": 7.878,
+   "text": "DE VICE CITY",
+   "hl": false,
+   "w": [
+    6.576,
+    6.717,
+    6.717
+   ]
+  },
+  {
+   "start": 7.878,
+   "end": 8.638,
+   "text": "O DIRIGÍVEL DE",
+   "hl": false,
+   "w": [
+    7.878,
+    7.958,
+    8.518
+   ]
+  },
+  {
+   "start": 8.638,
+   "end": 9.9,
+   "text": "VERDADE É PRETO",
+   "hl": false,
+   "w": [
+    8.638,
+    9.139,
+    9.279
+   ]
+  },
+  {
+   "start": 9.9,
+   "end": 11.081,
+   "text": "COM VICE CITY EM",
+   "hl": false,
+   "w": [
+    9.9,
+    10.16,
+    10.16,
+    10.941
+   ]
+  },
+  {
+   "start": 11.081,
+   "end": 11.721,
+   "text": "ROSA",
+   "hl": false,
+   "w": [
+    11.081
+   ]
+  },
+  {
+   "start": 11.721,
+   "end": 12.402,
+   "text": "E VOOU SOBRE",
+   "hl": false,
+   "w": [
+    11.721,
+    11.801,
+    12.142
+   ]
+  },
+  {
+   "start": 12.402,
+   "end": 13.643,
+   "text": "MIAMI DE OUTUBRO",
+   "hl": false,
+   "w": [
+    12.402,
+    12.923,
+    13.043
+   ]
+  },
+  {
+   "start": 13.643,
+   "end": 14.204,
+   "text": "ATÉ O FIM",
+   "hl": false,
+   "w": [
+    13.643,
+    13.924,
+    14.024
+   ]
+  },
+  {
+   "start": 14.204,
+   "end": 15.145,
+   "text": "DE NOVEMBRO",
+   "hl": false,
+   "w": [
+    14.204,
+    14.324
+   ]
+  },
+  {
+   "start": 15.145,
+   "end": 15.905,
+   "text": "PASSOU POR CIMA",
+   "hl": false,
+   "w": [
+    15.145,
+    15.485,
+    15.665
+   ]
+  },
+  {
+   "start": 15.905,
+   "end": 16.386,
+   "text": "DE JOGO DE",
+   "hl": false,
+   "w": [
+    15.905,
+    16.026,
+    16.286
+   ]
+  },
+  {
+   "start": 16.386,
+   "end": 17.567,
+   "text": "FUTEBOL AMERICANO",
+   "hl": false,
+   "w": [
+    16.386,
+    16.786
+   ]
+  },
+  {
+   "start": 17.567,
+   "end": 18.208,
+   "text": "DA FINAL DA",
+   "hl": false,
+   "w": [
+    17.567,
+    17.727,
+    18.068
+   ]
+  },
+  {
+   "start": 18.208,
+   "end": 19.129,
+   "text": "NASCAR E DE",
+   "hl": false,
+   "w": [
+    18.208,
+    18.848,
+    18.948
+   ]
+  },
+  {
+   "start": 19.129,
+   "end": 20.59,
+   "text": "JOGO DO MIAMI HEAT",
+   "hl": false,
+   "w": [
+    19.129,
+    19.409,
+    19.509,
+    19.509
+   ]
+  },
+  {
+   "start": 20.59,
+   "end": 21.551,
+   "text": "HOJE A ROCKSTAR",
+   "hl": false,
+   "w": [
+    20.59,
+    20.95,
+    21.01
+   ]
+  },
+  {
+   "start": 21.551,
+   "end": 22.872,
+   "text": "POSTOU SEIS FOTOS",
+   "hl": false,
+   "w": [
+    21.551,
+    22.031,
+    22.352
+   ]
+  },
+  {
+   "start": 22.872,
+   "end": 23.773,
+   "text": "E AGRADECEU A",
+   "hl": false,
+   "w": [
+    22.872,
+    22.972,
+    23.653
+   ]
+  },
+  {
+   "start": 23.773,
+   "end": 24.634,
+   "text": "GOODYEAR",
+   "hl": false,
+   "w": [
+    23.773
+   ]
+  },
+  {
+   "start": 24.634,
+   "end": 25.715,
+   "text": "EM GTA 5",
+   "hl": true,
+   "w": [
+    24.634,
+    24.734,
+    24.734
+   ]
+  },
+  {
+   "start": 25.715,
+   "end": 26.916,
+   "text": "O ATOMIC BLIMP ERA",
+   "hl": false,
+   "w": [
+    25.715,
+    25.795,
+    25.795,
+    26.756
+   ]
+  },
+  {
+   "start": 26.916,
+   "end": 27.797,
+   "text": "A PARÓDIA DESSE",
+   "hl": false,
+   "w": [
+    26.916,
+    26.996,
+    27.477
+   ]
+  },
+  {
+   "start": 27.797,
+   "end": 29.098,
+   "text": "MESMO DIRIGÍVEL",
+   "hl": false,
+   "w": [
+    27.797,
+    28.117
+   ]
+  },
+  {
+   "start": 29.098,
+   "end": 29.799,
+   "text": "VOCÊ QUERIA VER",
+   "hl": false,
+   "w": [
+    29.098,
+    29.359,
+    29.639
+   ]
+  },
+  {
+   "start": 29.799,
+   "end": 30.339,
+   "text": "ISSO NO CÉU",
+   "hl": false,
+   "w": [
+    29.799,
+    29.979,
+    30.139
+   ]
+  },
+  {
+   "start": 30.339,
+   "end": 31.461,
+   "text": "DA SUA CIDADE?",
+   "hl": false,
+   "w": [
+    30.339,
+    30.46,
+    30.62
+   ]
+  },
+  {
+   "start": 31.461,
+   "end": 32.001,
+   "text": "MANDA PRA QUEM",
+   "hl": false,
+   "w": [
+    31.461,
+    31.721,
+    31.841
+   ]
+  },
+  {
+   "start": 32.001,
+   "end": 32.982,
+   "text": "VAI JOGAR GTA 6",
+   "hl": true,
+   "w": [
+    32.001,
+    32.141,
+    32.401,
+    32.401
+   ]
+  },
+  {
+   "start": 32.982,
+   "end": 33.843,
+   "text": "COM VOCÊ E",
+   "hl": false,
+   "w": [
+    32.982,
+    33.102,
+    33.683
+   ]
+  },
+  {
+   "start": 33.843,
+   "end": 34.493,
+   "text": "SEGUE O RADAR",
+   "hl": false,
+   "w": [
+    33.843,
+    34.143,
+    34.203
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "txt": "Mano,",
+   "falado": "Mano",
+   "tela": 0.05
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 0.811
+  },
+  {
+   "txt": "Rockstar",
+   "falado": "róc star",
+   "tela": 0.931
+  },
+  {
+   "txt": "passou",
+   "falado": "passou",
+   "tela": 1.532
+  },
+  {
+   "txt": "treze",
+   "falado": "treze",
+   "tela": 2.032
+  },
+  {
+   "txt": "anos",
+   "falado": "anos",
+   "tela": 2.593
+  },
+  {
+   "txt": "zoando",
+   "falado": "zoando",
+   "tela": 2.873
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 3.253
+  },
+  {
+   "txt": "dirigível",
+   "falado": "dirigível",
+   "tela": 3.293
+  },
+  {
+   "txt": "da",
+   "falado": "da",
+   "tela": 3.854
+  },
+  {
+   "txt": "Goodyear,",
+   "falado": "Goodyear",
+   "tela": 4.054
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 4.875
+  },
+  {
+   "txt": "agora",
+   "falado": "agora",
+   "tela": 4.995
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 5.435
+  },
+  {
+   "txt": "Goodyear",
+   "falado": "Goodyear",
+   "tela": 5.515
+  },
+  {
+   "txt": "pintou",
+   "falado": "pintou",
+   "tela": 6.016
+  },
+  {
+   "txt": "um",
+   "falado": "um",
+   "tela": 6.476
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 6.576
+  },
+  {
+   "txt": "Vice City.",
+   "falado": "váis ci ti",
+   "tela": 6.717
+  },
+  {
+   "txt": "O",
+   "falado": "O",
+   "tela": 7.878
+  },
+  {
+   "txt": "dirigível",
+   "falado": "dirigível",
+   "tela": 7.958
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 8.518
+  },
+  {
+   "txt": "verdade",
+   "falado": "verdade",
+   "tela": 8.638
+  },
+  {
+   "txt": "é",
+   "falado": "é",
+   "tela": 9.139
+  },
+  {
+   "txt": "preto,",
+   "falado": "preto",
+   "tela": 9.279
+  },
+  {
+   "txt": "com",
+   "falado": "com",
+   "tela": 9.9
+  },
+  {
+   "txt": "Vice City",
+   "falado": "váis ci ti",
+   "tela": 10.16
+  },
+  {
+   "txt": "em",
+   "falado": "em",
+   "tela": 10.941
+  },
+  {
+   "txt": "rosa,",
+   "falado": "rosa",
+   "tela": 11.081
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 11.721
+  },
+  {
+   "txt": "voou",
+   "falado": "voou",
+   "tela": 11.801
+  },
+  {
+   "txt": "sobre",
+   "falado": "sobre",
+   "tela": 12.142
+  },
+  {
+   "txt": "Miami",
+   "falado": "Miami",
+   "tela": 12.402
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 12.923
+  },
+  {
+   "txt": "outubro",
+   "falado": "outubro",
+   "tela": 13.043
+  },
+  {
+   "txt": "até",
+   "falado": "até",
+   "tela": 13.643
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 13.924
+  },
+  {
+   "txt": "fim",
+   "falado": "fim",
+   "tela": 14.024
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 14.204
+  },
+  {
+   "txt": "novembro.",
+   "falado": "novembro",
+   "tela": 14.324
+  },
+  {
+   "txt": "Passou",
+   "falado": "Passou",
+   "tela": 15.145
+  },
+  {
+   "txt": "por",
+   "falado": "por",
+   "tela": 15.485
+  },
+  {
+   "txt": "cima",
+   "falado": "cima",
+   "tela": 15.665
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 15.905
+  },
+  {
+   "txt": "jogo",
+   "falado": "jogo",
+   "tela": 16.026
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 16.286
+  },
+  {
+   "txt": "futebol",
+   "falado": "futebol",
+   "tela": 16.386
+  },
+  {
+   "txt": "americano,",
+   "falado": "americano",
+   "tela": 16.786
+  },
+  {
+   "txt": "da",
+   "falado": "da",
+   "tela": 17.567
+  },
+  {
+   "txt": "final",
+   "falado": "final",
+   "tela": 17.727
+  },
+  {
+   "txt": "da",
+   "falado": "da",
+   "tela": 18.068
+  },
+  {
+   "txt": "NASCAR",
+   "falado": "NASCAR",
+   "tela": 18.208
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 18.848
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 18.948
+  },
+  {
+   "txt": "jogo",
+   "falado": "jogo",
+   "tela": 19.129
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 19.409
+  },
+  {
+   "txt": "Miami Heat.",
+   "falado": "Miami Heat",
+   "tela": 19.509
+  },
+  {
+   "txt": "Hoje",
+   "falado": "Hoje",
+   "tela": 20.59
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 20.95
+  },
+  {
+   "txt": "Rockstar",
+   "falado": "róc star",
+   "tela": 21.01
+  },
+  {
+   "txt": "postou",
+   "falado": "postou",
+   "tela": 21.551
+  },
+  {
+   "txt": "seis",
+   "falado": "seis",
+   "tela": 22.031
+  },
+  {
+   "txt": "fotos",
+   "falado": "fotos",
+   "tela": 22.352
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 22.872
+  },
+  {
+   "txt": "agradeceu",
+   "falado": "agradeceu",
+   "tela": 22.972
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 23.653
+  },
+  {
+   "txt": "Goodyear.",
+   "falado": "Goodyear",
+   "tela": 23.773
+  },
+  {
+   "txt": "Em",
+   "falado": "Em",
+   "tela": 24.634
+  },
+  {
+   "txt": "GTA 5,",
+   "falado": "ge te a cinco",
+   "tela": 24.734
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 25.715
+  },
+  {
+   "txt": "Atomic Blimp",
+   "falado": "Atomic Blimp",
+   "tela": 25.795
+  },
+  {
+   "txt": "era",
+   "falado": "era",
+   "tela": 26.756
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 26.916
+  },
+  {
+   "txt": "paródia",
+   "falado": "paródia",
+   "tela": 26.996
+  },
+  {
+   "txt": "desse",
+   "falado": "desse",
+   "tela": 27.477
+  },
+  {
+   "txt": "mesmo",
+   "falado": "mesmo",
+   "tela": 27.797
+  },
+  {
+   "txt": "dirigível.",
+   "falado": "dirigível",
+   "tela": 28.117
+  },
+  {
+   "txt": "Você",
+   "falado": "Você",
+   "tela": 29.098
+  },
+  {
+   "txt": "queria",
+   "falado": "queria",
+   "tela": 29.359
+  },
+  {
+   "txt": "ver",
+   "falado": "ver",
+   "tela": 29.639
+  },
+  {
+   "txt": "isso",
+   "falado": "isso",
+   "tela": 29.799
+  },
+  {
+   "txt": "no",
+   "falado": "no",
+   "tela": 29.979
+  },
+  {
+   "txt": "céu",
+   "falado": "céu",
+   "tela": 30.139
+  },
+  {
+   "txt": "da",
+   "falado": "da",
+   "tela": 30.339
+  },
+  {
+   "txt": "sua",
+   "falado": "sua",
+   "tela": 30.46
+  },
+  {
+   "txt": "cidade?",
+   "falado": "cidade",
+   "tela": 30.62
+  },
+  {
+   "txt": "Manda",
+   "falado": "Manda",
+   "tela": 31.461
+  },
+  {
+   "txt": "pra",
+   "falado": "pra",
+   "tela": 31.721
+  },
+  {
+   "txt": "quem",
+   "falado": "quem",
+   "tela": 31.841
+  },
+  {
+   "txt": "vai",
+   "falado": "vai",
+   "tela": 32.001
+  },
+  {
+   "txt": "jogar",
+   "falado": "jogar",
+   "tela": 32.141
+  },
+  {
+   "txt": "GTA 6",
+   "falado": "ge te a seis",
+   "tela": 32.401
+  },
+  {
+   "txt": "com",
+   "falado": "com",
+   "tela": 32.982
+  },
+  {
+   "txt": "você",
+   "falado": "você",
+   "tela": 33.102
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 33.683
+  },
+  {
+   "txt": "segue",
+   "falado": "segue",
+   "tela": 33.843
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 34.143
+  },
+  {
+   "txt": "Radar.",
+   "falado": "Radar",
+   "tela": 34.203
+  }
+ ]
+}
