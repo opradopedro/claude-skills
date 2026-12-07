@@ -1,0 +1,1093 @@
+{
+ "audio": "voz.mp3",
+ "out": "radar_v164_gta6_brian_15mil_falas.mp4",
+ "font": "../../assets/fonts/Anton.ttf",
+ "handle": "@radar.gta6br",
+ "scenes": [
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_132.mp4",
+   "start": 0.0,
+   "end": 1.412,
+   "layout": "full",
+   "cx": 0.109,
+   "pan": 1,
+   "ss": 1.27
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_001.mp4",
+   "start": 1.412,
+   "end": 4.015,
+   "layout": "full",
+   "cx": 0.065,
+   "pan": -1,
+   "ss": 0.57
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_055.mp4",
+   "start": 4.015,
+   "end": 5.357,
+   "layout": "full",
+   "cx": 0.378,
+   "pan": 1,
+   "ss": 1.6
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_190.mp4",
+   "start": 5.357,
+   "end": 7.059,
+   "layout": "full",
+   "cx": 0.77,
+   "pan": -1,
+   "ss": 0.8
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_124.mp4",
+   "start": 7.059,
+   "end": 9.202,
+   "layout": "full",
+   "cx": 0.489,
+   "pan": 1,
+   "ss": 0.88
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_382.mp4",
+   "start": 9.202,
+   "end": 10.704,
+   "layout": "full",
+   "cx": 0.461,
+   "pan": -1,
+   "ss": 0.5
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_300.mp4",
+   "start": 10.704,
+   "end": 12.286,
+   "layout": "full",
+   "cx": 0.562,
+   "pan": 1,
+   "ss": 0.5
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_376.mp4",
+   "start": 12.286,
+   "end": 14.429,
+   "layout": "full",
+   "cx": 0.63,
+   "pan": -1,
+   "ss": 0.19
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_130.mp4",
+   "start": 14.429,
+   "end": 16.091,
+   "layout": "full",
+   "cx": 0.55,
+   "pan": 1,
+   "ss": 0.79
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_315.mp4",
+   "start": 16.091,
+   "end": 17.753,
+   "layout": "full",
+   "cx": 0.697,
+   "pan": -1,
+   "ss": 0.47
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_327.mp4",
+   "start": 17.753,
+   "end": 19.675,
+   "layout": "full",
+   "cx": 0.56,
+   "pan": 1,
+   "ss": 1.28
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_002.mp4",
+   "start": 19.675,
+   "end": 21.518,
+   "layout": "full",
+   "cx": 0.0,
+   "pan": -1,
+   "ss": 0.04
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_129.mp4",
+   "start": 21.518,
+   "end": 23.4,
+   "layout": "full",
+   "cx": 0.441,
+   "pan": 1,
+   "ss": 1.71
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_150.mp4",
+   "start": 23.4,
+   "end": 24.822,
+   "layout": "full",
+   "cx": 0.713,
+   "pan": -1,
+   "ss": 1.79
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_147.mp4",
+   "start": 24.822,
+   "end": 26.865,
+   "layout": "full",
+   "cx": 0.227,
+   "pan": 1,
+   "ss": 0.55
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_058.mp4",
+   "start": 26.865,
+   "end": 28.447,
+   "layout": "full",
+   "cx": 0.591,
+   "pan": -1,
+   "ss": 0.78
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_320.mp4",
+   "start": 28.447,
+   "end": 29.868,
+   "layout": "full",
+   "cx": 0.514,
+   "pan": 1,
+   "ss": 0.5
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_363.mp4",
+   "start": 29.868,
+   "end": 31.864,
+   "layout": "full",
+   "cx": 0.249,
+   "pan": -1,
+   "ss": 1.17
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.05,
+   "end": 0.851,
+   "text": "MANO",
+   "hl": false,
+   "w": [
+    0.05
+   ]
+  },
+  {
+   "start": 0.851,
+   "end": 1.412,
+   "text": "O ATOR DO",
+   "hl": false,
+   "w": [
+    0.851,
+    0.931,
+    1.252
+   ]
+  },
+  {
+   "start": 1.412,
+   "end": 2.694,
+   "text": "BRIAN EM GTA 6",
+   "hl": true,
+   "w": [
+    1.412,
+    1.772,
+    1.912,
+    1.912
+   ]
+  },
+  {
+   "start": 2.694,
+   "end": 4.015,
+   "text": "GRAVOU QUINZE MIL",
+   "hl": false,
+   "w": [
+    2.694,
+    3.194,
+    3.755
+   ]
+  },
+  {
+   "start": 4.015,
+   "end": 5.357,
+   "text": "FALAS PRO JOGO",
+   "hl": false,
+   "w": [
+    4.015,
+    4.356,
+    4.576
+   ]
+  },
+  {
+   "start": 5.357,
+   "end": 6.158,
+   "text": "O STEPHEN ROOT",
+   "hl": false,
+   "w": [
+    5.357,
+    5.477,
+    5.898
+   ]
+  },
+  {
+   "start": 6.158,
+   "end": 7.059,
+   "text": "CONTOU NO PROGRAMA",
+   "hl": false,
+   "w": [
+    6.158,
+    6.498,
+    6.599
+   ]
+  },
+  {
+   "start": 7.059,
+   "end": 8.12,
+   "text": "TODAY QUE GRAVOU",
+   "hl": false,
+   "w": [
+    7.059,
+    7.5,
+    7.64
+   ]
+  },
+  {
+   "start": 8.12,
+   "end": 9.202,
+   "text": "QUINZE MIL LINHAS",
+   "hl": false,
+   "w": [
+    8.12,
+    8.661,
+    8.901
+   ]
+  },
+  {
+   "start": 9.202,
+   "end": 10.103,
+   "text": "DE DUBLAGEM",
+   "hl": false,
+   "w": [
+    9.202,
+    9.322
+   ]
+  },
+  {
+   "start": 10.103,
+   "end": 10.704,
+   "text": "PRA UM MONTE",
+   "hl": false,
+   "w": [
+    10.103,
+    10.263,
+    10.383
+   ]
+  },
+  {
+   "start": 10.704,
+   "end": 12.286,
+   "text": "DE SITUAÇÕES DIFERENTES",
+   "hl": false,
+   "w": [
+    10.704,
+    10.824,
+    11.365
+   ]
+  },
+  {
+   "start": 12.286,
+   "end": 12.987,
+   "text": "MAS CALMA",
+   "hl": false,
+   "w": [
+    12.286,
+    12.486
+   ]
+  },
+  {
+   "start": 12.987,
+   "end": 13.547,
+   "text": "O BRIAN NÃO",
+   "hl": false,
+   "w": [
+    12.987,
+    13.067,
+    13.407
+   ]
+  },
+  {
+   "start": 13.547,
+   "end": 14.429,
+   "text": "APARECE NO JOGO",
+   "hl": false,
+   "w": [
+    13.547,
+    14.028,
+    14.168
+   ]
+  },
+  {
+   "start": 14.429,
+   "end": 15.029,
+   "text": "TODO",
+   "hl": false,
+   "w": [
+    14.429
+   ]
+  },
+  {
+   "start": 15.029,
+   "end": 15.37,
+   "text": "ELE É O",
+   "hl": false,
+   "w": [
+    15.029,
+    15.19,
+    15.25
+   ]
+  },
+  {
+   "start": 15.37,
+   "end": 16.091,
+   "text": "CHEFE E O",
+   "hl": false,
+   "w": [
+    15.37,
+    15.89,
+    15.991
+   ]
+  },
+  {
+   "start": 16.091,
+   "end": 17.072,
+   "text": "SENHORIO DO JASON",
+   "hl": false,
+   "w": [
+    16.091,
+    16.591,
+    16.712
+   ]
+  },
+  {
+   "start": 17.072,
+   "end": 17.753,
+   "text": "NO COMEÇO",
+   "hl": false,
+   "w": [
+    17.072,
+    17.192
+   ]
+  },
+  {
+   "start": 17.753,
+   "end": 18.774,
+   "text": "LÁ NAS KEYS",
+   "hl": false,
+   "w": [
+    17.753,
+    17.913,
+    18.093
+   ]
+  },
+  {
+   "start": 18.774,
+   "end": 19.675,
+   "text": "QUASE TUDO DELE",
+   "hl": false,
+   "w": [
+    18.774,
+    19.115,
+    19.395
+   ]
+  },
+  {
+   "start": 19.675,
+   "end": 20.637,
+   "text": "FICA NO CAPÍTULO",
+   "hl": false,
+   "w": [
+    19.675,
+    19.936,
+    20.056
+   ]
+  },
+  {
+   "start": 20.637,
+   "end": 20.917,
+   "text": "UM",
+   "hl": false,
+   "w": [
+    20.637
+   ]
+  },
+  {
+   "start": 20.917,
+   "end": 21.518,
+   "text": "E ELE VOLTA",
+   "hl": false,
+   "w": [
+    20.917,
+    20.997,
+    21.217
+   ]
+  },
+  {
+   "start": 21.518,
+   "end": 22.679,
+   "text": "NO CAPÍTULO TRÊS",
+   "hl": false,
+   "w": [
+    21.518,
+    21.638,
+    22.118
+   ]
+  },
+  {
+   "start": 22.679,
+   "end": 23.4,
+   "text": "NUM ENCONTRO DE",
+   "hl": false,
+   "w": [
+    22.679,
+    22.859,
+    23.28
+   ]
+  },
+  {
+   "start": 23.4,
+   "end": 24.061,
+   "text": "CASAIS COM A",
+   "hl": false,
+   "w": [
+    23.4,
+    23.821,
+    23.981
+   ]
+  },
+  {
+   "start": 24.061,
+   "end": 24.822,
+   "text": "LUCIA",
+   "hl": false,
+   "w": [
+    24.061
+   ]
+  },
+  {
+   "start": 24.822,
+   "end": 25.283,
+   "text": "E O MAIS",
+   "hl": false,
+   "w": [
+    24.822,
+    24.922,
+    25.022
+   ]
+  },
+  {
+   "start": 25.283,
+   "end": 26.104,
+   "text": "ENGRAÇADO",
+   "hl": false,
+   "w": [
+    25.283
+   ]
+  },
+  {
+   "start": 26.104,
+   "end": 26.865,
+   "text": "O PRÓPRIO ATOR",
+   "hl": false,
+   "w": [
+    26.104,
+    26.204,
+    26.564
+   ]
+  },
+  {
+   "start": 26.865,
+   "end": 27.826,
+   "text": "AINDA NEM JOGOU",
+   "hl": false,
+   "w": [
+    26.865,
+    27.145,
+    27.345
+   ]
+  },
+  {
+   "start": 27.826,
+   "end": 28.447,
+   "text": "QUER JOGAR COM",
+   "hl": false,
+   "w": [
+    27.826,
+    28.006,
+    28.306
+   ]
+  },
+  {
+   "start": 28.447,
+   "end": 29.228,
+   "text": "O FILHO",
+   "hl": false,
+   "w": [
+    28.447,
+    28.547
+   ]
+  },
+  {
+   "start": 29.228,
+   "end": 29.868,
+   "text": "MANDA PRA QUEM",
+   "hl": false,
+   "w": [
+    29.228,
+    29.488,
+    29.648
+   ]
+  },
+  {
+   "start": 29.868,
+   "end": 30.569,
+   "text": "AMA O BRIAN",
+   "hl": false,
+   "w": [
+    29.868,
+    30.029,
+    30.089
+   ]
+  },
+  {
+   "start": 30.569,
+   "end": 31.01,
+   "text": "E SEGUE O",
+   "hl": false,
+   "w": [
+    30.569,
+    30.689,
+    30.97
+   ]
+  },
+  {
+   "start": 31.01,
+   "end": 31.38,
+   "text": "RADAR",
+   "hl": false,
+   "w": [
+    31.01
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "txt": "Mano,",
+   "falado": "Mano",
+   "tela": 0.05
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 0.851
+  },
+  {
+   "txt": "ator",
+   "falado": "ator",
+   "tela": 0.931
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 1.252
+  },
+  {
+   "txt": "Brian",
+   "falado": "Brian",
+   "tela": 1.412
+  },
+  {
+   "txt": "em",
+   "falado": "em",
+   "tela": 1.772
+  },
+  {
+   "txt": "GTA 6",
+   "falado": "ge te a seis",
+   "tela": 1.912
+  },
+  {
+   "txt": "gravou",
+   "falado": "gravou",
+   "tela": 2.694
+  },
+  {
+   "txt": "quinze",
+   "falado": "quinze",
+   "tela": 3.194
+  },
+  {
+   "txt": "mil",
+   "falado": "mil",
+   "tela": 3.755
+  },
+  {
+   "txt": "falas",
+   "falado": "falas",
+   "tela": 4.015
+  },
+  {
+   "txt": "pro",
+   "falado": "pro",
+   "tela": 4.356
+  },
+  {
+   "txt": "jogo.",
+   "falado": "jogo",
+   "tela": 4.576
+  },
+  {
+   "txt": "O",
+   "falado": "O",
+   "tela": 5.357
+  },
+  {
+   "txt": "Stephen",
+   "falado": "Stephen",
+   "tela": 5.477
+  },
+  {
+   "txt": "Root",
+   "falado": "Root",
+   "tela": 5.898
+  },
+  {
+   "txt": "contou",
+   "falado": "contou",
+   "tela": 6.158
+  },
+  {
+   "txt": "no",
+   "falado": "no",
+   "tela": 6.498
+  },
+  {
+   "txt": "programa",
+   "falado": "programa",
+   "tela": 6.599
+  },
+  {
+   "txt": "Today",
+   "falado": "Today",
+   "tela": 7.059
+  },
+  {
+   "txt": "que",
+   "falado": "que",
+   "tela": 7.5
+  },
+  {
+   "txt": "gravou",
+   "falado": "gravou",
+   "tela": 7.64
+  },
+  {
+   "txt": "quinze",
+   "falado": "quinze",
+   "tela": 8.12
+  },
+  {
+   "txt": "mil",
+   "falado": "mil",
+   "tela": 8.661
+  },
+  {
+   "txt": "linhas",
+   "falado": "linhas",
+   "tela": 8.901
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 9.202
+  },
+  {
+   "txt": "dublagem,",
+   "falado": "dublagem",
+   "tela": 9.322
+  },
+  {
+   "txt": "pra",
+   "falado": "pra",
+   "tela": 10.103
+  },
+  {
+   "txt": "um",
+   "falado": "um",
+   "tela": 10.263
+  },
+  {
+   "txt": "monte",
+   "falado": "monte",
+   "tela": 10.383
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 10.704
+  },
+  {
+   "txt": "situações",
+   "falado": "situações",
+   "tela": 10.824
+  },
+  {
+   "txt": "diferentes.",
+   "falado": "diferentes",
+   "tela": 11.365
+  },
+  {
+   "txt": "Mas",
+   "falado": "Mas",
+   "tela": 12.286
+  },
+  {
+   "txt": "calma,",
+   "falado": "calma",
+   "tela": 12.486
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 12.987
+  },
+  {
+   "txt": "Brian",
+   "falado": "Brian",
+   "tela": 13.067
+  },
+  {
+   "txt": "não",
+   "falado": "não",
+   "tela": 13.407
+  },
+  {
+   "txt": "aparece",
+   "falado": "aparece",
+   "tela": 13.547
+  },
+  {
+   "txt": "no",
+   "falado": "no",
+   "tela": 14.028
+  },
+  {
+   "txt": "jogo",
+   "falado": "jogo",
+   "tela": 14.168
+  },
+  {
+   "txt": "todo.",
+   "falado": "todo",
+   "tela": 14.429
+  },
+  {
+   "txt": "Ele",
+   "falado": "Ele",
+   "tela": 15.029
+  },
+  {
+   "txt": "é",
+   "falado": "é",
+   "tela": 15.19
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 15.25
+  },
+  {
+   "txt": "chefe",
+   "falado": "chefe",
+   "tela": 15.37
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 15.89
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 15.991
+  },
+  {
+   "txt": "senhorio",
+   "falado": "senhorio",
+   "tela": 16.091
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 16.591
+  },
+  {
+   "txt": "Jason",
+   "falado": "djêi son",
+   "tela": 16.712
+  },
+  {
+   "txt": "no",
+   "falado": "no",
+   "tela": 17.072
+  },
+  {
+   "txt": "começo,",
+   "falado": "começo",
+   "tela": 17.192
+  },
+  {
+   "txt": "lá",
+   "falado": "lá",
+   "tela": 17.753
+  },
+  {
+   "txt": "nas",
+   "falado": "nas",
+   "tela": 17.913
+  },
+  {
+   "txt": "Keys.",
+   "falado": "Keys",
+   "tela": 18.093
+  },
+  {
+   "txt": "Quase",
+   "falado": "Quase",
+   "tela": 18.774
+  },
+  {
+   "txt": "tudo",
+   "falado": "tudo",
+   "tela": 19.115
+  },
+  {
+   "txt": "dele",
+   "falado": "dele",
+   "tela": 19.395
+  },
+  {
+   "txt": "fica",
+   "falado": "fica",
+   "tela": 19.675
+  },
+  {
+   "txt": "no",
+   "falado": "no",
+   "tela": 19.936
+  },
+  {
+   "txt": "capítulo",
+   "falado": "capítulo",
+   "tela": 20.056
+  },
+  {
+   "txt": "um,",
+   "falado": "um",
+   "tela": 20.637
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 20.917
+  },
+  {
+   "txt": "ele",
+   "falado": "ele",
+   "tela": 20.997
+  },
+  {
+   "txt": "volta",
+   "falado": "volta",
+   "tela": 21.217
+  },
+  {
+   "txt": "no",
+   "falado": "no",
+   "tela": 21.518
+  },
+  {
+   "txt": "capítulo",
+   "falado": "capítulo",
+   "tela": 21.638
+  },
+  {
+   "txt": "três,",
+   "falado": "três",
+   "tela": 22.118
+  },
+  {
+   "txt": "num",
+   "falado": "num",
+   "tela": 22.679
+  },
+  {
+   "txt": "encontro",
+   "falado": "encontro",
+   "tela": 22.859
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 23.28
+  },
+  {
+   "txt": "casais",
+   "falado": "casais",
+   "tela": 23.4
+  },
+  {
+   "txt": "com",
+   "falado": "com",
+   "tela": 23.821
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 23.981
+  },
+  {
+   "txt": "Lucia.",
+   "falado": "lu ci a",
+   "tela": 24.061
+  },
+  {
+   "txt": "E",
+   "falado": "E",
+   "tela": 24.822
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 24.922
+  },
+  {
+   "txt": "mais",
+   "falado": "mais",
+   "tela": 25.022
+  },
+  {
+   "txt": "engraçado:",
+   "falado": "engraçado",
+   "tela": 25.283
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 26.104
+  },
+  {
+   "txt": "próprio",
+   "falado": "próprio",
+   "tela": 26.204
+  },
+  {
+   "txt": "ator",
+   "falado": "ator",
+   "tela": 26.564
+  },
+  {
+   "txt": "ainda",
+   "falado": "ainda",
+   "tela": 26.865
+  },
+  {
+   "txt": "nem",
+   "falado": "nem",
+   "tela": 27.145
+  },
+  {
+   "txt": "jogou,",
+   "falado": "jogou",
+   "tela": 27.345
+  },
+  {
+   "txt": "quer",
+   "falado": "quer",
+   "tela": 27.826
+  },
+  {
+   "txt": "jogar",
+   "falado": "jogar",
+   "tela": 28.006
+  },
+  {
+   "txt": "com",
+   "falado": "com",
+   "tela": 28.306
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 28.447
+  },
+  {
+   "txt": "filho.",
+   "falado": "filho",
+   "tela": 28.547
+  },
+  {
+   "txt": "Manda",
+   "falado": "Manda",
+   "tela": 29.228
+  },
+  {
+   "txt": "pra",
+   "falado": "pra",
+   "tela": 29.488
+  },
+  {
+   "txt": "quem",
+   "falado": "quem",
+   "tela": 29.648
+  },
+  {
+   "txt": "ama",
+   "falado": "ama",
+   "tela": 29.868
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 30.029
+  },
+  {
+   "txt": "Brian",
+   "falado": "Brian",
+   "tela": 30.089
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 30.569
+  },
+  {
+   "txt": "segue",
+   "falado": "segue",
+   "tela": 30.689
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 30.97
+  },
+  {
+   "txt": "Radar.",
+   "falado": "Radar",
+   "tela": 31.01
+  }
+ ]
+}
