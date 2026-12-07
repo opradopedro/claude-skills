@@ -3504,14 +3504,29 @@
     {
       "data": "2026-12-07",
       "hora": "18:00",
-      "status": "pendente",
+      "status": "postado",
       "pasta": "producao/2026-12-07_1800",
       "arquivo": "radar_v166_gta6_dirigivel_goodyear.mp4",
       "formato": "corte",
       "tema": "Rockstar agradece à Goodyear pelo dirigível Vice City (Wingfoot Three, N3A, preto com 'Vice City' rosa) que voou sobre Miami de outubro ao fim de novembro: jogo Miami x Pitt 24/10, final da NASCAR em Homestead 08/11, Heat x Bucks 18/11; post da Rockstar no X em 07/12 com 6 fotos; Atomic Blimp de GTA V parodiava a Goodyear (GTA BOOM 07/12; fotos reais)",
       "capa": "Dirigível de Vice City",
       "capa_t": 1.0,
-      "roteiro": "Mano, a Rockstar passou treze anos zoando o dirigível da Goodyear, e agora a Goodyear pintou um de Vice City. O dirigível de verdade é preto, com Vice City em rosa, e voou sobre Miami de outubro até o fim de novembro. Passou por cima de jogo de futebol americano, da final da NASCAR e de jogo do Miami Heat. Hoje a Rockstar postou seis fotos e agradeceu a Goodyear. Em GTA 5, o Atomic Blimp era a paródia desse mesmo dirigível. Você queria ver isso no céu da sua cidade? Manda pra quem vai jogar GTA 6 com você e segue o Radar."
+      "roteiro": "Mano, a Rockstar passou treze anos zoando o dirigível da Goodyear, e agora a Goodyear pintou um de Vice City. O dirigível de verdade é preto, com Vice City em rosa, e voou sobre Miami de outubro até o fim de novembro. Passou por cima de jogo de futebol americano, da final da NASCAR e de jogo do Miami Heat. Hoje a Rockstar postou seis fotos e agradeceu a Goodyear. Em GTA 5, o Atomic Blimp era a paródia desse mesmo dirigível. Você queria ver isso no céu da sua cidade? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
+      "capa_embutida": true,
+      "link": "https://www.instagram.com/reel/DgqWcpLh4WF/",
+      "postado_em": "2026-12-07T18:04:00-03:00",
+      "legenda": "A Rockstar zoou o dirigível da Goodyear por 13 anos… e agora existe um DIRIGÍVEL DE VICE CITY de verdade 😳🎈 manda pra quem vai jogar GTA 6 com você! (Wingfoot Three preto com Vice City rosa sobre Miami out-nov; NASCAR 08/11, Heat 18/11; Rockstar agradeceu no X 07/12; Atomic Blimp do GTA 5) #gta6 #gtavi #vicecity #rockstargames #gta",
+      "ficha": {
+        "fonte": "https://gtaboom.com/rockstar-thanks-goodyear-for-the-gta-6-vice-city-blimp-c215",
+        "formato": "corte",
+        "tema": "Dirigível Vice City da Goodyear agradecido pela Rockstar",
+        "gancho": "A Rockstar passou treze anos zoando o dirigível da Goodyear",
+        "duracao_s": 35.0,
+        "voz": "0,935 VOZ OK de 1ª",
+        "sync": "checar_sync OK",
+        "material": "6 fotos reais do post da Rockstar (via GTA BOOM) em 9 cenas + b-roll",
+        "container": "18143441242712655"
+      }
     }
   ]
 }
