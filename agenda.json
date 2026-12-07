@@ -3481,7 +3481,7 @@
     {
       "data": "2026-12-07",
       "hora": "12:00",
-      "status": "pendente",
+      "status": "postado",
       "pasta": "producao/2026-12-07_1200",
       "arquivo": "radar_v165_gta6_fox_news_lucia.mp4",
       "formato": "corte",
@@ -3489,7 +3489,17 @@
       "capa": "Fox News contra a Lucia",
       "capa_t": 1.0,
       "roteiro": "Mano, a Fox News disse que a Lucia de GTA 6 tá roubando os namorados da vida real. No programa Outnumbered, falaram que os caras compram flor pra ela, fazem reforma em casa e até melhoram o crédito no banco do jogo. Parte é verdade: dá pra comprar flor de cinco a vinte e cinco dólares e consertar a casa do Jason. Mas é tudo opcional, e GTA 6 nem tem score de crédito. E a Fox esqueceu um detalhe: você também joga com a Lucia. Você compraria flor pra Lucia? Comenta aí e segue o Radar.",
-      "capa_embutida": true
+      "capa_embutida": true,
+      "link": "https://www.instagram.com/reel/DgpxXD2uxj-/",
+      "postado_em": "2026-12-07T13:02:00-03:00",
+      "legenda": "A Fox News disse que a LUCIA tá roubando os namorados da vida real 😳💐 mas metade disso nem existe em GTA 6… (Outnumbered 04/12 via GTA BOOM) #gta6 #gtavi #lucia #rockstargames #gta",
+      "ficha": {
+        "fonte": "https://gtaboom.com/what-fox-news-got-right-and-wrong-about-lucia-in-gta-6-bc28",
+        "formato": "corte",
+        "tema": "Fox News sobre a Lucia: o que é verdade e o que é mentira",
+        "gancho": "revelacao",
+        "origem": "noticia"
+      }
     }
   ]
 }
