@@ -1,0 +1,988 @@
+{
+ "audio": "voz.mp3",
+ "out": "radar_v168_gta6_cool_dog_jet_ski.mp4",
+ "font": "../../assets/fonts/Anton.ttf",
+ "handle": "@radar.gta6br",
+ "scenes": [
+  {
+   "src": "cenas/c00.jpg",
+   "start": 0.0,
+   "end": 1.411,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 0,
+   "ss": 0.0
+  },
+  {
+   "src": "cenas/c01.jpg",
+   "start": 1.411,
+   "end": 3.813,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 0,
+   "ss": 0.0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_195.mp4",
+   "start": 3.813,
+   "end": 5.634,
+   "layout": "full",
+   "cx": 0.614,
+   "pan": 1,
+   "ss": 0.15
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_127.mp4",
+   "start": 5.634,
+   "end": 7.975,
+   "layout": "full",
+   "cx": 0.447,
+   "pan": -1,
+   "ss": 1.39
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_300.mp4",
+   "start": 7.975,
+   "end": 9.797,
+   "layout": "full",
+   "cx": 0.463,
+   "pan": 1,
+   "ss": 1.32
+  },
+  {
+   "src": "cenas/c05.jpg",
+   "start": 9.797,
+   "end": 11.177,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 0,
+   "ss": 0.0
+  },
+  {
+   "src": "cenas/c06.jpg",
+   "start": 11.177,
+   "end": 12.899,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 0,
+   "ss": 0.0
+  },
+  {
+   "src": "cenas/c07.jpg",
+   "start": 12.899,
+   "end": 14.6,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 0,
+   "ss": 0.0
+  },
+  {
+   "src": "cenas/c08.jpg",
+   "start": 14.6,
+   "end": 16.101,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 0,
+   "ss": 0.0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_179.mp4",
+   "start": 16.101,
+   "end": 17.402,
+   "layout": "full",
+   "cx": 0.62,
+   "pan": -1,
+   "ss": 1.16
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_280.mp4",
+   "start": 17.402,
+   "end": 19.323,
+   "layout": "full",
+   "cx": 0.729,
+   "pan": 1,
+   "ss": 0.86
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_320.mp4",
+   "start": 19.323,
+   "end": 20.824,
+   "layout": "full",
+   "cx": 0.575,
+   "pan": -1,
+   "ss": 0.25
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_183.mp4",
+   "start": 20.824,
+   "end": 22.425,
+   "layout": "full",
+   "cx": 0.691,
+   "pan": 1,
+   "ss": 0.0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_237.mp4",
+   "start": 22.425,
+   "end": 24.606,
+   "layout": "full",
+   "cx": 0.475,
+   "pan": -1,
+   "ss": 1.45
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_068.mp4",
+   "start": 24.606,
+   "end": 26.187,
+   "layout": "full",
+   "cx": 0.201,
+   "pan": 1,
+   "ss": 2.06
+  },
+  {
+   "src": "cenas/c15.jpg",
+   "start": 26.187,
+   "end": 27.568,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 0,
+   "ss": 0.0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_235.mp4",
+   "start": 27.568,
+   "end": 29.069,
+   "layout": "full",
+   "cx": 0.477,
+   "pan": 1,
+   "ss": 0.59
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_131.mp4",
+   "start": 29.069,
+   "end": 31.024,
+   "layout": "full",
+   "cx": 0.594,
+   "pan": -1,
+   "ss": 0.83
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.03,
+   "end": 0.61,
+   "text": "MANO",
+   "hl": false,
+   "w": [
+    0.03
+   ]
+  },
+  {
+   "start": 0.61,
+   "end": 1.411,
+   "text": "TEM UM CACHORRO",
+   "hl": false,
+   "w": [
+    0.61,
+    0.771,
+    0.871
+   ]
+  },
+  {
+   "start": 1.411,
+   "end": 2.492,
+   "text": "PILOTANDO JET SKI",
+   "hl": false,
+   "w": [
+    1.411,
+    1.971,
+    1.971
+   ]
+  },
+  {
+   "start": 2.492,
+   "end": 3.813,
+   "text": "EM GTA 6",
+   "hl": true,
+   "w": [
+    2.492,
+    2.632,
+    2.632
+   ]
+  },
+  {
+   "start": 3.813,
+   "end": 4.773,
+   "text": "O JASON SCHREIER",
+   "hl": false,
+   "w": [
+    3.813,
+    3.893,
+    3.893
+   ]
+  },
+  {
+   "start": 4.773,
+   "end": 5.634,
+   "text": "DA BLOOMBERG",
+   "hl": false,
+   "w": [
+    4.773,
+    4.933
+   ]
+  },
+  {
+   "start": 5.634,
+   "end": 6.775,
+   "text": "CONTOU NO PODCAST",
+   "hl": false,
+   "w": [
+    5.634,
+    5.954,
+    6.094
+   ]
+  },
+  {
+   "start": 6.775,
+   "end": 7.975,
+   "text": "DO PABLO TORRE QUE",
+   "hl": false,
+   "w": [
+    6.775,
+    6.895,
+    6.895,
+    7.875
+   ]
+  },
+  {
+   "start": 7.975,
+   "end": 9.076,
+   "text": "O MOMENTO FAVORITO",
+   "hl": false,
+   "w": [
+    7.975,
+    8.035,
+    8.456
+   ]
+  },
+  {
+   "start": 9.076,
+   "end": 9.797,
+   "text": "DELE NO JOGO",
+   "hl": false,
+   "w": [
+    9.076,
+    9.296,
+    9.436
+   ]
+  },
+  {
+   "start": 9.797,
+   "end": 11.177,
+   "text": "FOI O COOL DOG",
+   "hl": false,
+   "w": [
+    9.797,
+    9.997,
+    10.137,
+    10.137
+   ]
+  },
+  {
+   "start": 11.177,
+   "end": 12.078,
+   "text": "UM PASTOR ALEMÃO",
+   "hl": false,
+   "w": [
+    11.177,
+    11.277,
+    11.678
+   ]
+  },
+  {
+   "start": 12.078,
+   "end": 12.899,
+   "text": "DE ÓCULOS E",
+   "hl": false,
+   "w": [
+    12.078,
+    12.298,
+    12.799
+   ]
+  },
+  {
+   "start": 12.899,
+   "end": 14.079,
+   "text": "COLETE LARANJA",
+   "hl": false,
+   "w": [
+    12.899,
+    13.359
+   ]
+  },
+  {
+   "start": 14.079,
+   "end": 14.6,
+   "text": "QUE ANDA DE",
+   "hl": false,
+   "w": [
+    14.079,
+    14.279,
+    14.48
+   ]
+  },
+  {
+   "start": 14.6,
+   "end": 16.101,
+   "text": "JET SKI POR LEONIDA",
+   "hl": false,
+   "w": [
+    14.6,
+    14.6,
+    15.16,
+    15.34
+   ]
+  },
+  {
+   "start": 16.101,
+   "end": 16.721,
+   "text": "E TE LEVA",
+   "hl": false,
+   "w": [
+    16.101,
+    16.201,
+    16.401
+   ]
+  },
+  {
+   "start": 16.721,
+   "end": 17.402,
+   "text": "ATÉ A ILHA",
+   "hl": false,
+   "w": [
+    16.721,
+    17.001,
+    17.141
+   ]
+  },
+  {
+   "start": 17.402,
+   "end": 18.562,
+   "text": "DOS CACHORROS",
+   "hl": false,
+   "w": [
+    17.402,
+    17.562
+   ]
+  },
+  {
+   "start": 18.562,
+   "end": 19.323,
+   "text": "E O PABLO",
+   "hl": false,
+   "w": [
+    18.562,
+    18.642,
+    18.742
+   ]
+  },
+  {
+   "start": 19.323,
+   "end": 20.103,
+   "text": "COM UMA SEMANA",
+   "hl": false,
+   "w": [
+    19.323,
+    19.523,
+    19.723
+   ]
+  },
+  {
+   "start": 20.103,
+   "end": 20.824,
+   "text": "DE JOGO",
+   "hl": false,
+   "w": [
+    20.103,
+    20.223
+   ]
+  },
+  {
+   "start": 20.824,
+   "end": 21.464,
+   "text": "AINDA TÁ NO",
+   "hl": false,
+   "w": [
+    20.824,
+    21.224,
+    21.344
+   ]
+  },
+  {
+   "start": 21.464,
+   "end": 22.425,
+   "text": "CAPÍTULO 1",
+   "hl": true,
+   "w": [
+    21.464,
+    21.464
+   ]
+  },
+  {
+   "start": 22.425,
+   "end": 23.285,
+   "text": "PORQUE PAROU PRA",
+   "hl": false,
+   "w": [
+    22.425,
+    22.725,
+    23.105
+   ]
+  },
+  {
+   "start": 23.285,
+   "end": 24.606,
+   "text": "SALVAR UMA ORCA",
+   "hl": false,
+   "w": [
+    23.285,
+    23.606,
+    23.866
+   ]
+  },
+  {
+   "start": 24.606,
+   "end": 25.347,
+   "text": "VOCÊ IA SEGUIR",
+   "hl": false,
+   "w": [
+    24.606,
+    24.907,
+    25.067
+   ]
+  },
+  {
+   "start": 25.347,
+   "end": 26.187,
+   "text": "A HISTÓRIA OU",
+   "hl": false,
+   "w": [
+    25.347,
+    25.367,
+    26.067
+   ]
+  },
+  {
+   "start": 26.187,
+   "end": 26.688,
+   "text": "IA ATRÁS DO",
+   "hl": false,
+   "w": [
+    26.187,
+    26.287,
+    26.588
+   ]
+  },
+  {
+   "start": 26.688,
+   "end": 27.568,
+   "text": "CACHORRO?",
+   "hl": false,
+   "w": [
+    26.688
+   ]
+  },
+  {
+   "start": 27.568,
+   "end": 28.129,
+   "text": "MANDA PRA QUEM",
+   "hl": false,
+   "w": [
+    27.568,
+    27.848,
+    27.969
+   ]
+  },
+  {
+   "start": 28.129,
+   "end": 29.069,
+   "text": "VAI JOGAR GTA 6",
+   "hl": true,
+   "w": [
+    28.129,
+    28.249,
+    28.509,
+    28.509
+   ]
+  },
+  {
+   "start": 29.069,
+   "end": 29.91,
+   "text": "COM VOCÊ E",
+   "hl": false,
+   "w": [
+    29.069,
+    29.189,
+    29.79
+   ]
+  },
+  {
+   "start": 29.91,
+   "end": 30.54,
+   "text": "SEGUE O RADAR",
+   "hl": false,
+   "w": [
+    29.91,
+    30.15,
+    30.21
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "txt": "Mano,",
+   "falado": "Mano",
+   "tela": 0.03
+  },
+  {
+   "txt": "tem",
+   "falado": "tem",
+   "tela": 0.61
+  },
+  {
+   "txt": "um",
+   "falado": "um",
+   "tela": 0.771
+  },
+  {
+   "txt": "cachorro",
+   "falado": "cachorro",
+   "tela": 0.871
+  },
+  {
+   "txt": "pilotando",
+   "falado": "pilotando",
+   "tela": 1.411
+  },
+  {
+   "txt": "jet ski",
+   "falado": "jet ski",
+   "tela": 1.971
+  },
+  {
+   "txt": "em",
+   "falado": "em",
+   "tela": 2.492
+  },
+  {
+   "txt": "GTA 6.",
+   "falado": "ge te a seis",
+   "tela": 2.632
+  },
+  {
+   "txt": "O",
+   "falado": "O",
+   "tela": 3.813
+  },
+  {
+   "txt": "Jason Schreier,",
+   "falado": "djêi son Schreier",
+   "tela": 3.893
+  },
+  {
+   "txt": "da",
+   "falado": "da",
+   "tela": 4.773
+  },
+  {
+   "txt": "Bloomberg,",
+   "falado": "Bloomberg",
+   "tela": 4.933
+  },
+  {
+   "txt": "contou",
+   "falado": "contou",
+   "tela": 5.634
+  },
+  {
+   "txt": "no",
+   "falado": "no",
+   "tela": 5.954
+  },
+  {
+   "txt": "podcast",
+   "falado": "podcast",
+   "tela": 6.094
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 6.775
+  },
+  {
+   "txt": "Pablo Torre",
+   "falado": "Pablo Torre",
+   "tela": 6.895
+  },
+  {
+   "txt": "que",
+   "falado": "que",
+   "tela": 7.875
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 7.975
+  },
+  {
+   "txt": "momento",
+   "falado": "momento",
+   "tela": 8.035
+  },
+  {
+   "txt": "favorito",
+   "falado": "favorito",
+   "tela": 8.456
+  },
+  {
+   "txt": "dele",
+   "falado": "dele",
+   "tela": 9.076
+  },
+  {
+   "txt": "no",
+   "falado": "no",
+   "tela": 9.296
+  },
+  {
+   "txt": "jogo",
+   "falado": "jogo",
+   "tela": 9.436
+  },
+  {
+   "txt": "foi",
+   "falado": "foi",
+   "tela": 9.797
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 9.997
+  },
+  {
+   "txt": "Cool Dog:",
+   "falado": "Cool Dog",
+   "tela": 10.137
+  },
+  {
+   "txt": "um",
+   "falado": "um",
+   "tela": 11.177
+  },
+  {
+   "txt": "pastor",
+   "falado": "pastor",
+   "tela": 11.277
+  },
+  {
+   "txt": "alemão",
+   "falado": "alemão",
+   "tela": 11.678
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 12.078
+  },
+  {
+   "txt": "óculos",
+   "falado": "óculos",
+   "tela": 12.298
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 12.799
+  },
+  {
+   "txt": "colete",
+   "falado": "colete",
+   "tela": 12.899
+  },
+  {
+   "txt": "laranja,",
+   "falado": "laranja",
+   "tela": 13.359
+  },
+  {
+   "txt": "que",
+   "falado": "que",
+   "tela": 14.079
+  },
+  {
+   "txt": "anda",
+   "falado": "anda",
+   "tela": 14.279
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 14.48
+  },
+  {
+   "txt": "jet ski",
+   "falado": "jet ski",
+   "tela": 14.6
+  },
+  {
+   "txt": "por",
+   "falado": "por",
+   "tela": 15.16
+  },
+  {
+   "txt": "Leonida",
+   "falado": "le o ní da",
+   "tela": 15.34
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 16.101
+  },
+  {
+   "txt": "te",
+   "falado": "te",
+   "tela": 16.201
+  },
+  {
+   "txt": "leva",
+   "falado": "leva",
+   "tela": 16.401
+  },
+  {
+   "txt": "até",
+   "falado": "até",
+   "tela": 16.721
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 17.001
+  },
+  {
+   "txt": "Ilha",
+   "falado": "Ilha",
+   "tela": 17.141
+  },
+  {
+   "txt": "dos",
+   "falado": "dos",
+   "tela": 17.402
+  },
+  {
+   "txt": "Cachorros.",
+   "falado": "Cachorros",
+   "tela": 17.562
+  },
+  {
+   "txt": "E",
+   "falado": "E",
+   "tela": 18.562
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 18.642
+  },
+  {
+   "txt": "Pablo,",
+   "falado": "Pablo",
+   "tela": 18.742
+  },
+  {
+   "txt": "com",
+   "falado": "com",
+   "tela": 19.323
+  },
+  {
+   "txt": "uma",
+   "falado": "uma",
+   "tela": 19.523
+  },
+  {
+   "txt": "semana",
+   "falado": "semana",
+   "tela": 19.723
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 20.103
+  },
+  {
+   "txt": "jogo,",
+   "falado": "jogo",
+   "tela": 20.223
+  },
+  {
+   "txt": "ainda",
+   "falado": "ainda",
+   "tela": 20.824
+  },
+  {
+   "txt": "tá",
+   "falado": "tá",
+   "tela": 21.224
+  },
+  {
+   "txt": "no",
+   "falado": "no",
+   "tela": 21.344
+  },
+  {
+   "txt": "capítulo 1,",
+   "falado": "capítulo um",
+   "tela": 21.464
+  },
+  {
+   "txt": "porque",
+   "falado": "porque",
+   "tela": 22.425
+  },
+  {
+   "txt": "parou",
+   "falado": "parou",
+   "tela": 22.725
+  },
+  {
+   "txt": "pra",
+   "falado": "pra",
+   "tela": 23.105
+  },
+  {
+   "txt": "salvar",
+   "falado": "salvar",
+   "tela": 23.285
+  },
+  {
+   "txt": "uma",
+   "falado": "uma",
+   "tela": 23.606
+  },
+  {
+   "txt": "orca.",
+   "falado": "orca",
+   "tela": 23.866
+  },
+  {
+   "txt": "Você",
+   "falado": "Você",
+   "tela": 24.606
+  },
+  {
+   "txt": "ia",
+   "falado": "ia",
+   "tela": 24.907
+  },
+  {
+   "txt": "seguir",
+   "falado": "seguir",
+   "tela": 25.067
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 25.347
+  },
+  {
+   "txt": "história",
+   "falado": "história",
+   "tela": 25.367
+  },
+  {
+   "txt": "ou",
+   "falado": "ou",
+   "tela": 26.067
+  },
+  {
+   "txt": "ia",
+   "falado": "ia",
+   "tela": 26.187
+  },
+  {
+   "txt": "atrás",
+   "falado": "atrás",
+   "tela": 26.287
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 26.588
+  },
+  {
+   "txt": "cachorro?",
+   "falado": "cachorro",
+   "tela": 26.688
+  },
+  {
+   "txt": "Manda",
+   "falado": "Manda",
+   "tela": 27.568
+  },
+  {
+   "txt": "pra",
+   "falado": "pra",
+   "tela": 27.848
+  },
+  {
+   "txt": "quem",
+   "falado": "quem",
+   "tela": 27.969
+  },
+  {
+   "txt": "vai",
+   "falado": "vai",
+   "tela": 28.129
+  },
+  {
+   "txt": "jogar",
+   "falado": "jogar",
+   "tela": 28.249
+  },
+  {
+   "txt": "GTA 6",
+   "falado": "ge te a seis",
+   "tela": 28.509
+  },
+  {
+   "txt": "com",
+   "falado": "com",
+   "tela": 29.069
+  },
+  {
+   "txt": "você",
+   "falado": "você",
+   "tela": 29.189
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 29.79
+  },
+  {
+   "txt": "segue",
+   "falado": "segue",
+   "tela": 29.91
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 30.15
+  },
+  {
+   "txt": "Radar.",
+   "falado": "Radar",
+   "tela": 30.21
+  }
+ ]
+}
