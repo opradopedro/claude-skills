@@ -1,0 +1,969 @@
+{
+ "audio": "voz.mp3",
+ "out": "radar_v169_gta6_sem_dinheiro_infinito.mp4",
+ "font": "../../assets/fonts/Anton.ttf",
+ "handle": "@radar.gta6br",
+ "scenes": [
+  {
+   "src": "cenas/c00.jpg",
+   "start": 0.0,
+   "end": 1.331,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 0,
+   "ss": 0.0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_300.mp4",
+   "start": 1.331,
+   "end": 3.892,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": -1,
+   "ss": 0.19
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_132.mp4",
+   "start": 3.892,
+   "end": 5.613,
+   "layout": "full",
+   "cx": 0.109,
+   "pan": 1,
+   "ss": 1.14
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_128.mp4",
+   "start": 5.613,
+   "end": 7.455,
+   "layout": "full",
+   "cx": 0.331,
+   "pan": -1,
+   "ss": 1.55
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_388.mp4",
+   "start": 7.455,
+   "end": 8.775,
+   "layout": "full",
+   "cx": 0.953,
+   "pan": 1,
+   "ss": 0.74
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_097.mp4",
+   "start": 8.775,
+   "end": 10.717,
+   "layout": "full",
+   "cx": 0.297,
+   "pan": -1,
+   "ss": 1.47
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_089.mp4",
+   "start": 10.717,
+   "end": 12.658,
+   "layout": "full",
+   "cx": 0.242,
+   "pan": 1,
+   "ss": 0.01
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_079.mp4",
+   "start": 12.658,
+   "end": 14.639,
+   "layout": "full",
+   "cx": 0.365,
+   "pan": -1,
+   "ss": 0.64
+  },
+  {
+   "src": "cenas/c08.jpg",
+   "start": 14.639,
+   "end": 16.4,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 0,
+   "ss": 0.0
+  },
+  {
+   "src": "cenas/c09.jpg",
+   "start": 16.4,
+   "end": 18.381,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 0,
+   "ss": 0.0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_319.mp4",
+   "start": 18.381,
+   "end": 19.802,
+   "layout": "full",
+   "cx": 0.923,
+   "pan": 1,
+   "ss": 1.19
+  },
+  {
+   "src": "cenas/c11.jpg",
+   "start": 19.802,
+   "end": 21.983,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 0,
+   "ss": 0.0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_320.mp4",
+   "start": 21.983,
+   "end": 24.225,
+   "layout": "full",
+   "cx": 0.548,
+   "pan": 1,
+   "ss": 1.23
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_280.mp4",
+   "start": 24.225,
+   "end": 26.246,
+   "layout": "full",
+   "cx": 0.489,
+   "pan": -1,
+   "ss": 0.93
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_262.mp4",
+   "start": 26.246,
+   "end": 27.587,
+   "layout": "full",
+   "cx": 0.953,
+   "pan": 1,
+   "ss": 0.89
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_321.mp4",
+   "start": 27.587,
+   "end": 29.548,
+   "layout": "full",
+   "cx": 0.649,
+   "pan": -1,
+   "ss": 1.89
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_292.mp4",
+   "start": 29.548,
+   "end": 30.64,
+   "layout": "full",
+   "cx": 0.061,
+   "pan": 1,
+   "ss": 1.27
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.01,
+   "end": 0.51,
+   "text": "MANO",
+   "hl": false,
+   "w": [
+    0.01
+   ]
+  },
+  {
+   "start": 0.51,
+   "end": 1.331,
+   "text": "NEM A ROCKSTAR",
+   "hl": false,
+   "w": [
+    0.51,
+    0.73,
+    0.811
+   ]
+  },
+  {
+   "start": 1.331,
+   "end": 2.472,
+   "text": "TINHA DINHEIRO INFINITO",
+   "hl": false,
+   "w": [
+    1.331,
+    1.591,
+    1.951
+   ]
+  },
+  {
+   "start": 2.472,
+   "end": 3.892,
+   "text": "PRA FAZER GTA 6",
+   "hl": true,
+   "w": [
+    2.472,
+    2.632,
+    2.892,
+    2.892
+   ]
+  },
+  {
+   "start": 3.892,
+   "end": 4.613,
+   "text": "QUEM FALOU FOI",
+   "hl": false,
+   "w": [
+    3.892,
+    4.093,
+    4.433
+   ]
+  },
+  {
+   "start": 4.613,
+   "end": 5.613,
+   "text": "O ROB NELSON",
+   "hl": false,
+   "w": [
+    4.613,
+    4.713,
+    4.713
+   ]
+  },
+  {
+   "start": 5.613,
+   "end": 6.274,
+   "text": "UM DOS CHEFES",
+   "hl": false,
+   "w": [
+    5.613,
+    5.713,
+    5.934
+   ]
+  },
+  {
+   "start": 6.274,
+   "end": 7.455,
+   "text": "DA ROCKSTAR NORTH",
+   "hl": false,
+   "w": [
+    6.274,
+    6.374,
+    6.374
+   ]
+  },
+  {
+   "start": 7.455,
+   "end": 8.355,
+   "text": "TEM GENTE DIZENDO",
+   "hl": false,
+   "w": [
+    7.455,
+    7.655,
+    7.995
+   ]
+  },
+  {
+   "start": 8.355,
+   "end": 8.775,
+   "text": "QUE ELES TÊM",
+   "hl": false,
+   "w": [
+    8.355,
+    8.435,
+    8.615
+   ]
+  },
+  {
+   "start": 8.775,
+   "end": 10.016,
+   "text": "GRANA ILIMITADA",
+   "hl": false,
+   "w": [
+    8.775,
+    9.096
+   ]
+  },
+  {
+   "start": 10.016,
+   "end": 10.717,
+   "text": "MAS ISSO NÃO",
+   "hl": false,
+   "w": [
+    10.016,
+    10.236,
+    10.496
+   ]
+  },
+  {
+   "start": 10.717,
+   "end": 11.557,
+   "text": "EXISTE",
+   "hl": false,
+   "w": [
+    10.717
+   ]
+  },
+  {
+   "start": 11.557,
+   "end": 12.658,
+   "text": "MESMO COM 8 ANOS",
+   "hl": true,
+   "w": [
+    11.557,
+    11.877,
+    12.117,
+    12.117
+   ]
+  },
+  {
+   "start": 12.658,
+   "end": 13.378,
+   "text": "DE PRODUÇÃO E",
+   "hl": false,
+   "w": [
+    12.658,
+    12.758,
+    13.298
+   ]
+  },
+  {
+   "start": 13.378,
+   "end": 14.639,
+   "text": "MILHARES DE PESSOAS",
+   "hl": false,
+   "w": [
+    13.378,
+    13.878,
+    13.999
+   ]
+  },
+  {
+   "start": 14.639,
+   "end": 15.74,
+   "text": "FALTOU TEMPO",
+   "hl": false,
+   "w": [
+    14.639,
+    15.119
+   ]
+  },
+  {
+   "start": 15.74,
+   "end": 16.4,
+   "text": "E OS DARDOS",
+   "hl": false,
+   "w": [
+    15.74,
+    15.86,
+    15.98
+   ]
+  },
+  {
+   "start": 16.4,
+   "end": 17.621,
+   "text": "FICARAM DE FORA",
+   "hl": false,
+   "w": [
+    16.4,
+    16.82,
+    16.96
+   ]
+  },
+  {
+   "start": 17.621,
+   "end": 18.381,
+   "text": "SEGUNDO ELE",
+   "hl": false,
+   "w": [
+    17.621,
+    18.021
+   ]
+  },
+  {
+   "start": 18.381,
+   "end": 19.042,
+   "text": "É MELHOR NÃO",
+   "hl": false,
+   "w": [
+    18.381,
+    18.461,
+    18.841
+   ]
+  },
+  {
+   "start": 19.042,
+   "end": 19.802,
+   "text": "FAZER DO QUE",
+   "hl": false,
+   "w": [
+    19.042,
+    19.542,
+    19.642
+   ]
+  },
+  {
+   "start": 19.802,
+   "end": 20.963,
+   "text": "FAZER MAL FEITO",
+   "hl": false,
+   "w": [
+    19.802,
+    20.082,
+    20.262
+   ]
+  },
+  {
+   "start": 20.963,
+   "end": 21.983,
+   "text": "A SINUCA ENTROU",
+   "hl": false,
+   "w": [
+    20.963,
+    21.083,
+    21.443
+   ]
+  },
+  {
+   "start": 21.983,
+   "end": 22.884,
+   "text": "MAS O BOLICHE",
+   "hl": false,
+   "w": [
+    21.983,
+    22.204,
+    22.264
+   ]
+  },
+  {
+   "start": 22.884,
+   "end": 24.225,
+   "text": "CLÁSSICO DO GTA 4",
+   "hl": true,
+   "w": [
+    22.884,
+    23.364,
+    23.464,
+    23.464
+   ]
+  },
+  {
+   "start": 24.225,
+   "end": 25.466,
+   "text": "TAMBÉM NÃO VOLTOU",
+   "hl": false,
+   "w": [
+    24.225,
+    24.645,
+    24.765
+   ]
+  },
+  {
+   "start": 25.466,
+   "end": 26.246,
+   "text": "VOCÊ SENTE FALTA",
+   "hl": false,
+   "w": [
+    25.466,
+    25.706,
+    25.986
+   ]
+  },
+  {
+   "start": 26.246,
+   "end": 26.966,
+   "text": "DE QUAL?",
+   "hl": false,
+   "w": [
+    26.246,
+    26.366
+   ]
+  },
+  {
+   "start": 26.966,
+   "end": 27.587,
+   "text": "MANDA PRA QUEM",
+   "hl": false,
+   "w": [
+    26.966,
+    27.227,
+    27.387
+   ]
+  },
+  {
+   "start": 27.587,
+   "end": 28.687,
+   "text": "VAI JOGAR GTA 6",
+   "hl": true,
+   "w": [
+    27.587,
+    27.767,
+    28.087,
+    28.087
+   ]
+  },
+  {
+   "start": 28.687,
+   "end": 29.548,
+   "text": "COM VOCÊ E",
+   "hl": false,
+   "w": [
+    28.687,
+    28.808,
+    29.388
+   ]
+  },
+  {
+   "start": 29.548,
+   "end": 30.138,
+   "text": "SEGUE O RADAR",
+   "hl": false,
+   "w": [
+    29.548,
+    29.808,
+    29.868
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "txt": "Mano,",
+   "falado": "Mano",
+   "tela": 0.01
+  },
+  {
+   "txt": "nem",
+   "falado": "nem",
+   "tela": 0.51
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 0.73
+  },
+  {
+   "txt": "Rockstar",
+   "falado": "róc star",
+   "tela": 0.811
+  },
+  {
+   "txt": "tinha",
+   "falado": "tinha",
+   "tela": 1.331
+  },
+  {
+   "txt": "dinheiro",
+   "falado": "dinheiro",
+   "tela": 1.591
+  },
+  {
+   "txt": "infinito",
+   "falado": "infinito",
+   "tela": 1.951
+  },
+  {
+   "txt": "pra",
+   "falado": "pra",
+   "tela": 2.472
+  },
+  {
+   "txt": "fazer",
+   "falado": "fazer",
+   "tela": 2.632
+  },
+  {
+   "txt": "GTA 6.",
+   "falado": "ge te a seis",
+   "tela": 2.892
+  },
+  {
+   "txt": "Quem",
+   "falado": "Quem",
+   "tela": 3.892
+  },
+  {
+   "txt": "falou",
+   "falado": "falou",
+   "tela": 4.093
+  },
+  {
+   "txt": "foi",
+   "falado": "foi",
+   "tela": 4.433
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 4.613
+  },
+  {
+   "txt": "Rob Nelson,",
+   "falado": "róbi nél son",
+   "tela": 4.713
+  },
+  {
+   "txt": "um",
+   "falado": "um",
+   "tela": 5.613
+  },
+  {
+   "txt": "dos",
+   "falado": "dos",
+   "tela": 5.713
+  },
+  {
+   "txt": "chefes",
+   "falado": "chefes",
+   "tela": 5.934
+  },
+  {
+   "txt": "da",
+   "falado": "da",
+   "tela": 6.274
+  },
+  {
+   "txt": "Rockstar North:",
+   "falado": "róc star nórf",
+   "tela": 6.374
+  },
+  {
+   "txt": "tem",
+   "falado": "tem",
+   "tela": 7.455
+  },
+  {
+   "txt": "gente",
+   "falado": "gente",
+   "tela": 7.655
+  },
+  {
+   "txt": "dizendo",
+   "falado": "dizendo",
+   "tela": 7.995
+  },
+  {
+   "txt": "que",
+   "falado": "que",
+   "tela": 8.355
+  },
+  {
+   "txt": "eles",
+   "falado": "eles",
+   "tela": 8.435
+  },
+  {
+   "txt": "têm",
+   "falado": "têm",
+   "tela": 8.615
+  },
+  {
+   "txt": "grana",
+   "falado": "grana",
+   "tela": 8.775
+  },
+  {
+   "txt": "ilimitada,",
+   "falado": "ilimitada",
+   "tela": 9.096
+  },
+  {
+   "txt": "mas",
+   "falado": "mas",
+   "tela": 10.016
+  },
+  {
+   "txt": "isso",
+   "falado": "isso",
+   "tela": 10.236
+  },
+  {
+   "txt": "não",
+   "falado": "não",
+   "tela": 10.496
+  },
+  {
+   "txt": "existe.",
+   "falado": "existe",
+   "tela": 10.717
+  },
+  {
+   "txt": "Mesmo",
+   "falado": "Mesmo",
+   "tela": 11.557
+  },
+  {
+   "txt": "com",
+   "falado": "com",
+   "tela": 11.877
+  },
+  {
+   "txt": "8 anos",
+   "falado": "oito anos",
+   "tela": 12.117
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 12.658
+  },
+  {
+   "txt": "produção",
+   "falado": "produção",
+   "tela": 12.758
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 13.298
+  },
+  {
+   "txt": "milhares",
+   "falado": "milhares",
+   "tela": 13.378
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 13.878
+  },
+  {
+   "txt": "pessoas,",
+   "falado": "pessoas",
+   "tela": 13.999
+  },
+  {
+   "txt": "faltou",
+   "falado": "faltou",
+   "tela": 14.639
+  },
+  {
+   "txt": "tempo,",
+   "falado": "tempo",
+   "tela": 15.119
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 15.74
+  },
+  {
+   "txt": "os",
+   "falado": "os",
+   "tela": 15.86
+  },
+  {
+   "txt": "dardos",
+   "falado": "dardos",
+   "tela": 15.98
+  },
+  {
+   "txt": "ficaram",
+   "falado": "ficaram",
+   "tela": 16.4
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 16.82
+  },
+  {
+   "txt": "fora.",
+   "falado": "fora",
+   "tela": 16.96
+  },
+  {
+   "txt": "Segundo",
+   "falado": "Segundo",
+   "tela": 17.621
+  },
+  {
+   "txt": "ele,",
+   "falado": "ele",
+   "tela": 18.021
+  },
+  {
+   "txt": "é",
+   "falado": "é",
+   "tela": 18.381
+  },
+  {
+   "txt": "melhor",
+   "falado": "melhor",
+   "tela": 18.461
+  },
+  {
+   "txt": "não",
+   "falado": "não",
+   "tela": 18.841
+  },
+  {
+   "txt": "fazer",
+   "falado": "fazer",
+   "tela": 19.042
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 19.542
+  },
+  {
+   "txt": "que",
+   "falado": "que",
+   "tela": 19.642
+  },
+  {
+   "txt": "fazer",
+   "falado": "fazer",
+   "tela": 19.802
+  },
+  {
+   "txt": "mal",
+   "falado": "mal",
+   "tela": 20.082
+  },
+  {
+   "txt": "feito.",
+   "falado": "feito",
+   "tela": 20.262
+  },
+  {
+   "txt": "A",
+   "falado": "A",
+   "tela": 20.963
+  },
+  {
+   "txt": "sinuca",
+   "falado": "sinuca",
+   "tela": 21.083
+  },
+  {
+   "txt": "entrou,",
+   "falado": "entrou",
+   "tela": 21.443
+  },
+  {
+   "txt": "mas",
+   "falado": "mas",
+   "tela": 21.983
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 22.204
+  },
+  {
+   "txt": "boliche,",
+   "falado": "boliche",
+   "tela": 22.264
+  },
+  {
+   "txt": "clássico",
+   "falado": "clássico",
+   "tela": 22.884
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 23.364
+  },
+  {
+   "txt": "GTA 4,",
+   "falado": "ge te a 4",
+   "tela": 23.464
+  },
+  {
+   "txt": "também",
+   "falado": "também",
+   "tela": 24.225
+  },
+  {
+   "txt": "não",
+   "falado": "não",
+   "tela": 24.645
+  },
+  {
+   "txt": "voltou.",
+   "falado": "voltou",
+   "tela": 24.765
+  },
+  {
+   "txt": "Você",
+   "falado": "Você",
+   "tela": 25.466
+  },
+  {
+   "txt": "sente",
+   "falado": "sente",
+   "tela": 25.706
+  },
+  {
+   "txt": "falta",
+   "falado": "falta",
+   "tela": 25.986
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 26.246
+  },
+  {
+   "txt": "qual?",
+   "falado": "qual",
+   "tela": 26.366
+  },
+  {
+   "txt": "Manda",
+   "falado": "Manda",
+   "tela": 26.966
+  },
+  {
+   "txt": "pra",
+   "falado": "pra",
+   "tela": 27.227
+  },
+  {
+   "txt": "quem",
+   "falado": "quem",
+   "tela": 27.387
+  },
+  {
+   "txt": "vai",
+   "falado": "vai",
+   "tela": 27.587
+  },
+  {
+   "txt": "jogar",
+   "falado": "jogar",
+   "tela": 27.767
+  },
+  {
+   "txt": "GTA 6",
+   "falado": "ge te a seis",
+   "tela": 28.087
+  },
+  {
+   "txt": "com",
+   "falado": "com",
+   "tela": 28.687
+  },
+  {
+   "txt": "você",
+   "falado": "você",
+   "tela": 28.808
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 29.388
+  },
+  {
+   "txt": "segue",
+   "falado": "segue",
+   "tela": 29.548
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 29.808
+  },
+  {
+   "txt": "Radar.",
+   "falado": "Radar",
+   "tela": 29.868
+  }
+ ]
+}
