@@ -3527,6 +3527,19 @@
         "material": "6 fotos reais do post da Rockstar (via GTA BOOM) em 9 cenas + b-roll",
         "container": "18143441242712655"
       }
+    },
+    {
+      "data": "2026-12-07",
+      "hora": "21:00",
+      "status": "pendente",
+      "pasta": "producao/2026-12-07_2100",
+      "arquivo": "radar_v167_gta6_schreier_joga_diferente.mp4",
+      "formato": "corte",
+      "tema": "Jason Schreier (Bloomberg, podcast Pablo Torre Finds Out, 27/11) explica por que GTA 6 joga diferente de GTA 5: quase 1 mês com cópia de review, Capítulo 1 é tutorial, Capítulo 2 abre furtividade e roubo de esconderijos (vender o roubo), ruas mais estreitas (bate mais), Jason precisa comer, treinar e cuidar do dinheiro como CJ em San Andreas, Perfil Criminal em 5 níveis (GTA BOOM 07/12; b-roll)",
+      "capa": "Por que joga diferente",
+      "capa_t": 1.0,
+      "roteiro": "Mano, o Jason Schreier, da Bloomberg, explicou por que GTA 6 joga diferente de GTA 5. Ele passou quase um mês com o jogo e disse que o capítulo um é só um tutorial. No capítulo dois abre o modo furtivo: dá pra invadir esconderijo em silêncio e vender o que roubou. As ruas são mais estreitas, então você bate mais o carro. E o Jason precisa comer, treinar e cuidar do dinheiro, coisa que não se via desde San Andreas. Você prefere assim ou do jeito do GTA 5? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
+      "capa_embutida": true
     }
   ]
 }
