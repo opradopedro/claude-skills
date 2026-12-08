@@ -3554,6 +3554,33 @@
         "material": "b-roll; trocados _028 _038 _083 e QdBZY2fkU-0_011 (overlay TikTok) por _300 _320 _178 _280",
         "container": "18143457310712655"
       }
+    },
+    {
+      "data": "2026-12-08",
+      "hora": "12:00",
+      "status": "postado",
+      "pasta": "producao/2026-12-08_1200",
+      "arquivo": "radar_v168_gta6_cool_dog_jet_ski.mp4",
+      "formato": "corte",
+      "tema": "Cool Dog: pastor alemão de óculos e colete laranja que anda de jet ski (Azure AquaSpeed) por Leonida e leva à Dog Island, momento favorito de Jason Schreier; Pablo Torre ainda no capítulo 1 após 1 semana por salvar uma orca (Sisters of the Sea) — podcast Pablo Torre Finds Out 27/11 (GTA BOOM 07/12; imagem oficial do Cool Dog + b-roll)",
+      "capa": "Cachorro de jet ski",
+      "capa_t": 0.5,
+      "roteiro": "Mano, tem um cachorro pilotando jet ski em GTA 6. O Jason Schreier, da Bloomberg, contou no podcast do Pablo Torre que o momento favorito dele no jogo foi o Cool Dog: um pastor alemão de óculos e colete laranja, que anda de jet ski por Leonida e te leva até a Ilha dos Cachorros. E o Pablo, com uma semana de jogo, ainda tá no capítulo um, porque parou pra salvar uma orca. Você ia seguir a história ou ia atrás do cachorro? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
+      "capa_embutida": true,
+      "link": "https://www.instagram.com/reel/DgsScI2JJOT/",
+      "postado_em": "2026-12-08T12:07:00-03:00",
+      "legenda": "Tem um CACHORRO de óculos pilotando jet ski em GTA 6 🐕🌊 Você ia seguir a história ou ia atrás dele? Manda pra quem vai jogar com você! (Jason Schreier, da Bloomberg, contou no podcast do Pablo Torre que o Cool Dog é o momento favorito dele; o Pablo ainda tá no capítulo 1 porque parou pra salvar uma orca) #gta6 #gtavi #rockstargames #gta #leonida",
+      "ficha": {
+        "fonte": "https://www.gtaboom.com/pablo-torre-still-on-chapter-1-because-of-the-gta-6-side-quests-909c",
+        "formato": "corte",
+        "tema": "Cool Dog de jet ski e a orca do Pablo Torre",
+        "gancho": "tem um cachorro pilotando jet ski em GTA 6",
+        "duracao_s": 31.0,
+        "voz": "0,940 VOZ OK de 1ª",
+        "sync": "checar_sync OK",
+        "material": "imagem oficial do Cool Dog (painel esquerdo do tríptico do GTA BOOM) em 6 cenas; trocados _217 _124 _028 _081 por _300 _320 _280",
+        "container": "18143563567712655"
+      }
     }
   ]
 }
