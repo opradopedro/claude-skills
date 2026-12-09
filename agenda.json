@@ -3639,7 +3639,7 @@
   {
    "data": "2026-12-09",
    "hora": "12:00",
-   "status": "pendente",
+   "status": "postado",
    "pasta": "producao/2026-12-09_1200",
    "arquivo": "radar_v171_gta6_atriz_globo_de_ouro.mp4",
    "formato": "corte",
@@ -3648,7 +3648,21 @@
    "capa_t": 6.0,
    "roteiro": "Mano, a atriz do filme de terror Obsession jogou GTA 6 pra acalmar os nervos. A Inde Navarrette contou pra Variety que, na noite antes de sair a lista do Globo de Ouro, tava tão nervosa que foi pra Leonida relaxar. No dia seguinte veio a indicação de melhor atriz em comédia ou musical, a primeira da carreira dela. E ela é gamer de verdade: montou o próprio PC e fazia live na Twitch pra pagar o aluguel. GTA 6 te acalma ou te deixa mais estressado? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
    "capa_embutida": true,
-   "legenda": "GTA 6 virou calmante de atriz indicada ao Globo de Ouro 😮🎮 E você, GTA 6 te acalma ou te deixa mais estressado? Manda pra quem vai jogar com você! (A Inde Navarrette, do terror Obsession, contou à Variety que estava tão nervosa na noite antes das indicações que foi jogar GTA 6 pra relaxar. No dia seguinte veio a 1ª indicação da carreira, a melhor atriz em comédia ou musical. Ela montou o próprio PC e fazia live na Twitch pra pagar o aluguel) #gta6 #gtavi #rockstargames #gta #globodeouro"
+   "legenda": "GTA 6 virou calmante de atriz indicada ao Globo de Ouro 😮🎮 E você, GTA 6 te acalma ou te deixa mais estressado? Manda pra quem vai jogar com você! (A Inde Navarrette, do terror Obsession, contou à Variety que estava tão nervosa na noite antes das indicações que foi jogar GTA 6 pra relaxar. No dia seguinte veio a 1ª indicação da carreira, a melhor atriz em comédia ou musical. Ela montou o próprio PC e fazia live na Twitch pra pagar o aluguel) #gta6 #gtavi #rockstargames #gta #globodeouro",
+   "link": "https://www.instagram.com/reel/Dgu2ndVBjqz/",
+   "postado_em": "2026-12-09T12:03:00-03:00",
+   "ficha": {
+    "fonte": "https://www.gtaboom.com/obsession-star-inde-navarrette-played-gta-6-to-calm-down-before-her-golden-globe-nomination-cb0c",
+    "formato": "corte",
+    "tema": "Atriz de Obsession jogou GTA 6 antes do Globo de Ouro",
+    "gancho": "a atriz do filme de terror Obsession jogou GTA 6 pra acalmar os nervos",
+    "origem": "GTA BOOM 09/12 (Variety 07/12)",
+    "duracao_s": 31.3,
+    "voz": "0,956 VOZ OK de 1ª",
+    "sync": "checar_sync OK, sem estática",
+    "material": "foto da Inde Navarrette (lead do GTA BOOM) nas falas 'Inde Navarrette contou' e 'melhor atriz'; trocados _028 _288 _375 _011 por _300 _320 _178 _280",
+    "container": "18143731195712655"
+   }
   }
  ]
 }
