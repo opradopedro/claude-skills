@@ -3612,7 +3612,7 @@
   {
    "data": "2026-12-08",
    "hora": "21:00",
-   "status": "pendente",
+   "status": "postado",
    "pasta": "producao/2026-12-08_2100",
    "arquivo": "radar_v170_gta6_patch_mata_glitch_dinheiro.mp4",
    "formato": "corte",
@@ -3630,8 +3630,11 @@
     "duracao_s": 29.6,
     "voz": "0,949 VOZ OK de 1ª",
     "sync": "checar_sync OK, fim sem som",
-    "material": "print do artigo (van da Apollo Aggregates com o Jason) na fala do armazém; trocados _181 _244 _163 _065 por _300 _320 _178 _280"
-   }
+    "material": "print do artigo (van da Apollo Aggregates com o Jason) na fala do armazém; trocados _181 _244 _163 _065 por _300 _320 _178 _280",
+    "container": "18143631508712655"
+   },
+   "link": "https://www.instagram.com/reel/DgtPozoBRBv/",
+   "postado_em": "2026-12-08T21:00:00-03:00"
   }
  ]
 }
