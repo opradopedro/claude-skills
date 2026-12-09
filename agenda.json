@@ -3608,6 +3608,30 @@
     "material": "screenshot oficial da sinuca (Jason) e alvos de dardos GTA 6 x GTA 5 do artigo; trocados _071 _360 _288 por _300 _320 _280",
     "container": "18143610013712655"
    }
+  },
+  {
+   "data": "2026-12-08",
+   "hora": "21:00",
+   "status": "pendente",
+   "pasta": "producao/2026-12-08_2100",
+   "arquivo": "radar_v170_gta6_patch_mata_glitch_dinheiro.mp4",
+   "formato": "corte",
+   "tema": "3ª atualização de GTA 6 (1.003.001 / Xbox 1.0.3.1, 08/12, ~600 MB no PS5): mata em silêncio o glitch de duplicar o valor da bolsa (stash bag), não citado nas notas; loop do armazém da Apollo Aggregates já tinha morrido em 30/11; corrige 3 missões (Fully Catered, Power Play, assalto do cartel), autosave pela 3ª vez e nível de procurado (GTA BOOM 08/12)",
+   "capa": "Acabou o glitch do dinheiro",
+   "capa_t": 8.8,
+   "roteiro": "Acabou a mamata: a Rockstar matou o glitch do dinheiro no GTA 6. Saiu hoje a terceira atualização do jogo, e o truque de largar a bolsa cheia e pegar de novo pra multiplicar o valor parou de funcionar. E a Rockstar nem colocou isso nas notas. Igual ao loop do armazém da Apollo, que já tinha morrido em silêncio. O patch também conserta três missões que travavam, entre elas o assalto do cartel, e mexe de novo no salvamento automático. Você conseguiu lucrar antes? Manda pra quem tava abusando e segue o Radar.",
+   "capa_embutida": true,
+   "legenda": "ACABOU a mamata no GTA 6 💸🚫 Você conseguiu lucrar com o glitch antes? Manda pra quem tava abusando! (A 3ª atualização saiu hoje e o truque de largar a bolsa cheia e pegar de novo pra multiplicar o valor parou de funcionar, sem nem aparecer nas notas. O loop do armazém da Apollo já tinha morrido igual. O patch também conserta 3 missões que travavam, incluindo o assalto do cartel, e mexe de novo no salvamento automático) #gta6 #gtavi #rockstargames #gta #leonida",
+   "ficha": {
+    "fonte": "https://www.gtaboom.com/update-1003001-rockstar-finally-fixed-the-gta-6-stash-bag-money-glitch-2640",
+    "formato": "corte",
+    "tema": "Patch 1.003.001 mata glitch do dinheiro",
+    "gancho": "acabou a mamata: a Rockstar matou o glitch do dinheiro no GTA 6",
+    "duracao_s": 29.6,
+    "voz": "0,949 VOZ OK de 1ª",
+    "sync": "checar_sync OK, fim sem som",
+    "material": "print do artigo (van da Apollo Aggregates com o Jason) na fala do armazém; trocados _181 _244 _163 _065 por _300 _320 _178 _280"
+   }
   }
  ]
 }
