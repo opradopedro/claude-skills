@@ -3682,7 +3682,7 @@
     {
       "data": "2026-12-12",
       "hora": "18:00",
-      "status": "pendente",
+      "status": "postado",
       "pasta": "producao/2026-12-12_1800",
       "arquivo": "radar_v173_gta6_jogo_do_ano.mp4",
       "formato": "corte",
@@ -3690,7 +3690,16 @@
       "capa": "Jogo do Ano é dele",
       "capa_t": 13.0,
       "roteiro": "Mano, GTA 6 é oficialmente o Jogo do Ano. No The Game Awards de quinta, o jogo levou oito prêmios numa noite só: Jogo do Ano, direção, narrativa, trilha sonora, áudio, ação e aventura e o voto do público. E a Manni Perez, atriz da Lucia, ganhou melhor atuação. Somando os dois prêmios de mais aguardado, são dez troféus, recorde da premiação. O único que escapou foi direção de arte, que ficou com o remake de Zelda. Merecido ou exagero? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
-      "legenda": "GTA 6 é o JOGO DO ANO 🏆🔥 Merecido ou exagero? Manda pra quem vai jogar GTA 6 com você! (No The Game Awards 2026, quinta, 10/12, em Los Angeles, GTA 6 levou 8 prêmios numa noite só: Jogo do Ano, Direção, Narrativa, Trilha Sonora, Design de Áudio, Ação e Aventura e o Voto do Público, e a Manni L. Perez ganhou Melhor Atuação como Lucia. Somando os 2 prêmios de Mais Aguardado de 2024 e 2025, são 10 troféus, recorde da premiação. O único que escapou foi Direção de Arte, que ficou com o remake de Zelda: Ocarina of Time.) Fonte: Variety e GTA BOOM. Segue o @radar.gta6br pra não perder nada!\n#gta6 #gtavi #thegameawards #rockstargames #gta6brasil"
+      "legenda": "GTA 6 é o JOGO DO ANO 🏆🔥 Merecido ou exagero? Manda pra quem vai jogar GTA 6 com você! (No The Game Awards 2026, quinta, 10/12, em Los Angeles, GTA 6 levou 8 prêmios numa noite só: Jogo do Ano, Direção, Narrativa, Trilha Sonora, Design de Áudio, Ação e Aventura e o Voto do Público, e a Manni L. Perez ganhou Melhor Atuação como Lucia. Somando os 2 prêmios de Mais Aguardado de 2024 e 2025, são 10 troféus, recorde da premiação. O único que escapou foi Direção de Arte, que ficou com o remake de Zelda: Ocarina of Time.) Fonte: Variety e GTA BOOM. Segue o @radar.gta6br pra não perder nada!\n#gta6 #gtavi #thegameawards #rockstargames #gta6brasil",
+      "capa_embutida": true,
+      "link": "https://www.instagram.com/reel/Dg3OWR0BFLB/",
+      "postado_em": "2026-12-12T18:07:00-03:00",
+      "ficha": {
+        "formato": "corte",
+        "tema": "GTA 6 Jogo do Ano no TGA 2026 (8 prêmios, recorde de 10)",
+        "gancho": "GTA 6 é oficialmente o Jogo do Ano",
+        "origem": "Variety + GTA BOOM 11/12"
+      }
     }
   ]
 }
