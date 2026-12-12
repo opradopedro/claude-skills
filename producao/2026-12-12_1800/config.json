@@ -1,0 +1,1017 @@
+{
+ "audio": "voz.mp3",
+ "out": "radar_v173_gta6_jogo_do_ano.mp4",
+ "font": "../../assets/fonts/Anton.ttf",
+ "handle": "@radar.gta6br",
+ "scenes": [
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_300.mp4",
+   "start": 0.0,
+   "end": 3.153,
+   "layout": "full",
+   "cx": 0.374,
+   "pan": 1,
+   "ss": 0.0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_026.mp4",
+   "start": 3.153,
+   "end": 4.655,
+   "layout": "full",
+   "cx": 0.985,
+   "pan": -1,
+   "ss": 2.15
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_097.mp4",
+   "start": 4.655,
+   "end": 6.376,
+   "layout": "full",
+   "cx": 0.309,
+   "pan": 1,
+   "ss": 0.06
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_320.mp4",
+   "start": 6.376,
+   "end": 8.398,
+   "layout": "full",
+   "cx": 0.74,
+   "pan": -1,
+   "ss": 0.3
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_267.mp4",
+   "start": 8.398,
+   "end": 10.36,
+   "layout": "full",
+   "cx": 0.509,
+   "pan": 1,
+   "ss": 0.88
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_178.mp4",
+   "start": 10.36,
+   "end": 12.062,
+   "layout": "full",
+   "cx": 0.415,
+   "pan": -1,
+   "ss": 1.33
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_151.mp4",
+   "start": 12.062,
+   "end": 13.724,
+   "layout": "full",
+   "cx": 0.719,
+   "pan": 1,
+   "ss": 0.17
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_321.mp4",
+   "start": 13.724,
+   "end": 15.446,
+   "layout": "full",
+   "cx": 0.651,
+   "pan": -1,
+   "ss": 1.84
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_149.mp4",
+   "start": 15.446,
+   "end": 16.927,
+   "layout": "full",
+   "cx": 0.662,
+   "pan": 1,
+   "ss": 0.64
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_280.mp4",
+   "start": 16.927,
+   "end": 18.609,
+   "layout": "full",
+   "cx": 0.484,
+   "pan": -1,
+   "ss": 0.09
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_322.mp4",
+   "start": 18.609,
+   "end": 20.33,
+   "layout": "full",
+   "cx": 0.644,
+   "pan": 1,
+   "ss": 0.73
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_207.mp4",
+   "start": 20.33,
+   "end": 21.852,
+   "layout": "full",
+   "cx": 0.415,
+   "pan": -1,
+   "ss": 1.35
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_218.mp4",
+   "start": 21.852,
+   "end": 24.014,
+   "layout": "full",
+   "cx": 0.685,
+   "pan": 1,
+   "ss": 0.79
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/QdBZY2fkU-0_007.mp4",
+   "start": 24.014,
+   "end": 25.636,
+   "layout": "full",
+   "cx": 0.548,
+   "pan": -1,
+   "ss": 0.57
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_254.mp4",
+   "start": 25.636,
+   "end": 27.398,
+   "layout": "full",
+   "cx": 0.623,
+   "pan": 1,
+   "ss": 1.67
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_198.mp4",
+   "start": 27.398,
+   "end": 28.719,
+   "layout": "full",
+   "cx": 0.507,
+   "pan": -1,
+   "ss": 0.63
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_229.mp4",
+   "start": 28.719,
+   "end": 31.742,
+   "layout": "full",
+   "cx": 0.109,
+   "pan": 1,
+   "ss": 0.13
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_253.mp4",
+   "start": 31.742,
+   "end": 33.323,
+   "layout": "full",
+   "cx": 0.479,
+   "pan": -1,
+   "ss": 2.26
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_046.mp4",
+   "start": 33.323,
+   "end": 35.248,
+   "layout": "full",
+   "cx": 0.217,
+   "pan": 1,
+   "ss": 0.53
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.05,
+   "end": 0.711,
+   "text": "MANO",
+   "hl": false,
+   "w": [
+    0.05
+   ]
+  },
+  {
+   "start": 0.711,
+   "end": 3.153,
+   "text": "GTA 6 É OFICIALMENTE",
+   "hl": true,
+   "w": [
+    0.711,
+    0.711,
+    1.772,
+    1.952
+   ]
+  },
+  {
+   "start": 3.153,
+   "end": 3.954,
+   "text": "O JOGO DO",
+   "hl": false,
+   "w": [
+    3.153,
+    3.373,
+    3.734
+   ]
+  },
+  {
+   "start": 3.954,
+   "end": 4.655,
+   "text": "ANO",
+   "hl": false,
+   "w": [
+    3.954
+   ]
+  },
+  {
+   "start": 4.655,
+   "end": 5.616,
+   "text": "NO THE GAME AWARDS",
+   "hl": false,
+   "w": [
+    4.655,
+    4.795,
+    4.795,
+    4.795
+   ]
+  },
+  {
+   "start": 5.616,
+   "end": 6.376,
+   "text": "DE QUINTA",
+   "hl": false,
+   "w": [
+    5.616,
+    5.756
+   ]
+  },
+  {
+   "start": 6.376,
+   "end": 7.317,
+   "text": "O JOGO LEVOU",
+   "hl": false,
+   "w": [
+    6.376,
+    6.477,
+    6.737
+   ]
+  },
+  {
+   "start": 7.317,
+   "end": 8.398,
+   "text": "OITO PRÊMIOS NUMA",
+   "hl": false,
+   "w": [
+    7.317,
+    7.758,
+    8.178
+   ]
+  },
+  {
+   "start": 8.398,
+   "end": 9.48,
+   "text": "NOITE SÓ",
+   "hl": false,
+   "w": [
+    8.398,
+    8.799
+   ]
+  },
+  {
+   "start": 9.48,
+   "end": 10.36,
+   "text": "JOGO DO ANO",
+   "hl": false,
+   "w": [
+    9.48,
+    9.76,
+    9.92
+   ]
+  },
+  {
+   "start": 10.36,
+   "end": 11.161,
+   "text": "DIREÇÃO",
+   "hl": false,
+   "w": [
+    10.36
+   ]
+  },
+  {
+   "start": 11.161,
+   "end": 12.062,
+   "text": "NARRATIVA",
+   "hl": false,
+   "w": [
+    11.161
+   ]
+  },
+  {
+   "start": 12.062,
+   "end": 13.143,
+   "text": "TRILHA SONORA",
+   "hl": false,
+   "w": [
+    12.062,
+    12.382
+   ]
+  },
+  {
+   "start": 13.143,
+   "end": 13.724,
+   "text": "ÁUDIO",
+   "hl": false,
+   "w": [
+    13.143
+   ]
+  },
+  {
+   "start": 13.724,
+   "end": 14.925,
+   "text": "AÇÃO E AVENTURA",
+   "hl": false,
+   "w": [
+    13.724,
+    14.064,
+    14.164
+   ]
+  },
+  {
+   "start": 14.925,
+   "end": 15.446,
+   "text": "E O VOTO",
+   "hl": false,
+   "w": [
+    14.925,
+    15.025,
+    15.145
+   ]
+  },
+  {
+   "start": 15.446,
+   "end": 16.366,
+   "text": "DO PÚBLICO",
+   "hl": false,
+   "w": [
+    15.446,
+    15.566
+   ]
+  },
+  {
+   "start": 16.366,
+   "end": 16.927,
+   "text": "E A MANNI",
+   "hl": false,
+   "w": [
+    16.366,
+    16.487,
+    16.607
+   ]
+  },
+  {
+   "start": 16.927,
+   "end": 17.568,
+   "text": "PEREZ",
+   "hl": false,
+   "w": [
+    16.927
+   ]
+  },
+  {
+   "start": 17.568,
+   "end": 18.609,
+   "text": "ATRIZ DA LUCIA",
+   "hl": false,
+   "w": [
+    17.568,
+    17.908,
+    18.028
+   ]
+  },
+  {
+   "start": 18.609,
+   "end": 20.33,
+   "text": "GANHOU MELHOR ATUAÇÃO",
+   "hl": false,
+   "w": [
+    18.609,
+    18.929,
+    19.329
+   ]
+  },
+  {
+   "start": 20.33,
+   "end": 21.131,
+   "text": "SOMANDO OS DOIS",
+   "hl": false,
+   "w": [
+    20.33,
+    20.731,
+    20.851
+   ]
+  },
+  {
+   "start": 21.131,
+   "end": 21.852,
+   "text": "PRÊMIOS DE MAIS",
+   "hl": false,
+   "w": [
+    21.131,
+    21.492,
+    21.632
+   ]
+  },
+  {
+   "start": 21.852,
+   "end": 22.613,
+   "text": "AGUARDADO",
+   "hl": false,
+   "w": [
+    21.852
+   ]
+  },
+  {
+   "start": 22.613,
+   "end": 24.014,
+   "text": "SÃO DEZ TROFÉUS",
+   "hl": false,
+   "w": [
+    22.613,
+    22.893,
+    23.213
+   ]
+  },
+  {
+   "start": 24.014,
+   "end": 25.636,
+   "text": "RECORDE DA PREMIAÇÃO",
+   "hl": false,
+   "w": [
+    24.014,
+    24.455,
+    24.555
+   ]
+  },
+  {
+   "start": 25.636,
+   "end": 26.116,
+   "text": "O ÚNICO QUE",
+   "hl": false,
+   "w": [
+    25.636,
+    25.736,
+    26.016
+   ]
+  },
+  {
+   "start": 26.116,
+   "end": 27.398,
+   "text": "ESCAPOU FOI DIREÇÃO",
+   "hl": false,
+   "w": [
+    26.116,
+    26.777,
+    26.937
+   ]
+  },
+  {
+   "start": 27.398,
+   "end": 28.098,
+   "text": "DE ARTE",
+   "hl": false,
+   "w": [
+    27.398,
+    27.578
+   ]
+  },
+  {
+   "start": 28.098,
+   "end": 28.719,
+   "text": "QUE FICOU COM",
+   "hl": false,
+   "w": [
+    28.098,
+    28.238,
+    28.559
+   ]
+  },
+  {
+   "start": 28.719,
+   "end": 29.38,
+   "text": "O REMAKE DE",
+   "hl": false,
+   "w": [
+    28.719,
+    28.799,
+    29.239
+   ]
+  },
+  {
+   "start": 29.38,
+   "end": 30.0,
+   "text": "ZELDA",
+   "hl": false,
+   "w": [
+    29.38
+   ]
+  },
+  {
+   "start": 30.0,
+   "end": 31.742,
+   "text": "MERECIDO OU EXAGERO?",
+   "hl": false,
+   "w": [
+    30.0,
+    30.701,
+    30.881
+   ]
+  },
+  {
+   "start": 31.742,
+   "end": 32.322,
+   "text": "MANDA PRA QUEM",
+   "hl": false,
+   "w": [
+    31.742,
+    32.022,
+    32.142
+   ]
+  },
+  {
+   "start": 32.322,
+   "end": 33.323,
+   "text": "VAI JOGAR GTA 6",
+   "hl": true,
+   "w": [
+    32.322,
+    32.503,
+    32.743,
+    32.743
+   ]
+  },
+  {
+   "start": 33.323,
+   "end": 34.184,
+   "text": "COM VOCÊ E",
+   "hl": false,
+   "w": [
+    33.323,
+    33.444,
+    34.044
+   ]
+  },
+  {
+   "start": 34.184,
+   "end": 34.755,
+   "text": "SEGUE O RADAR",
+   "hl": false,
+   "w": [
+    34.184,
+    34.405,
+    34.465
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "txt": "Mano,",
+   "falado": "Mano",
+   "tela": 0.05
+  },
+  {
+   "txt": "GTA 6",
+   "falado": "ge te a seis",
+   "tela": 0.711
+  },
+  {
+   "txt": "é",
+   "falado": "é",
+   "tela": 1.772
+  },
+  {
+   "txt": "oficialmente",
+   "falado": "oficialmente",
+   "tela": 1.952
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 3.153
+  },
+  {
+   "txt": "Jogo",
+   "falado": "Jogo",
+   "tela": 3.373
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 3.734
+  },
+  {
+   "txt": "Ano.",
+   "falado": "Ano",
+   "tela": 3.954
+  },
+  {
+   "txt": "No",
+   "falado": "No",
+   "tela": 4.655
+  },
+  {
+   "txt": "The Game Awards",
+   "falado": "The guêim Awards",
+   "tela": 4.795
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 5.616
+  },
+  {
+   "txt": "quinta,",
+   "falado": "quinta",
+   "tela": 5.756
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 6.376
+  },
+  {
+   "txt": "jogo",
+   "falado": "jogo",
+   "tela": 6.477
+  },
+  {
+   "txt": "levou",
+   "falado": "levou",
+   "tela": 6.737
+  },
+  {
+   "txt": "oito",
+   "falado": "oito",
+   "tela": 7.317
+  },
+  {
+   "txt": "prêmios",
+   "falado": "prêmios",
+   "tela": 7.758
+  },
+  {
+   "txt": "numa",
+   "falado": "numa",
+   "tela": 8.178
+  },
+  {
+   "txt": "noite",
+   "falado": "noite",
+   "tela": 8.398
+  },
+  {
+   "txt": "só:",
+   "falado": "só",
+   "tela": 8.799
+  },
+  {
+   "txt": "Jogo",
+   "falado": "Jogo",
+   "tela": 9.48
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 9.76
+  },
+  {
+   "txt": "Ano,",
+   "falado": "Ano",
+   "tela": 9.92
+  },
+  {
+   "txt": "direção,",
+   "falado": "direção",
+   "tela": 10.36
+  },
+  {
+   "txt": "narrativa,",
+   "falado": "narrativa",
+   "tela": 11.161
+  },
+  {
+   "txt": "trilha",
+   "falado": "trilha",
+   "tela": 12.062
+  },
+  {
+   "txt": "sonora,",
+   "falado": "sonora",
+   "tela": 12.382
+  },
+  {
+   "txt": "áudio,",
+   "falado": "áudio",
+   "tela": 13.143
+  },
+  {
+   "txt": "ação",
+   "falado": "ação",
+   "tela": 13.724
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 14.064
+  },
+  {
+   "txt": "aventura",
+   "falado": "aventura",
+   "tela": 14.164
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 14.925
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 15.025
+  },
+  {
+   "txt": "voto",
+   "falado": "voto",
+   "tela": 15.145
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 15.446
+  },
+  {
+   "txt": "público.",
+   "falado": "público",
+   "tela": 15.566
+  },
+  {
+   "txt": "E",
+   "falado": "E",
+   "tela": 16.366
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 16.487
+  },
+  {
+   "txt": "Manni",
+   "falado": "Manni",
+   "tela": 16.607
+  },
+  {
+   "txt": "Perez,",
+   "falado": "Perez",
+   "tela": 16.927
+  },
+  {
+   "txt": "atriz",
+   "falado": "atriz",
+   "tela": 17.568
+  },
+  {
+   "txt": "da",
+   "falado": "da",
+   "tela": 17.908
+  },
+  {
+   "txt": "Lucia,",
+   "falado": "lu ci a",
+   "tela": 18.028
+  },
+  {
+   "txt": "ganhou",
+   "falado": "ganhou",
+   "tela": 18.609
+  },
+  {
+   "txt": "melhor",
+   "falado": "melhor",
+   "tela": 18.929
+  },
+  {
+   "txt": "atuação.",
+   "falado": "atuação",
+   "tela": 19.329
+  },
+  {
+   "txt": "Somando",
+   "falado": "Somando",
+   "tela": 20.33
+  },
+  {
+   "txt": "os",
+   "falado": "os",
+   "tela": 20.731
+  },
+  {
+   "txt": "dois",
+   "falado": "dois",
+   "tela": 20.851
+  },
+  {
+   "txt": "prêmios",
+   "falado": "prêmios",
+   "tela": 21.131
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 21.492
+  },
+  {
+   "txt": "mais",
+   "falado": "mais",
+   "tela": 21.632
+  },
+  {
+   "txt": "aguardado,",
+   "falado": "aguardado",
+   "tela": 21.852
+  },
+  {
+   "txt": "são",
+   "falado": "são",
+   "tela": 22.613
+  },
+  {
+   "txt": "dez",
+   "falado": "dez",
+   "tela": 22.893
+  },
+  {
+   "txt": "troféus,",
+   "falado": "troféus",
+   "tela": 23.213
+  },
+  {
+   "txt": "recorde",
+   "falado": "recorde",
+   "tela": 24.014
+  },
+  {
+   "txt": "da",
+   "falado": "da",
+   "tela": 24.455
+  },
+  {
+   "txt": "premiação.",
+   "falado": "premiação",
+   "tela": 24.555
+  },
+  {
+   "txt": "O",
+   "falado": "O",
+   "tela": 25.636
+  },
+  {
+   "txt": "único",
+   "falado": "único",
+   "tela": 25.736
+  },
+  {
+   "txt": "que",
+   "falado": "que",
+   "tela": 26.016
+  },
+  {
+   "txt": "escapou",
+   "falado": "escapou",
+   "tela": 26.116
+  },
+  {
+   "txt": "foi",
+   "falado": "foi",
+   "tela": 26.777
+  },
+  {
+   "txt": "direção",
+   "falado": "direção",
+   "tela": 26.937
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 27.398
+  },
+  {
+   "txt": "arte,",
+   "falado": "arte",
+   "tela": 27.578
+  },
+  {
+   "txt": "que",
+   "falado": "que",
+   "tela": 28.098
+  },
+  {
+   "txt": "ficou",
+   "falado": "ficou",
+   "tela": 28.238
+  },
+  {
+   "txt": "com",
+   "falado": "com",
+   "tela": 28.559
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 28.719
+  },
+  {
+   "txt": "remake",
+   "falado": "remake",
+   "tela": 28.799
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 29.239
+  },
+  {
+   "txt": "Zelda.",
+   "falado": "zél da",
+   "tela": 29.38
+  },
+  {
+   "txt": "Merecido",
+   "falado": "Merecido",
+   "tela": 30.0
+  },
+  {
+   "txt": "ou",
+   "falado": "ou",
+   "tela": 30.701
+  },
+  {
+   "txt": "exagero?",
+   "falado": "exagero",
+   "tela": 30.881
+  },
+  {
+   "txt": "Manda",
+   "falado": "Manda",
+   "tela": 31.742
+  },
+  {
+   "txt": "pra",
+   "falado": "pra",
+   "tela": 32.022
+  },
+  {
+   "txt": "quem",
+   "falado": "quem",
+   "tela": 32.142
+  },
+  {
+   "txt": "vai",
+   "falado": "vai",
+   "tela": 32.322
+  },
+  {
+   "txt": "jogar",
+   "falado": "jogar",
+   "tela": 32.503
+  },
+  {
+   "txt": "GTA 6",
+   "falado": "ge te a seis",
+   "tela": 32.743
+  },
+  {
+   "txt": "com",
+   "falado": "com",
+   "tela": 33.323
+  },
+  {
+   "txt": "você",
+   "falado": "você",
+   "tela": 33.444
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 34.044
+  },
+  {
+   "txt": "segue",
+   "falado": "segue",
+   "tela": 34.184
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 34.405
+  },
+  {
+   "txt": "Radar.",
+   "falado": "Radar",
+   "tela": 34.465
+  }
+ ]
+}
