@@ -1,0 +1,1123 @@
+{
+ "audio": "voz.mp3",
+ "out": "radar_v176_gta6_ocarina.mp4",
+ "font": "../../assets/fonts/Anton.ttf",
+ "handle": "@radar.gta6br",
+ "scenes": [
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_300.mp4",
+   "start": 0.0,
+   "end": 2.132,
+   "layout": "full",
+   "cx": 0.093,
+   "pan": 1,
+   "ss": 0.13
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/QdBZY2fkU-0_010.mp4",
+   "start": 2.132,
+   "end": 4.253,
+   "layout": "full",
+   "cx": 0.535,
+   "pan": -1,
+   "ss": 0.0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_350.mp4",
+   "start": 4.253,
+   "end": 5.615,
+   "layout": "full",
+   "cx": 0.589,
+   "pan": 1,
+   "ss": 1.62
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_072.mp4",
+   "start": 5.615,
+   "end": 7.676,
+   "layout": "full",
+   "cx": 0.454,
+   "pan": -1,
+   "ss": 1.35
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_320.mp4",
+   "start": 7.676,
+   "end": 9.518,
+   "layout": "full",
+   "cx": 0.605,
+   "pan": 1,
+   "ss": 1.94
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_278.mp4",
+   "start": 9.518,
+   "end": 11.499,
+   "layout": "full",
+   "cx": 0.532,
+   "pan": -1,
+   "ss": 1.36
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_310.mp4",
+   "start": 11.499,
+   "end": 13.361,
+   "layout": "full",
+   "cx": 0.539,
+   "pan": 1,
+   "ss": 1.43
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_196.mp4",
+   "start": 13.361,
+   "end": 14.862,
+   "layout": "full",
+   "cx": 0.559,
+   "pan": -1,
+   "ss": 1.96
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_178.mp4",
+   "start": 14.862,
+   "end": 16.704,
+   "layout": "full",
+   "cx": 0.498,
+   "pan": 1,
+   "ss": 0.0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_280.mp4",
+   "start": 16.704,
+   "end": 18.045,
+   "layout": "full",
+   "cx": 0.466,
+   "pan": -1,
+   "ss": 0.85
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_224.mp4",
+   "start": 18.045,
+   "end": 19.446,
+   "layout": "full",
+   "cx": 0.93,
+   "pan": 1,
+   "ss": 0.46
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_122.mp4",
+   "start": 19.446,
+   "end": 21.608,
+   "layout": "full",
+   "cx": 0.427,
+   "pan": -1,
+   "ss": 0.37
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_153.mp4",
+   "start": 21.608,
+   "end": 23.569,
+   "layout": "full",
+   "cx": 0.361,
+   "pan": 1,
+   "ss": 0.39
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_272.mp4",
+   "start": 23.569,
+   "end": 25.311,
+   "layout": "full",
+   "cx": 0.185,
+   "pan": -1,
+   "ss": 1.46
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_380.mp4",
+   "start": 25.311,
+   "end": 26.892,
+   "layout": "full",
+   "cx": 0.756,
+   "pan": 1,
+   "ss": 1.49
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_202.mp4",
+   "start": 26.892,
+   "end": 28.293,
+   "layout": "full",
+   "cx": 0.564,
+   "pan": -1,
+   "ss": 1.67
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_254.mp4",
+   "start": 28.293,
+   "end": 30.174,
+   "layout": "full",
+   "cx": 0.292,
+   "pan": 1,
+   "ss": 0.14
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/QdBZY2fkU-0_008.mp4",
+   "start": 30.174,
+   "end": 31.716,
+   "layout": "full",
+   "cx": 0.085,
+   "pan": -1,
+   "ss": 0.38
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_229.mp4",
+   "start": 31.716,
+   "end": 33.688,
+   "layout": "full",
+   "cx": 0.612,
+   "pan": 1,
+   "ss": 1.73
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.05,
+   "end": 0.53,
+   "text": "MANO",
+   "hl": false,
+   "w": [
+    0.05
+   ]
+  },
+  {
+   "start": 0.53,
+   "end": 1.191,
+   "text": "UM YOUTUBER DE",
+   "hl": false,
+   "w": [
+    0.53,
+    0.651,
+    1.091
+   ]
+  },
+  {
+   "start": 1.191,
+   "end": 2.132,
+   "text": "NINTENDO COMPAROU",
+   "hl": false,
+   "w": [
+    1.191,
+    1.671
+   ]
+  },
+  {
+   "start": 2.132,
+   "end": 3.233,
+   "text": "O GTA 6 AO",
+   "hl": true,
+   "w": [
+    2.132,
+    2.192,
+    2.192,
+    3.032
+   ]
+  },
+  {
+   "start": 3.233,
+   "end": 4.253,
+   "text": "ZELDA OCARINA OF",
+   "hl": false,
+   "w": [
+    3.233,
+    3.673,
+    4.093
+   ]
+  },
+  {
+   "start": 4.253,
+   "end": 4.854,
+   "text": "TIME",
+   "hl": false,
+   "w": [
+    4.253
+   ]
+  },
+  {
+   "start": 4.854,
+   "end": 5.615,
+   "text": "ELE DISSE",
+   "hl": false,
+   "w": [
+    4.854,
+    5.034
+   ]
+  },
+  {
+   "start": 5.615,
+   "end": 5.875,
+   "text": "O QUE O",
+   "hl": false,
+   "w": [
+    5.615,
+    5.695,
+    5.815
+   ]
+  },
+  {
+   "start": 5.875,
+   "end": 6.715,
+   "text": "OCARINA FEZ EM",
+   "hl": false,
+   "w": [
+    5.875,
+    6.335,
+    6.615
+   ]
+  },
+  {
+   "start": 6.715,
+   "end": 7.676,
+   "text": "NOVENTA E OITO",
+   "hl": false,
+   "w": [
+    6.715,
+    7.096,
+    7.216
+   ]
+  },
+  {
+   "start": 7.676,
+   "end": 8.817,
+   "text": "O GTA 6 FEZ",
+   "hl": true,
+   "w": [
+    7.676,
+    7.756,
+    7.756,
+    8.517
+   ]
+  },
+  {
+   "start": 8.817,
+   "end": 9.518,
+   "text": "ESSE ANO",
+   "hl": false,
+   "w": [
+    8.817,
+    9.097
+   ]
+  },
+  {
+   "start": 9.518,
+   "end": 10.078,
+   "text": "E OS NÚMEROS",
+   "hl": false,
+   "w": [
+    9.518,
+    9.598,
+    9.718
+   ]
+  },
+  {
+   "start": 10.078,
+   "end": 10.739,
+   "text": "AJUDAM",
+   "hl": false,
+   "w": [
+    10.078
+   ]
+  },
+  {
+   "start": 10.739,
+   "end": 11.499,
+   "text": "NOTA NOVENTA E",
+   "hl": false,
+   "w": [
+    10.739,
+    11.019,
+    11.399
+   ]
+  },
+  {
+   "start": 11.499,
+   "end": 12.68,
+   "text": "NOVE NO METACRITIC",
+   "hl": false,
+   "w": [
+    11.499,
+    11.74,
+    11.84
+   ]
+  },
+  {
+   "start": 12.68,
+   "end": 13.361,
+   "text": "QUE ANTES SÓ",
+   "hl": false,
+   "w": [
+    12.68,
+    12.86,
+    13.201
+   ]
+  },
+  {
+   "start": 13.361,
+   "end": 14.402,
+   "text": "O OCARINA TINHA",
+   "hl": false,
+   "w": [
+    13.361,
+    13.421,
+    13.861
+   ]
+  },
+  {
+   "start": 14.402,
+   "end": 14.862,
+   "text": "E COM MAIS",
+   "hl": false,
+   "w": [
+    14.402,
+    14.482,
+    14.642
+   ]
+  },
+  {
+   "start": 14.862,
+   "end": 15.403,
+   "text": "DE CENTO E",
+   "hl": false,
+   "w": [
+    14.862,
+    15.062,
+    15.322
+   ]
+  },
+  {
+   "start": 15.403,
+   "end": 16.704,
+   "text": "CINQUENTA CRÍTICAS",
+   "hl": false,
+   "w": [
+    15.403,
+    15.883
+   ]
+  },
+  {
+   "start": 16.704,
+   "end": 17.464,
+   "text": "MAIS DE TRINTA",
+   "hl": false,
+   "w": [
+    16.704,
+    16.944,
+    17.144
+   ]
+  },
+  {
+   "start": 17.464,
+   "end": 18.045,
+   "text": "E TRÊS MIL",
+   "hl": false,
+   "w": [
+    17.464,
+    17.544,
+    17.844
+   ]
+  },
+  {
+   "start": 18.045,
+   "end": 19.446,
+   "text": "PERSONAGENS ÚNICOS",
+   "hl": false,
+   "w": [
+    18.045,
+    18.745
+   ]
+  },
+  {
+   "start": 19.446,
+   "end": 20.246,
+   "text": "MIL PRÉDIOS PRA",
+   "hl": false,
+   "w": [
+    19.446,
+    19.686,
+    20.106
+   ]
+  },
+  {
+   "start": 20.246,
+   "end": 21.608,
+   "text": "ENTRAR E SEISCENTAS",
+   "hl": false,
+   "w": [
+    20.246,
+    20.807,
+    20.907
+   ]
+  },
+  {
+   "start": 21.608,
+   "end": 22.728,
+   "text": "MIL ANIMAÇÕES",
+   "hl": false,
+   "w": [
+    21.608,
+    21.808
+   ]
+  },
+  {
+   "start": 22.728,
+   "end": 23.569,
+   "text": "E NA QUINTA",
+   "hl": false,
+   "w": [
+    22.728,
+    22.809,
+    22.949
+   ]
+  },
+  {
+   "start": 23.569,
+   "end": 24.59,
+   "text": "O GTA 6 AINDA",
+   "hl": true,
+   "w": [
+    23.569,
+    23.629,
+    23.629,
+    24.33
+   ]
+  },
+  {
+   "start": 24.59,
+   "end": 25.311,
+   "text": "GANHOU O JOGO",
+   "hl": false,
+   "w": [
+    24.59,
+    24.91,
+    25.01
+   ]
+  },
+  {
+   "start": 25.311,
+   "end": 26.051,
+   "text": "DO ANO EM",
+   "hl": false,
+   "w": [
+    25.311,
+    25.471,
+    25.911
+   ]
+  },
+  {
+   "start": 26.051,
+   "end": 26.892,
+   "text": "CIMA DO REMAKE",
+   "hl": false,
+   "w": [
+    26.051,
+    26.291,
+    26.411
+   ]
+  },
+  {
+   "start": 26.892,
+   "end": 28.293,
+   "text": "DO PRÓPRIO OCARINA",
+   "hl": false,
+   "w": [
+    26.892,
+    27.072,
+    27.432
+   ]
+  },
+  {
+   "start": 28.293,
+   "end": 29.354,
+   "text": "EXAGERO OU ELE",
+   "hl": false,
+   "w": [
+    28.293,
+    29.094,
+    29.194
+   ]
+  },
+  {
+   "start": 29.354,
+   "end": 30.174,
+   "text": "TEM RAZÃO?",
+   "hl": false,
+   "w": [
+    29.354,
+    29.494
+   ]
+  },
+  {
+   "start": 30.174,
+   "end": 30.735,
+   "text": "MANDA PRA QUEM",
+   "hl": false,
+   "w": [
+    30.174,
+    30.435,
+    30.575
+   ]
+  },
+  {
+   "start": 30.735,
+   "end": 31.716,
+   "text": "VAI JOGAR GTA 6",
+   "hl": true,
+   "w": [
+    30.735,
+    30.855,
+    31.115,
+    31.115
+   ]
+  },
+  {
+   "start": 31.716,
+   "end": 32.536,
+   "text": "COM VOCÊ E",
+   "hl": false,
+   "w": [
+    31.716,
+    31.856,
+    32.396
+   ]
+  },
+  {
+   "start": 32.536,
+   "end": 33.187,
+   "text": "SEGUE O RADAR",
+   "hl": false,
+   "w": [
+    32.536,
+    32.817,
+    32.877
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "txt": "Mano,",
+   "falado": "Mano",
+   "tela": 0.05
+  },
+  {
+   "txt": "um",
+   "falado": "um",
+   "tela": 0.53
+  },
+  {
+   "txt": "youtuber",
+   "falado": "iu tú ber",
+   "tela": 0.651
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 1.091
+  },
+  {
+   "txt": "Nintendo",
+   "falado": "nin tén do",
+   "tela": 1.191
+  },
+  {
+   "txt": "comparou",
+   "falado": "comparou",
+   "tela": 1.671
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 2.132
+  },
+  {
+   "txt": "GTA 6",
+   "falado": "ge te a seis",
+   "tela": 2.192
+  },
+  {
+   "txt": "ao",
+   "falado": "ao",
+   "tela": 3.032
+  },
+  {
+   "txt": "Zelda",
+   "falado": "zél da",
+   "tela": 3.233
+  },
+  {
+   "txt": "Ocarina",
+   "falado": "ó ca ri na",
+   "tela": 3.673
+  },
+  {
+   "txt": "of",
+   "falado": "of",
+   "tela": 4.093
+  },
+  {
+   "txt": "Time.",
+   "falado": "táim",
+   "tela": 4.253
+  },
+  {
+   "txt": "Ele",
+   "falado": "Ele",
+   "tela": 4.854
+  },
+  {
+   "txt": "disse:",
+   "falado": "disse",
+   "tela": 5.034
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 5.615
+  },
+  {
+   "txt": "que",
+   "falado": "que",
+   "tela": 5.695
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 5.815
+  },
+  {
+   "txt": "Ocarina",
+   "falado": "ó ca ri na",
+   "tela": 5.875
+  },
+  {
+   "txt": "fez",
+   "falado": "fez",
+   "tela": 6.335
+  },
+  {
+   "txt": "em",
+   "falado": "em",
+   "tela": 6.615
+  },
+  {
+   "txt": "noventa",
+   "falado": "noventa",
+   "tela": 6.715
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 7.096
+  },
+  {
+   "txt": "oito,",
+   "falado": "oito",
+   "tela": 7.216
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 7.676
+  },
+  {
+   "txt": "GTA 6",
+   "falado": "ge te a seis",
+   "tela": 7.756
+  },
+  {
+   "txt": "fez",
+   "falado": "fez",
+   "tela": 8.517
+  },
+  {
+   "txt": "esse",
+   "falado": "esse",
+   "tela": 8.817
+  },
+  {
+   "txt": "ano.",
+   "falado": "ano",
+   "tela": 9.097
+  },
+  {
+   "txt": "E",
+   "falado": "E",
+   "tela": 9.518
+  },
+  {
+   "txt": "os",
+   "falado": "os",
+   "tela": 9.598
+  },
+  {
+   "txt": "números",
+   "falado": "números",
+   "tela": 9.718
+  },
+  {
+   "txt": "ajudam.",
+   "falado": "ajudam",
+   "tela": 10.078
+  },
+  {
+   "txt": "Nota",
+   "falado": "Nota",
+   "tela": 10.739
+  },
+  {
+   "txt": "noventa",
+   "falado": "noventa",
+   "tela": 11.019
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 11.399
+  },
+  {
+   "txt": "nove",
+   "falado": "nove",
+   "tela": 11.499
+  },
+  {
+   "txt": "no",
+   "falado": "no",
+   "tela": 11.74
+  },
+  {
+   "txt": "Metacritic,",
+   "falado": "mé ta crí tic",
+   "tela": 11.84
+  },
+  {
+   "txt": "que",
+   "falado": "que",
+   "tela": 12.68
+  },
+  {
+   "txt": "antes",
+   "falado": "antes",
+   "tela": 12.86
+  },
+  {
+   "txt": "só",
+   "falado": "só",
+   "tela": 13.201
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 13.361
+  },
+  {
+   "txt": "Ocarina",
+   "falado": "ó ca ri na",
+   "tela": 13.421
+  },
+  {
+   "txt": "tinha,",
+   "falado": "tinha",
+   "tela": 13.861
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 14.402
+  },
+  {
+   "txt": "com",
+   "falado": "com",
+   "tela": 14.482
+  },
+  {
+   "txt": "mais",
+   "falado": "mais",
+   "tela": 14.642
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 14.862
+  },
+  {
+   "txt": "cento",
+   "falado": "cento",
+   "tela": 15.062
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 15.322
+  },
+  {
+   "txt": "cinquenta",
+   "falado": "cinquenta",
+   "tela": 15.403
+  },
+  {
+   "txt": "críticas.",
+   "falado": "críticas",
+   "tela": 15.883
+  },
+  {
+   "txt": "Mais",
+   "falado": "Mais",
+   "tela": 16.704
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 16.944
+  },
+  {
+   "txt": "trinta",
+   "falado": "trinta",
+   "tela": 17.144
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 17.464
+  },
+  {
+   "txt": "três",
+   "falado": "três",
+   "tela": 17.544
+  },
+  {
+   "txt": "mil",
+   "falado": "mil",
+   "tela": 17.844
+  },
+  {
+   "txt": "personagens",
+   "falado": "personagens",
+   "tela": 18.045
+  },
+  {
+   "txt": "únicos,",
+   "falado": "únicos",
+   "tela": 18.745
+  },
+  {
+   "txt": "mil",
+   "falado": "mil",
+   "tela": 19.446
+  },
+  {
+   "txt": "prédios",
+   "falado": "prédios",
+   "tela": 19.686
+  },
+  {
+   "txt": "pra",
+   "falado": "pra",
+   "tela": 20.106
+  },
+  {
+   "txt": "entrar",
+   "falado": "entrar",
+   "tela": 20.246
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 20.807
+  },
+  {
+   "txt": "seiscentas",
+   "falado": "seiscentas",
+   "tela": 20.907
+  },
+  {
+   "txt": "mil",
+   "falado": "mil",
+   "tela": 21.608
+  },
+  {
+   "txt": "animações.",
+   "falado": "animações",
+   "tela": 21.808
+  },
+  {
+   "txt": "E",
+   "falado": "E",
+   "tela": 22.728
+  },
+  {
+   "txt": "na",
+   "falado": "na",
+   "tela": 22.809
+  },
+  {
+   "txt": "quinta,",
+   "falado": "quinta",
+   "tela": 22.949
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 23.569
+  },
+  {
+   "txt": "GTA 6",
+   "falado": "ge te a seis",
+   "tela": 23.629
+  },
+  {
+   "txt": "ainda",
+   "falado": "ainda",
+   "tela": 24.33
+  },
+  {
+   "txt": "ganhou",
+   "falado": "ganhou",
+   "tela": 24.59
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 24.91
+  },
+  {
+   "txt": "Jogo",
+   "falado": "Jogo",
+   "tela": 25.01
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 25.311
+  },
+  {
+   "txt": "Ano",
+   "falado": "Ano",
+   "tela": 25.471
+  },
+  {
+   "txt": "em",
+   "falado": "em",
+   "tela": 25.911
+  },
+  {
+   "txt": "cima",
+   "falado": "cima",
+   "tela": 26.051
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 26.291
+  },
+  {
+   "txt": "remake",
+   "falado": "ri mêik",
+   "tela": 26.411
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 26.892
+  },
+  {
+   "txt": "próprio",
+   "falado": "próprio",
+   "tela": 27.072
+  },
+  {
+   "txt": "Ocarina.",
+   "falado": "ó ca ri na",
+   "tela": 27.432
+  },
+  {
+   "txt": "Exagero",
+   "falado": "Exagero",
+   "tela": 28.293
+  },
+  {
+   "txt": "ou",
+   "falado": "ou",
+   "tela": 29.094
+  },
+  {
+   "txt": "ele",
+   "falado": "ele",
+   "tela": 29.194
+  },
+  {
+   "txt": "tem",
+   "falado": "tem",
+   "tela": 29.354
+  },
+  {
+   "txt": "razão?",
+   "falado": "razão",
+   "tela": 29.494
+  },
+  {
+   "txt": "Manda",
+   "falado": "Manda",
+   "tela": 30.174
+  },
+  {
+   "txt": "pra",
+   "falado": "pra",
+   "tela": 30.435
+  },
+  {
+   "txt": "quem",
+   "falado": "quem",
+   "tela": 30.575
+  },
+  {
+   "txt": "vai",
+   "falado": "vai",
+   "tela": 30.735
+  },
+  {
+   "txt": "jogar",
+   "falado": "jogar",
+   "tela": 30.855
+  },
+  {
+   "txt": "GTA 6",
+   "falado": "ge te a seis",
+   "tela": 31.115
+  },
+  {
+   "txt": "com",
+   "falado": "com",
+   "tela": 31.716
+  },
+  {
+   "txt": "você",
+   "falado": "você",
+   "tela": 31.856
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 32.396
+  },
+  {
+   "txt": "segue",
+   "falado": "segue",
+   "tela": 32.536
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 32.817
+  },
+  {
+   "txt": "Radar.",
+   "falado": "Radar",
+   "tela": 32.877
+  }
+ ]
+}
