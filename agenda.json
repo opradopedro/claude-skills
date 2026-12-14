@@ -3766,7 +3766,7 @@
     {
       "data": "2026-12-13",
       "hora": "21:00",
-      "status": "pendente",
+      "status": "postado",
       "pasta": "producao/2026-12-13_2100",
       "arquivo": "radar_v177_gta6_ratface.mp4",
       "formato": "corte",
@@ -3775,7 +3775,15 @@
       "capa_t": 3.5,
       "capa_embutida": true,
       "roteiro": "Mano, o GTA 6 escondeu uma paródia do Batman. Se chama A Lenda do Ratface, um herói rato de capa. São trinta e seis cartas colecionáveis: doze desenhos, cada um em três cores. Tem o parceiro Andorinha, no lugar do Robin, e o vilão Diddler, no lugar do Charada. As primeiras ficam no Hotel Marbelle e numa garagem no norte de Belville. E pra fechar cem por cento do jogo, você precisa de todas. Lembra da lenda do Ratman no metrô do GTA 4? Você vai caçar essas cartas? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
-      "legenda": "GTA 6 escondeu uma paródia do Batman 🦇🐀 Você vai caçar essas cartas? Manda pra quem vai jogar GTA 6 com você!\n\n(Se chama The Legends of Ratface: 36 cartas colecionáveis, 12 desenhos em 3 cores (azul, vinho e roxo). Tem o parceiro Swallow (Andorinha, no lugar do Robin), o vilão Diddler (no lugar do Charada) e até o mordomo iFred. As primeiras cartas ficam no Hotel Marbelle e numa garagem no norte de Belville, e outras se escondem em cofres de Leonida. Fechar a coleção conta para os 100% e para a conquista \"A Long Road\". E é impossível não lembrar da lenda do Ratman nos túneis do metrô do GTA 4.)\n\nFonte: GTA BOOM\n\n#GTA6 #GTAVI #Rockstar #Batman #Gamer"
+      "legenda": "GTA 6 escondeu uma paródia do Batman 🦇🐀 Você vai caçar essas cartas? Manda pra quem vai jogar GTA 6 com você!\n\n(Se chama The Legends of Ratface: 36 cartas colecionáveis, 12 desenhos em 3 cores (azul, vinho e roxo). Tem o parceiro Swallow (Andorinha, no lugar do Robin), o vilão Diddler (no lugar do Charada) e até o mordomo iFred. As primeiras cartas ficam no Hotel Marbelle e numa garagem no norte de Belville, e outras se escondem em cofres de Leonida. Fechar a coleção conta para os 100% e para a conquista \"A Long Road\". E é impossível não lembrar da lenda do Ratman nos túneis do metrô do GTA 4.)\n\nFonte: GTA BOOM\n\n#GTA6 #GTAVI #Rockstar #Batman #Gamer",
+      "link": "https://www.instagram.com/reel/Dg6HZ45zGaZ/",
+      "postado_em": "2026-12-13T21:00:27-03:00",
+      "ficha": {
+        "duracao": 34.8,
+        "voz": 0.94,
+        "checar_sync": "OK",
+        "container": "18144566200712655"
+      }
     }
   ]
 }
