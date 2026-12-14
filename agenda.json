@@ -3811,6 +3811,22 @@
         "container": "18144685450712655",
         "trocados": "_200 _124 _215 _011 _369 _367 por _300 _320 _178 _280 _267 _229"
       }
+    },
+    {
+      "data": "2026-12-14",
+      "hora": "18:00",
+      "status": "pendente",
+      "pasta": "producao/2026-12-14_1800",
+      "arquivo": "radar_v179_gta6_xbox_suspensao.mp4",
+      "formato": "corte",
+      "tema": "Xbox admite que suspendeu por engano jogadores de GTA 6: a conquista do capítulo 2 (com palavrão no nome) era postada sozinha no feed, outros denunciavam e o sistema suspendia (até 2 dias); Xbox Support 14/12 soltou correção e está retirando as suspensões; dica desligar compartilhamento automático (GTA BOOM 14/12)",
+      "gancho": "Ban só por terminar o capítulo 2",
+      "origem": "GTA BOOM / Xbox Support",
+      "capa": "Ban só por jogar",
+      "capa_t": 1.0,
+      "capa_embutida": true,
+      "roteiro": "Mano, jogador de GTA 6 no Xbox tava sendo suspenso só por terminar o capítulo dois. A conquista desse capítulo tem palavrão no nome, e o Xbox posta ela sozinho no seu feed. Aí outros jogadores denunciavam, e o sistema suspendia a conta por até dois dias. Agora o Xbox admitiu o erro e tá tirando essas suspensões. Dica: desliga o compartilhamento automático de conquistas nas configurações. Você já levou ban injusto? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
+      "legenda": "Jogador de GTA 6 tomando BAN no Xbox só por terminar o capítulo 2 😳 Você já levou ban injusto? Manda pra quem vai jogar GTA 6 com você!\n\n(A conquista do capítulo 2 tem palavrão no nome e o Xbox posta ela sozinho no feed de atividades. Outros jogadores denunciavam e o sistema suspendia a conta, em alguns casos por 2 dias, sem ninguém ter escrito nada. Em 14/12 o Suporte do Xbox admitiu que as contas foram suspensas por engano, soltou uma correção e está retirando essas suspensões. Dica: no Series X|S, vá em Configurações > Preferências > Feed de atividades e desmarque \"Compartilhar conquistas automaticamente\". Vale conferir no histórico de punições se o strike sumiu também.)\n\nFonte: Xbox Support via GTA BOOM\n\n#gta6 #gtavi #xbox #rockstargames #radargta6"
     }
   ]
 }
