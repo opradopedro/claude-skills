@@ -3784,6 +3784,33 @@
         "checar_sync": "OK",
         "container": "18144566200712655"
       }
+    },
+    {
+      "data": "2026-12-14",
+      "hora": "12:00",
+      "status": "postado",
+      "pasta": "producao/2026-12-14_1200",
+      "arquivo": "radar_v178_gta6_tomas_twist.mp4",
+      "formato": "corte",
+      "tema": "Rob Nelson (Rockstar) à Eurogamer: equipe pediu várias vezes para mudar a reviravolta do prólogo (Jason e Lucia têm um filho, Tomás, deixado pra trás antes do assalto que levou Lucia à prisão; 'não dava pra ser a irmãzinha?'); Rockstar manteve e pôs o Tomás com a tia da Lucia (GTA BOOM 09/12)",
+      "gancho": "Alerta de spoiler do prólogo",
+      "origem": "GTA BOOM / Eurogamer",
+      "capa": "Quiseram mudar essa história",
+      "capa_t": 27,
+      "capa_embutida": true,
+      "roteiro": "Alerta de spoiler do prólogo! Mano, a equipe da Rockstar pediu várias vezes pra mudar uma das maiores reviravoltas do GTA 6. Logo no começo, você descobre que o Jason e a Lucia têm um filho, o Tomás, que ela deixou pra trás antes do assalto que levou ela pra prisão. O Rob Nelson contou que o pessoal perguntava: não dava pra ser a irmãzinha dela? Mas a Rockstar manteve, porque senão a história não teria força. Hoje o Tomás vive com a tia da Lucia. Você mudaria essa história? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
+      "legenda": "⚠️ Spoiler do prólogo: a própria equipe da Rockstar pediu pra mudar essa história de GTA 6 😳 Você mudaria? Manda pra quem vai jogar GTA 6 com você!\n\n(Logo no prólogo, o jogo revela que Jason e Lucia têm um filho, o Tomás, que a Lucia deixou pra trás antes do assalto que levou ela pra Hamlet Correctional. Rob Nelson, da Rockstar, contou à Eurogamer que o pessoal do estúdio perguntava várias vezes: \"não dava pra ser a irmãzinha dela?\". A Rockstar manteve, porque senão a reviravolta não teria força, mas suavizou: o Tomás vive com a tia da Lucia, bem mais estável. O motivo completo de ela ter ido embora só aparece bem mais pra frente.)\n\nFonte: Eurogamer / GTA BOOM\n\n#GTA6 #GTAVI #Rockstar #Lucia #Gamer",
+      "link": "https://www.instagram.com/reel/Dg7uZLGoGAK/",
+      "media_id": "18133573900630819",
+      "postado_em": "2026-12-14T12:03-03:00",
+      "ficha": {
+        "duracao": 32.0,
+        "voz": 0.934,
+        "checar_sync": "OK",
+        "fim": "mudo",
+        "container": "18144685450712655",
+        "trocados": "_200 _124 _215 _011 _369 _367 por _300 _320 _178 _280 _267 _229"
+      }
     }
   ]
 }
