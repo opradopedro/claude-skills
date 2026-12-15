@@ -3905,6 +3905,29 @@
       },
       "duracao": 27.6,
       "publicado_em": "2026-12-15T18:02-03:00"
+    },
+    {
+      "data": "2026-12-15",
+      "hora": "21:00",
+      "status": "postado",
+      "pasta": "producao/2026-12-15_2100",
+      "arquivo": "radar_v183_gta6_pc_2027.mp4",
+      "formato": "corte",
+      "tema": "GTA 6 no PC no 1º tri de 2027? GamesBeat (13/10 e 09/12, fonte anônima) diz jan-mar 2027; Take-Two lista só PS5/Xbox Series; GTA 5 levou 19 meses e RDR2 13; março seria só 4 meses (GTA BOOM 09/12)",
+      "gancho": "GTA 6 vai sair pra PC no começo de 2027?",
+      "origem": "GTA BOOM",
+      "capa": "No PC em 2027?",
+      "capa_t": 16,
+      "capa_embutida": true,
+      "roteiro": "Mano, o GTA 6 vai sair pra PC no começo de 2027? Olha o que é real. Um site americano diz que a versão de PC chega entre janeiro e março, mas a fonte é anônima e a Rockstar não confirmou nada. A Take-Two ainda lista só PS5 e Xbox. Pra comparar: o GTA 5 levou dezenove meses pra chegar no PC, e o Red Dead dois, treze. Se sair em março, seriam só quatro meses. Você espera ou joga no console? Manda pra quem joga no PC e segue o Radar.",
+      "legenda": "GTA 6 no PC no começo de 2027? Separamos o que é real e o que é boato 🖥️👀 Você espera o PC ou já joga no console? Manda pra quem joga no PC!\n\n(Um site americano, o GamesBeat, diz que a versão de PC sai entre janeiro e março de 2027, mas a fonte é anônima. A Rockstar e a Take-Two não anunciaram nada: a lista oficial ainda tem só PS5 e Xbox Series. Pra comparar, o GTA 5 levou 19 meses pra chegar no PC e o Red Dead 2, 13. Fonte: GTA BOOM, 09/12)\n\n#gta6 #gtavi #gta6pc #rockstargames #pcgamer",
+      "link": "https://www.instagram.com/reel/Dg_Q5XDvNRA/",
+      "ficha": {
+        "duracao_s": 30.6,
+        "voz": "0.932 de 1a",
+        "checar_sync": "OK",
+        "publicado": "21:00 BRT"
+      }
     }
   ]
 }
