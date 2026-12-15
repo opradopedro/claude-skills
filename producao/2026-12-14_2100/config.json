@@ -1,0 +1,1005 @@
+{
+ "audio": "voz.mp3",
+ "out": "radar_v180_gta6_buckme_natal.mp4",
+ "font": "../../assets/fonts/Anton.ttf",
+ "handle": "@radar.gta6br",
+ "scenes": [
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_096.mp4",
+   "start": 0.0,
+   "end": 2.612,
+   "layout": "full",
+   "cx": 0.254,
+   "pan": 1,
+   "ss": 0.9
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_104.mp4",
+   "start": 2.612,
+   "end": 4.933,
+   "layout": "full",
+   "cx": 0.475,
+   "pan": -1,
+   "ss": 1.39
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_031.mp4",
+   "start": 4.933,
+   "end": 6.434,
+   "layout": "full",
+   "cx": 0.189,
+   "pan": 1,
+   "ss": 1.62
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_191.mp4",
+   "start": 6.434,
+   "end": 7.895,
+   "layout": "full",
+   "cx": 0.685,
+   "pan": -1,
+   "ss": 0.97
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_105.mp4",
+   "start": 7.895,
+   "end": 9.456,
+   "layout": "full",
+   "cx": 0.722,
+   "pan": 1,
+   "ss": 1.05
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_247.mp4",
+   "start": 9.456,
+   "end": 10.777,
+   "layout": "full",
+   "cx": 0.459,
+   "pan": -1,
+   "ss": 0.37
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_300.mp4",
+   "start": 10.777,
+   "end": 12.118,
+   "layout": "full",
+   "cx": 0.4471051855330452,
+   "pan": 1,
+   "ss": 0.3
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_008.mp4",
+   "start": 12.118,
+   "end": 13.819,
+   "layout": "full",
+   "cx": 0.675,
+   "pan": -1,
+   "ss": 0.52
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_245.mp4",
+   "start": 13.819,
+   "end": 15.5,
+   "layout": "full",
+   "cx": 0.198,
+   "pan": 1,
+   "ss": 1.25
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_045.mp4",
+   "start": 15.5,
+   "end": 16.941,
+   "layout": "full",
+   "cx": 0.497,
+   "pan": -1,
+   "ss": 0.22
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/QdBZY2fkU-0_003.mp4",
+   "start": 16.941,
+   "end": 18.402,
+   "layout": "full",
+   "cx": 0.541,
+   "pan": 1,
+   "ss": 0.58
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_262.mp4",
+   "start": 18.402,
+   "end": 20.143,
+   "layout": "full",
+   "cx": 0.953,
+   "pan": -1,
+   "ss": 0.15
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_280.mp4",
+   "start": 20.143,
+   "end": 21.944,
+   "layout": "full",
+   "cx": 0.3365714285714286,
+   "pan": 1,
+   "ss": 0.3
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_320.mp4",
+   "start": 21.944,
+   "end": 24.066,
+   "layout": "full",
+   "cx": 0.6462857142857142,
+   "pan": -1,
+   "ss": 0.3
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_225.mp4",
+   "start": 24.066,
+   "end": 25.547,
+   "layout": "full",
+   "cx": 0.393,
+   "pan": 1,
+   "ss": 1.72
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_100.mp4",
+   "start": 25.547,
+   "end": 27.308,
+   "layout": "full",
+   "cx": 0.0,
+   "pan": -1,
+   "ss": 1.61
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_257.mp4",
+   "start": 27.308,
+   "end": 28.432,
+   "layout": "full",
+   "cx": 0.398,
+   "pan": 1,
+   "ss": 2.23
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.03,
+   "end": 0.51,
+   "text": "MANO",
+   "hl": false,
+   "w": [
+    0.03
+   ]
+  },
+  {
+   "start": 0.51,
+   "end": 1.251,
+   "text": "JÁ TEM FÃ",
+   "hl": false,
+   "w": [
+    0.51,
+    0.73,
+    1.011
+   ]
+  },
+  {
+   "start": 1.251,
+   "end": 2.612,
+   "text": "TRANSFORMANDO O BUCKME",
+   "hl": false,
+   "w": [
+    1.251,
+    1.951,
+    2.091
+   ]
+  },
+  {
+   "start": 2.612,
+   "end": 3.532,
+   "text": "DO GTA 6 EM",
+   "hl": true,
+   "w": [
+    2.612,
+    2.712,
+    2.712,
+    3.392
+   ]
+  },
+  {
+   "start": 3.532,
+   "end": 4.933,
+   "text": "APP DE VERDADE",
+   "hl": false,
+   "w": [
+    3.532,
+    3.732,
+    3.893
+   ]
+  },
+  {
+   "start": 4.933,
+   "end": 5.754,
+   "text": "UM DESIGNER CRIOU",
+   "hl": false,
+   "w": [
+    4.933,
+    5.033,
+    5.534
+   ]
+  },
+  {
+   "start": 5.754,
+   "end": 6.434,
+   "text": "UM SITE PRA",
+   "hl": false,
+   "w": [
+    5.754,
+    5.934,
+    6.294
+   ]
+  },
+  {
+   "start": 6.434,
+   "end": 7.235,
+   "text": "VOCÊ PEDIR PRESENTE",
+   "hl": false,
+   "w": [
+    6.434,
+    6.654,
+    6.834
+   ]
+  },
+  {
+   "start": 7.235,
+   "end": 7.895,
+   "text": "DE NATAL NO",
+   "hl": false,
+   "w": [
+    7.235,
+    7.355,
+    7.815
+   ]
+  },
+  {
+   "start": 7.895,
+   "end": 8.956,
+   "text": "ESTILO BUCKME",
+   "hl": false,
+   "w": [
+    7.895,
+    8.195
+   ]
+  },
+  {
+   "start": 8.956,
+   "end": 9.456,
+   "text": "VOCÊ MONTA O",
+   "hl": false,
+   "w": [
+    8.956,
+    9.196,
+    9.396
+   ]
+  },
+  {
+   "start": 9.456,
+   "end": 10.097,
+   "text": "PEDIDO",
+   "hl": false,
+   "w": [
+    9.456
+   ]
+  },
+  {
+   "start": 10.097,
+   "end": 10.777,
+   "text": "TIPO UM VALE",
+   "hl": false,
+   "w": [
+    10.097,
+    10.377,
+    10.517
+   ]
+  },
+  {
+   "start": 10.777,
+   "end": 11.197,
+   "text": "DE VINTE E",
+   "hl": false,
+   "w": [
+    10.777,
+    10.917,
+    11.157
+   ]
+  },
+  {
+   "start": 11.197,
+   "end": 12.118,
+   "text": "CINCO DÓLARES",
+   "hl": false,
+   "w": [
+    11.197,
+    11.457
+   ]
+  },
+  {
+   "start": 12.118,
+   "end": 12.538,
+   "text": "E MANDA O",
+   "hl": false,
+   "w": [
+    12.118,
+    12.218,
+    12.478
+   ]
+  },
+  {
+   "start": 12.538,
+   "end": 13.199,
+   "text": "LINK NO GRUPO",
+   "hl": false,
+   "w": [
+    12.538,
+    12.798,
+    12.898
+   ]
+  },
+  {
+   "start": 13.199,
+   "end": 13.819,
+   "text": "PROS AMIGOS TE",
+   "hl": false,
+   "w": [
+    13.199,
+    13.419,
+    13.719
+   ]
+  },
+  {
+   "start": 13.819,
+   "end": 14.68,
+   "text": "BANCAREM",
+   "hl": false,
+   "w": [
+    13.819
+   ]
+  },
+  {
+   "start": 14.68,
+   "end": 15.5,
+   "text": "E OUTRO FÃ",
+   "hl": false,
+   "w": [
+    14.68,
+    14.78,
+    15.06
+   ]
+  },
+  {
+   "start": 15.5,
+   "end": 16.301,
+   "text": "FEZ UMA CARTEIRA",
+   "hl": false,
+   "w": [
+    15.5,
+    15.7,
+    15.86
+   ]
+  },
+  {
+   "start": 16.301,
+   "end": 16.941,
+   "text": "COM DINHEIRO DE",
+   "hl": false,
+   "w": [
+    16.301,
+    16.461,
+    16.801
+   ]
+  },
+  {
+   "start": 16.941,
+   "end": 17.701,
+   "text": "MENTIRA",
+   "hl": false,
+   "w": [
+    16.941
+   ]
+  },
+  {
+   "start": 17.701,
+   "end": 18.402,
+   "text": "COM POUPANÇA DA",
+   "hl": false,
+   "w": [
+    17.701,
+    17.862,
+    18.302
+   ]
+  },
+  {
+   "start": 18.402,
+   "end": 19.283,
+   "text": "FAMÍLIA E ATÉ",
+   "hl": false,
+   "w": [
+    18.402,
+    18.902,
+    19.022
+   ]
+  },
+  {
+   "start": 19.283,
+   "end": 20.143,
+   "text": "CONTA DO JASON",
+   "hl": false,
+   "w": [
+    19.283,
+    19.583,
+    19.703
+   ]
+  },
+  {
+   "start": 20.143,
+   "end": 21.024,
+   "text": "E DA LUCIA",
+   "hl": false,
+   "w": [
+    20.143,
+    20.203,
+    20.343
+   ]
+  },
+  {
+   "start": 21.024,
+   "end": 21.944,
+   "text": "MAS CUIDADO",
+   "hl": false,
+   "w": [
+    21.024,
+    21.224
+   ]
+  },
+  {
+   "start": 21.944,
+   "end": 22.845,
+   "text": "MOEDA BUCKME À",
+   "hl": false,
+   "w": [
+    21.944,
+    22.344,
+    22.745
+   ]
+  },
+  {
+   "start": 22.845,
+   "end": 24.066,
+   "text": "VENDA É GOLPE",
+   "hl": false,
+   "w": [
+    22.845,
+    23.245,
+    23.385
+   ]
+  },
+  {
+   "start": 24.066,
+   "end": 25.006,
+   "text": "VOCÊ USARIA?",
+   "hl": false,
+   "w": [
+    24.066,
+    24.306
+   ]
+  },
+  {
+   "start": 25.006,
+   "end": 25.547,
+   "text": "MANDA PRA QUEM",
+   "hl": false,
+   "w": [
+    25.006,
+    25.266,
+    25.406
+   ]
+  },
+  {
+   "start": 25.547,
+   "end": 26.427,
+   "text": "VAI JOGAR GTA 6",
+   "hl": true,
+   "w": [
+    25.547,
+    25.667,
+    25.927,
+    25.927
+   ]
+  },
+  {
+   "start": 26.427,
+   "end": 27.308,
+   "text": "COM VOCÊ E",
+   "hl": false,
+   "w": [
+    26.427,
+    26.547,
+    27.148
+   ]
+  },
+  {
+   "start": 27.308,
+   "end": 27.938,
+   "text": "SEGUE O RADAR",
+   "hl": false,
+   "w": [
+    27.308,
+    27.588,
+    27.628
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "txt": "Mano,",
+   "falado": "Mano",
+   "tela": 0.03
+  },
+  {
+   "txt": "já",
+   "falado": "já",
+   "tela": 0.51
+  },
+  {
+   "txt": "tem",
+   "falado": "tem",
+   "tela": 0.73
+  },
+  {
+   "txt": "fã",
+   "falado": "fã",
+   "tela": 1.011
+  },
+  {
+   "txt": "transformando",
+   "falado": "transformando",
+   "tela": 1.251
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 1.951
+  },
+  {
+   "txt": "BuckMe",
+   "falado": "bác mi",
+   "tela": 2.091
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 2.612
+  },
+  {
+   "txt": "GTA 6",
+   "falado": "ge te a seis",
+   "tela": 2.712
+  },
+  {
+   "txt": "em",
+   "falado": "em",
+   "tela": 3.392
+  },
+  {
+   "txt": "app",
+   "falado": "app",
+   "tela": 3.532
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 3.732
+  },
+  {
+   "txt": "verdade.",
+   "falado": "verdade",
+   "tela": 3.893
+  },
+  {
+   "txt": "Um",
+   "falado": "Um",
+   "tela": 4.933
+  },
+  {
+   "txt": "designer",
+   "falado": "designer",
+   "tela": 5.033
+  },
+  {
+   "txt": "criou",
+   "falado": "criou",
+   "tela": 5.534
+  },
+  {
+   "txt": "um",
+   "falado": "um",
+   "tela": 5.754
+  },
+  {
+   "txt": "site",
+   "falado": "site",
+   "tela": 5.934
+  },
+  {
+   "txt": "pra",
+   "falado": "pra",
+   "tela": 6.294
+  },
+  {
+   "txt": "você",
+   "falado": "você",
+   "tela": 6.434
+  },
+  {
+   "txt": "pedir",
+   "falado": "pedir",
+   "tela": 6.654
+  },
+  {
+   "txt": "presente",
+   "falado": "presente",
+   "tela": 6.834
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 7.235
+  },
+  {
+   "txt": "Natal",
+   "falado": "Natal",
+   "tela": 7.355
+  },
+  {
+   "txt": "no",
+   "falado": "no",
+   "tela": 7.815
+  },
+  {
+   "txt": "estilo",
+   "falado": "estilo",
+   "tela": 7.895
+  },
+  {
+   "txt": "BuckMe:",
+   "falado": "bác mi",
+   "tela": 8.195
+  },
+  {
+   "txt": "você",
+   "falado": "você",
+   "tela": 8.956
+  },
+  {
+   "txt": "monta",
+   "falado": "monta",
+   "tela": 9.196
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 9.396
+  },
+  {
+   "txt": "pedido,",
+   "falado": "pedido",
+   "tela": 9.456
+  },
+  {
+   "txt": "tipo",
+   "falado": "tipo",
+   "tela": 10.097
+  },
+  {
+   "txt": "um",
+   "falado": "um",
+   "tela": 10.377
+  },
+  {
+   "txt": "vale",
+   "falado": "vale",
+   "tela": 10.517
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 10.777
+  },
+  {
+   "txt": "vinte",
+   "falado": "vinte",
+   "tela": 10.917
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 11.157
+  },
+  {
+   "txt": "cinco",
+   "falado": "cinco",
+   "tela": 11.197
+  },
+  {
+   "txt": "dólares,",
+   "falado": "dólares",
+   "tela": 11.457
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 12.118
+  },
+  {
+   "txt": "manda",
+   "falado": "manda",
+   "tela": 12.218
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 12.478
+  },
+  {
+   "txt": "link",
+   "falado": "link",
+   "tela": 12.538
+  },
+  {
+   "txt": "no",
+   "falado": "no",
+   "tela": 12.798
+  },
+  {
+   "txt": "grupo",
+   "falado": "grupo",
+   "tela": 12.898
+  },
+  {
+   "txt": "pros",
+   "falado": "pros",
+   "tela": 13.199
+  },
+  {
+   "txt": "amigos",
+   "falado": "amigos",
+   "tela": 13.419
+  },
+  {
+   "txt": "te",
+   "falado": "te",
+   "tela": 13.719
+  },
+  {
+   "txt": "bancarem.",
+   "falado": "bancarem",
+   "tela": 13.819
+  },
+  {
+   "txt": "E",
+   "falado": "E",
+   "tela": 14.68
+  },
+  {
+   "txt": "outro",
+   "falado": "outro",
+   "tela": 14.78
+  },
+  {
+   "txt": "fã",
+   "falado": "fã",
+   "tela": 15.06
+  },
+  {
+   "txt": "fez",
+   "falado": "fez",
+   "tela": 15.5
+  },
+  {
+   "txt": "uma",
+   "falado": "uma",
+   "tela": 15.7
+  },
+  {
+   "txt": "carteira",
+   "falado": "carteira",
+   "tela": 15.86
+  },
+  {
+   "txt": "com",
+   "falado": "com",
+   "tela": 16.301
+  },
+  {
+   "txt": "dinheiro",
+   "falado": "dinheiro",
+   "tela": 16.461
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 16.801
+  },
+  {
+   "txt": "mentira,",
+   "falado": "mentira",
+   "tela": 16.941
+  },
+  {
+   "txt": "com",
+   "falado": "com",
+   "tela": 17.701
+  },
+  {
+   "txt": "poupança",
+   "falado": "poupança",
+   "tela": 17.862
+  },
+  {
+   "txt": "da",
+   "falado": "da",
+   "tela": 18.302
+  },
+  {
+   "txt": "família",
+   "falado": "família",
+   "tela": 18.402
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 18.902
+  },
+  {
+   "txt": "até",
+   "falado": "até",
+   "tela": 19.022
+  },
+  {
+   "txt": "conta",
+   "falado": "conta",
+   "tela": 19.283
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 19.583
+  },
+  {
+   "txt": "Jason",
+   "falado": "djêi son",
+   "tela": 19.703
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 20.143
+  },
+  {
+   "txt": "da",
+   "falado": "da",
+   "tela": 20.203
+  },
+  {
+   "txt": "Lucia.",
+   "falado": "lu ci a",
+   "tela": 20.343
+  },
+  {
+   "txt": "Mas",
+   "falado": "Mas",
+   "tela": 21.024
+  },
+  {
+   "txt": "cuidado:",
+   "falado": "cuidado",
+   "tela": 21.224
+  },
+  {
+   "txt": "moeda",
+   "falado": "moeda",
+   "tela": 21.944
+  },
+  {
+   "txt": "BuckMe",
+   "falado": "bác mi",
+   "tela": 22.344
+  },
+  {
+   "txt": "à",
+   "falado": "à",
+   "tela": 22.745
+  },
+  {
+   "txt": "venda",
+   "falado": "venda",
+   "tela": 22.845
+  },
+  {
+   "txt": "é",
+   "falado": "é",
+   "tela": 23.245
+  },
+  {
+   "txt": "golpe.",
+   "falado": "golpe",
+   "tela": 23.385
+  },
+  {
+   "txt": "Você",
+   "falado": "Você",
+   "tela": 24.066
+  },
+  {
+   "txt": "usaria?",
+   "falado": "usaria",
+   "tela": 24.306
+  },
+  {
+   "txt": "Manda",
+   "falado": "Manda",
+   "tela": 25.006
+  },
+  {
+   "txt": "pra",
+   "falado": "pra",
+   "tela": 25.266
+  },
+  {
+   "txt": "quem",
+   "falado": "quem",
+   "tela": 25.406
+  },
+  {
+   "txt": "vai",
+   "falado": "vai",
+   "tela": 25.547
+  },
+  {
+   "txt": "jogar",
+   "falado": "jogar",
+   "tela": 25.667
+  },
+  {
+   "txt": "GTA 6",
+   "falado": "ge te a seis",
+   "tela": 25.927
+  },
+  {
+   "txt": "com",
+   "falado": "com",
+   "tela": 26.427
+  },
+  {
+   "txt": "você",
+   "falado": "você",
+   "tela": 26.547
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 27.148
+  },
+  {
+   "txt": "segue",
+   "falado": "segue",
+   "tela": 27.308
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 27.588
+  },
+  {
+   "txt": "Radar.",
+   "falado": "Radar",
+   "tela": 27.628
+  }
+ ]
+}
