@@ -3955,7 +3955,7 @@
     {
       "data": "2026-12-16",
       "hora": "18:00",
-      "status": "pendente",
+      "status": "postado",
       "pasta": "producao/2026-12-16_1800",
       "arquivo": "radar_v185_gta6_delorean_falso_blista.mp4",
       "formato": "corte",
@@ -3966,7 +3966,14 @@
       "capa_t": 22.5,
       "roteiro": "Mano, aqueles vídeos do DeLorean no GTA 6 são falsos. Viralizou que era só digitar mil novecentos e oitenta e cinco numa máquina de lanche do cinema abandonado de Port Gellhorn. Testaram e não acontece nada. Mas a Rockstar escondeu outra coisa. No norte de Waning Sands tem uma mansão na praia, e do lado das garagens fica um Blista prata, modelo oitenta e cinco, o ano de De Volta Para o Futuro. E a placa? Flux Powered, igual o capacitor de fluxo do filme. Você já pegou o seu? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
       "legenda": "Aqueles vídeos do DeLorean no GTA 6 são FALSOS 🚗⚡ Mas a Rockstar escondeu outra coisa. Você já pegou o seu? Manda pra quem vai jogar GTA 6 com você!\n\n(Viralizou que dava pra liberar o DeLorean digitando 1985 numa máquina de lanche do cinema drive-in abandonado de Port Gellhorn. Testaram e não acontece nada; o vídeo parece ser mod do GTA 5 no PC. O easter egg de verdade: um Dinka Blista '85 prata, ano do primeiro De Volta Para o Futuro, com a placa FLX PWRD, o capacitor de fluxo. Fica numa mansão na praia no norte de Waning Sands, do lado das garagens, e não tem alarme. Fonte: GamingBible, 15/12)\n\n#gta6 #gtavi #rockstargames #easteregg #gta6br",
-      "capa_embutida": true
+      "capa_embutida": true,
+      "link": "https://www.instagram.com/reel/DhBhwPisoNC/",
+      "ficha": {
+        "formato": "corte",
+        "tema": "Vídeos virais do DeLorean em GTA 6 são falsos (tweet dizia digitar 1985 na máquina de lanche do drive-in abandonado de Port Gellhorn; testado, nada acontece; provável mod do GTA 5 no PC). Easter egg real: Dinka Blista '85 prata, ano de De Volta Para o Futuro, placa 'FLX PWRD' (capacitor de fluxo), na mansão na praia do norte de Waning Sands, ao lado das garagens; sem alarme (GamingBible 15/12)",
+        "gancho": "Aqueles vídeos do DeLorean no GTA 6 são falsos",
+        "origem": "GamingBible"
+      }
     }
   ]
 }
