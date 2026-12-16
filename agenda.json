@@ -3932,7 +3932,7 @@
     {
       "data": "2026-12-16",
       "hora": "12:00",
-      "status": "pendente",
+      "status": "postado",
       "pasta": "producao/2026-12-16_1200",
       "arquivo": "radar_v184_gta6_ator_dunk_4_anos.mp4",
       "formato": "corte",
@@ -3943,7 +3943,14 @@
       "capa_t": 4.4,
       "roteiro": "Mano, um ator do GTA 6 ficou quatro anos entre uma cena e outra. O Brad Fleischer, que faz o Dunk, aquele traficante doidão do capítulo dois, conseguiu o papel em 2021. A primeira cena que ele gravou foi a do Doutor Bill. E a cena que vem antes dela no jogo? Ele só gravou quatro anos depois. Tinha semana com um monte de gravação e mês sem nada. E a Rockstar gravou até fala pra quando você ignora o personagem. Você já achou o Dunk? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
       "legenda": "Um ator do GTA 6 ficou 4 ANOS entre uma cena e outra 🎬😳 Você já achou o Dunk? Manda pra quem vai jogar GTA 6 com você!\n\n(Brad Fleischer, que faz o Dunk, o traficante excêntrico do capítulo 2, conseguiu o papel em 2021, quando gravava The Walking Dead. A primeira cena dele foi com o Dr. Bill; a cena que vem antes dela no jogo ele só gravou uns quatro anos depois. Tinha semana com um monte de gravação e mês sem nada, e a Rockstar gravou até falas pra quando o jogador ignora o personagem. Fonte: entrevista ao LADbible, via GamingBible, 15/12)\n\n#gta6 #gtavi #rockstargames #bastidores #gta6br",
-      "capa_embutida": true
+      "capa_embutida": true,
+      "link": "https://www.instagram.com/reel/DhA4tf9Mn2y/",
+      "ficha": {
+        "formato": "corte",
+        "tema": "Brad Fleischer (Dunk, traficante do cap. 2, missão Girl's Trip) conta ao LADbible que pegou o papel em 2021 (gravando The Walking Dead) e gravou a cena anterior à 1ª (com Dr. Bill) só ~4 anos depois; gravação em rajadas; Rockstar grava até falas de 'quietude' (GamingBible 15/12)",
+        "gancho": "Um ator do GTA 6 ficou 4 anos entre uma cena e outra",
+        "origem": "GamingBible/LADbible"
+      }
     }
   ]
 }
