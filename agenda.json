@@ -3978,7 +3978,7 @@
   {
    "data": "2026-12-16",
    "hora": "21:00",
-   "status": "pendente",
+   "status": "postado",
    "pasta": "producao/2026-12-16_2100",
    "arquivo": "radar_v186_gta6_radio_mensagem_cidade.mp4",
    "formato": "corte",
@@ -3988,7 +3988,15 @@
    "capa": "A cidade proibida",
    "capa_t": 15.0,
    "roteiro": "Mano, uma rádio do GTA 6 esconde uma mensagem sinistra! Na CircoLoco Records toca Rhythm of the Night, do Michael Bibi. Lá pelo minuto um e quarenta e oito, no meio da batida, uma voz fala de uma cidade que você não devia ver. Placas quebradas na saída de Leonida, um lugar onde o sinal do rádio corta, uma estrada que leva pra uma cidade desconhecida e um farol pegando fogo no mar. Ninguém achou esse lugar ainda. A galera aposta nos pântanos de Grassrivers. Você vai procurar? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
-   "legenda": "GTA 6 esconde uma mensagem SINISTRA numa rádio 📻👀 Uma voz fala de uma cidade que você não devia ver. Você vai procurar? Manda pra quem vai jogar GTA 6 com você!\n\n(Na rádio CircoLoco Records, na faixa Rhythm of the Night, do Michael Bibi, lá pelo 1:48 dá pra ouvir uma voz no meio da batida. Ela fala de placas quebradas na saída de Leonida, de um lugar onde o sinal do rádio corta, de uma estrada que leva a uma cidade desconhecida e de um farol pegando fogo no mar. Quem achou foi um usuário do Reddit, e a voz foi isolada por um youtuber. Ninguém encontrou o lugar ainda: a galera aposta nos pântanos de Grassrivers e num farol perto de Key Lento. Fonte: GamingBible, 09/12)\n\n#gta6 #gtavi #rockstargames #easteregg #gta6br"
+   "legenda": "GTA 6 esconde uma mensagem SINISTRA numa rádio 📻👀 Uma voz fala de uma cidade que você não devia ver. Você vai procurar? Manda pra quem vai jogar GTA 6 com você!\n\n(Na rádio CircoLoco Records, na faixa Rhythm of the Night, do Michael Bibi, lá pelo 1:48 dá pra ouvir uma voz no meio da batida. Ela fala de placas quebradas na saída de Leonida, de um lugar onde o sinal do rádio corta, de uma estrada que leva a uma cidade desconhecida e de um farol pegando fogo no mar. Quem achou foi um usuário do Reddit, e a voz foi isolada por um youtuber. Ninguém encontrou o lugar ainda: a galera aposta nos pântanos de Grassrivers e num farol perto de Key Lento. Fonte: GamingBible, 09/12)\n\n#gta6 #gtavi #rockstargames #easteregg #gta6br",
+   "capa_embutida": true,
+   "link": "https://www.instagram.com/reel/DhB2sVXzWrV/",
+   "ficha": {
+    "formato": "corte",
+    "tema": "Mensagem escondida na rádio CircoLoco Records de GTA 6: em 'Rhythm of the Night' (Michael Bibi), por volta de 1:48, uma voz fala de 'uma cidade que você não devia ver' (placas quebradas na saída de Leonida, lugar onde o sinal do rádio corta, estrada para cidade desconhecida, farol em chamas no mar, cidade enterrada e símbolos). Achado pelo redditor peqc, confirmado pelo Middle East Gamer, voz isolada pelo P0LTERGEIST; ninguém achou o lugar; teorias apontam Grassrivers/pântanos, farol perto de Key Lento, Terra Oca (GamingBible 09/12)",
+    "gancho": "Uma rádio do GTA 6 esconde uma mensagem sinistra",
+    "origem": "GamingBible/Reddit"
+   }
   }
  ]
 }
