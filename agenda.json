@@ -4024,6 +4024,34 @@
         "checar_sync": "OK"
       },
       "publicado_em": "2026-12-17T12:20-03:00"
+    },
+    {
+      "data": "2026-12-17",
+      "hora": "18:00",
+      "status": "postado",
+      "pasta": "producao/2026-12-17_1800",
+      "arquivo": "radar_v188_gta6_esconderijo_dolos_51mil.mp4",
+      "formato": "corte",
+      "tema": "Esconderijo escondido da Dolos Exotic Car Rental (frente à delegacia de Vice-Dale, fora do mapa): escada, porta lateral, 6 seguranças, Comet S2 + Toros + Lipgloss Vitello e cofre com senha no bilhete verde; clonador de chaves da missão do Randy (cap. 3); ~US$ 51.315 (GamingBible 17/12)",
+      "gancho": "GTA 6 tem um esconderijo secreto de mais de 50 mil dólares",
+      "origem": "GamingBible",
+      "capa": "Esconderijo de 51 mil",
+      "capa_t": "2.3",
+      "capa_embutida": true,
+      "roteiro": "Mano, o GTA 6 tem um esconderijo secreto que pode te dar mais de cinquenta mil dólares. Fica na Dolos Exotic Car Rental, em Vice City, bem na frente da delegacia de Vice-Dale, e não aparece no mapa. Sobe a escada do lado do portão, entra pela porta lateral e derruba os seis seguranças sem dar um tiro. Lá dentro tem três carrões, um Comet, um Toros e um Vitello, e um cofre com a senha num bilhete verde em cima da mesa. Pra levar os carros você precisa do clonador de chaves da missão do Randy no capítulo três. Você ia no sigilo ou na bala? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
+      "legenda": "GTA 6 tem um esconderijo escondido que vale mais de US$ 51 mil 💰🚗 Não aparece no mapa. Você ia no sigilo ou na bala? Manda pra quem vai jogar GTA 6 com você!",
+      "ficha": {
+        "formato": "corte",
+        "tema": "Esconderijo Dolos de US$ 51 mil",
+        "gancho": "esconderijo secreto de 50 mil",
+        "origem": "GamingBible",
+        "duracao_s": 37.4,
+        "voz": "0.921 de 1a",
+        "checar_sync": "OK"
+      },
+      "duracao": "37.4",
+      "link": "https://www.instagram.com/reel/DhEHHpmOEZ0/",
+      "publicado_em": "2026-12-17T18:12-03:00"
     }
   ]
 }
