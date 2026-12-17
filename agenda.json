@@ -4001,7 +4001,7 @@
     {
       "data": "2026-12-17",
       "hora": "12:00",
-      "status": "pendente",
+      "status": "postado",
       "pasta": "producao/2026-12-17_1200",
       "arquivo": "radar_v187_gta6_tom_hardy_mobland.mp4",
       "formato": "corte",
@@ -4010,7 +4010,20 @@
       "origem": "Dexerto/Yahoo UK",
       "capa": "Parou a série pra jogar",
       "capa_t": "2.2",
-      "roteiro": "Mano, o Tom Hardy tá atrasando uma série inteira por causa do GTA 6. O ator de Venom e Mad Max tá gravando a terceira temporada de Mobland, e segundo fontes do set, ele joga GTA 6 no trailer dele toda vez que não tá em cena. Aí a equipe toda fica parada esperando ele terminar a missão, com segurança na porta e gente reclamando. Detalhe: a fonte é anônima, então é bom ver com calma. Você pararia uma gravação pra terminar uma missão? Manda pra quem vai jogar GTA 6 com você e segue o Radar."
+      "roteiro": "Mano, o Tom Hardy tá atrasando uma série inteira por causa do GTA 6. O ator de Venom e Mad Max tá gravando a terceira temporada de Mobland, e segundo fontes do set, ele joga GTA 6 no trailer dele toda vez que não tá em cena. Aí a equipe toda fica parada esperando ele terminar a missão, com segurança na porta e gente reclamando. Detalhe: a fonte é anônima, então é bom ver com calma. Você pararia uma gravação pra terminar uma missão? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
+      "link": "https://www.instagram.com/reel/DhDevprhOjL/",
+      "capa_embutida": true,
+      "legenda": "GTA 6 tá atrasando a série do Tom Hardy 🎮🎬 Segundo fontes do set, ele joga no trailer entre as cenas e a equipe espera ele terminar a missão. Você pararia uma gravação pra terminar uma missão? Manda pra quem vai jogar GTA 6 com você!\n\n(O ator de Venom e Mad Max grava a 3ª temporada de Mobland, do Prime Video. A fonte é anônima, então trate como bastidor não confirmado. Fonte: Yahoo UK / Dexerto, 17/12.)\n\n#gta6 #gtavi #tomhardy #mobland #rockstargames",
+      "ficha": {
+        "formato": "corte",
+        "tema": "Tom Hardy atrasando gravação de Mobland jogando GTA 6",
+        "gancho": "O Tom Hardy tá atrasando uma série por causa do GTA 6",
+        "origem": "Dexerto/Yahoo UK 17/12",
+        "duracao_s": 29.4,
+        "voz": "0.930 (ATENÇÃO monótona 4,0 st nas 2 gravações, idênticas)",
+        "checar_sync": "OK"
+      },
+      "publicado_em": "2026-12-17T12:20-03:00"
     }
   ]
 }
