@@ -1,6 +1,6 @@
 # O que está funcionando no @radar.gta6br
 
-Atualizado em 17/12/2026 20:57 (Brasília) com 148 Reels com nota. Média geral: 58.2/100.
+Atualizado em 18/12/2026 12:02 (Brasília) com 148 Reels com nota. Média geral: 58.2/100.
 Gerado por `pipeline/aprendizado.py relatorio`; não editar à mão.
 
 Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% alcance.
