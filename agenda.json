@@ -4056,7 +4056,7 @@
   {
    "data": "2026-12-17",
    "hora": "21:00",
-   "status": "publicando",
+   "status": "postado",
    "pasta": "producao/2026-12-17_2100",
    "arquivo": "radar_v189_gta6_serial_killer_karen.mp4",
    "formato": "corte",
@@ -4077,7 +4077,9 @@
     "voz": "0.948 de 1a",
     "checar_sync": "OK"
    },
-   "duracao": "38.3"
+   "duracao": "38.3",
+   "link": "https://www.instagram.com/reel/DhEb6mOo8Et/",
+   "publicado_em": "2026-12-17T21:16-03:00"
   }
  ]
 }
