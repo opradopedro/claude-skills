@@ -1,0 +1,16 @@
+{
+ "audio": "voz.mp3",
+ "out": "radar_v195_gta6_arthur_morgan_mod.mp4",
+ "text": "Mano, colocaram o Arthur Morgan dentro do GTA 6. Um modder trouxe o Arthur do Red Dead com o sistema de interação completo. Ele entra numa loja de conveniência em Leonida, ameaça o caixa, pega refém e assalta tudo, com as falas originais do Roger Clark. O vídeo já passou de setecentas mil visualizações. E a galera já pede a mira lenta, duas pistolas e até cavalo andando pela praia. Você jogaria GTA 6 com o Arthur? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
+ "merge": {
+  "GTA 6": "GTA 6"
+ },
+ "index": "/home/claude/fabrica-de-paginas/radar-gta6/broll/index.json",
+ "tags": [
+  "personagem",
+  "cidade",
+  "noite"
+ ],
+ "seed": 195,
+ "font": "../../assets/fonts/Anton.ttf"
+}

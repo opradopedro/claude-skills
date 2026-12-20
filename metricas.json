@@ -6183,13 +6183,13 @@
    "likeCount": null,
    "commentCount": null,
    "shares": 0,
-   "saves": null,
-   "avgWatchTimeMs": null,
+   "saves": 1,
+   "avgWatchTimeMs": 15152,
    "avgWatchedPct": null,
-   "skipRate": null,
+   "skipRate": 28.2,
    "durationSeconds": null,
-   "coletado": "2026-12-19T20:57Z",
-   "horas": 20.8
+   "coletado": "2026-12-19T23:53Z",
+   "horas": 23.8
   }
  },
  "DhGrogwAqd6": {
@@ -6200,13 +6200,26 @@
    "likeCount": null,
    "commentCount": null,
    "shares": 5,
-   "saves": null,
-   "avgWatchTimeMs": null,
+   "saves": 2,
+   "avgWatchTimeMs": 10442,
    "avgWatchedPct": null,
-   "skipRate": null,
+   "skipRate": 32.1,
    "durationSeconds": null,
-   "coletado": "2026-12-19T20:57Z",
-   "horas": 23.8
+   "coletado": "2026-12-19T23:53Z",
+   "horas": 26.8
+  },
+  "h24": {
+   "playCount": null,
+   "likeCount": null,
+   "commentCount": null,
+   "shares": 5,
+   "saves": 2,
+   "avgWatchTimeMs": 10442,
+   "avgWatchedPct": null,
+   "skipRate": 32.1,
+   "durationSeconds": null,
+   "coletado": "2026-12-19T23:53Z",
+   "horas": 26.8
   }
  },
  "DhGCtSbNC9D": {
@@ -6217,13 +6230,13 @@
    "likeCount": null,
    "commentCount": null,
    "shares": 0,
-   "saves": null,
-   "avgWatchTimeMs": null,
+   "saves": 0,
+   "avgWatchTimeMs": 12175,
    "avgWatchedPct": null,
-   "skipRate": null,
+   "skipRate": 31,
    "durationSeconds": null,
-   "coletado": "2026-12-19T20:57Z",
-   "horas": 29.8
+   "coletado": "2026-12-19T23:53Z",
+   "horas": 32.7
   },
   "h24": {
    "playCount": null,
@@ -6470,13 +6483,30 @@
    "likeCount": null,
    "commentCount": null,
    "shares": 0,
-   "saves": null,
-   "avgWatchTimeMs": null,
+   "saves": 2,
+   "avgWatchTimeMs": 9639,
    "avgWatchedPct": null,
-   "skipRate": null,
+   "skipRate": 30.8,
    "durationSeconds": null,
-   "coletado": "2026-12-19T20:57Z",
-   "horas": 5.8
+   "coletado": "2026-12-19T23:53Z",
+   "horas": 8.7
+  }
+ },
+ "DhJQcOXN39x": {
+  "publicado": "2026-12-19T21:08:49+0000",
+  "legenda": "Um streamer colocou o CHAT DA TWITCH dentro do celular do Jason no GTA 6",
+  "atual": {
+   "playCount": null,
+   "likeCount": null,
+   "commentCount": null,
+   "shares": 0,
+   "saves": 0,
+   "avgWatchTimeMs": 10538,
+   "avgWatchedPct": null,
+   "skipRate": 50.9,
+   "durationSeconds": null,
+   "coletado": "2026-12-19T23:53Z",
+   "horas": 2.7
   }
  }
 }

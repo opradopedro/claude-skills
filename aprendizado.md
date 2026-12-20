@@ -1,6 +1,6 @@
 # O que está funcionando no @radar.gta6br
 
-Atualizado em 19/12/2026 17:57 (Brasília) com 148 Reels com nota. Média geral: 58.2/100.
+Atualizado em 19/12/2026 20:53 (Brasília) com 148 Reels com nota. Média geral: 58.2/100.
 Gerado por `pipeline/aprendizado.py relatorio`; não editar à mão.
 
 Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% alcance.
@@ -527,4 +527,5 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 
 - [DgfZd19ogZG](https://www.instagram.com/reel/DgfZd19ogZG/): 8.9 h no ar, 1231 views, 32.7% pularam, 48% assistido, 36 curtidas
 - [DggCbY3uMZs](https://www.instagram.com/reel/DggCbY3uMZs/): 2.9 h no ar, 1240 views, 37% pularam, 42% assistido, 53 curtidas
-- [DhInRuxNiNH](https://www.instagram.com/reel/DhInRuxNiNH/): 5.8 h no ar, None views, None% pularam, 0% assistido, None curtidas
+- [DhInRuxNiNH](https://www.instagram.com/reel/DhInRuxNiNH/): 8.7 h no ar, None views, 30.8% pularam, 0% assistido, None curtidas
+- [DhJQcOXN39x](https://www.instagram.com/reel/DhJQcOXN39x/): 2.7 h no ar, None views, 50.9% pularam, 0% assistido, None curtidas
