@@ -4214,7 +4214,7 @@
   {
    "data": "2026-12-19",
    "hora": "21:00",
-   "status": "postando",
+   "status": "postado",
    "pasta": "producao/2026-12-19_2100",
    "arquivo": "radar_v195_gta6_arthur_morgan_mod.mp4",
    "formato": "corte",
@@ -4234,8 +4234,10 @@
     "duracao_s": 31.4,
     "voz": "Gemini Orus 0,959 de 1ª",
     "checar_sync": "OK",
-    "imagem_real": "clipe 4K do mod (fxtwitter) em 15 cenas + arte do Dexerto na abertura"
-   }
+    "imagem_real": "clipe 4K do mod (fxtwitter) em 15 cenas + arte do Dexerto na abertura",
+    "link": "https://www.instagram.com/reel/DhJkm9XxJep/"
+   },
+   "link": "https://www.instagram.com/reel/DhJkm9XxJep/"
   }
  ]
 }
