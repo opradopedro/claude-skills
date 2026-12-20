@@ -6184,12 +6184,25 @@
    "commentCount": null,
    "shares": 0,
    "saves": 1,
-   "avgWatchTimeMs": 15152,
+   "avgWatchTimeMs": 15038,
    "avgWatchedPct": null,
-   "skipRate": 28.2,
+   "skipRate": 28.8,
    "durationSeconds": null,
-   "coletado": "2026-12-19T23:53Z",
-   "horas": 23.8
+   "coletado": "2026-12-20T14:53Z",
+   "horas": 38.8
+  },
+  "h24": {
+   "playCount": null,
+   "likeCount": null,
+   "commentCount": null,
+   "shares": 0,
+   "saves": 1,
+   "avgWatchTimeMs": 15038,
+   "avgWatchedPct": null,
+   "skipRate": 28.8,
+   "durationSeconds": null,
+   "coletado": "2026-12-20T14:53Z",
+   "horas": 38.8
   }
  },
  "DhGrogwAqd6": {
@@ -6201,12 +6214,12 @@
    "commentCount": null,
    "shares": 5,
    "saves": 2,
-   "avgWatchTimeMs": 10442,
+   "avgWatchTimeMs": 10472,
    "avgWatchedPct": null,
-   "skipRate": 32.1,
+   "skipRate": 32.2,
    "durationSeconds": null,
-   "coletado": "2026-12-19T23:53Z",
-   "horas": 26.8
+   "coletado": "2026-12-20T14:53Z",
+   "horas": 41.8
   },
   "h24": {
    "playCount": null,
@@ -6484,12 +6497,12 @@
    "commentCount": null,
    "shares": 0,
    "saves": 2,
-   "avgWatchTimeMs": 9639,
+   "avgWatchTimeMs": 9728,
    "avgWatchedPct": null,
-   "skipRate": 30.8,
+   "skipRate": 30.5,
    "durationSeconds": null,
-   "coletado": "2026-12-19T23:53Z",
-   "horas": 8.7
+   "coletado": "2026-12-20T14:53Z",
+   "horas": 23.7
   }
  },
  "DhJQcOXN39x": {
@@ -6505,8 +6518,25 @@
    "avgWatchedPct": null,
    "skipRate": 50.9,
    "durationSeconds": null,
-   "coletado": "2026-12-19T23:53Z",
-   "horas": 2.7
+   "coletado": "2026-12-20T14:53Z",
+   "horas": 17.8
+  }
+ },
+ "DhJkm9XxJep": {
+  "publicado": "2026-12-20T00:04:23+0000",
+  "legenda": "GTA 6 com o ARTHUR MORGAN",
+  "atual": {
+   "playCount": null,
+   "likeCount": null,
+   "commentCount": null,
+   "shares": 0,
+   "saves": 0,
+   "avgWatchTimeMs": 11156,
+   "avgWatchedPct": null,
+   "skipRate": 36.4,
+   "durationSeconds": null,
+   "coletado": "2026-12-20T14:53Z",
+   "horas": 14.8
   }
  }
 }
