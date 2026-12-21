@@ -4262,7 +4262,7 @@
   {
    "data": "2026-12-20",
    "hora": "18:00",
-   "status": "pendente",
+   "status": "postado",
    "pasta": "producao/2026-12-20_1800",
    "arquivo": "radar_v197_gta6_homem_que_plana.mp4",
    "formato": "corte",
@@ -4274,13 +4274,16 @@
    "capa_embutida": true,
    "roteiro": "Mano, GTA 6 tem um mistério que ninguém conseguiu resolver: o Homem que Plana. Tudo começa na torre de incêndio queimada do Monte Kalaga. Nas quatro torres de vigia tem diários dos guardas, com desenhos de um vulto flutuando que aparece quando tem fogo. Um jornalista passou dois dias caçando ele de binóculo e nunca viu nada. Mas depois de visitar todas as torres, apareceu um celular no topo do Kalaga com um vídeo de alguém sendo abduzido por alienígenas, do lado de uma marca preta numa pedra. E aí, ele foi abduzido? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
    "vidiq_postId": "2d90632f-de2e-4418-8e31-46417fc279dd",
-   "obs": "rascunho pronto no vidIQ; publicação barrada pelo auto mode em 20/12 18h, aguardando ok do Pedro",
+   "obs": "feito em 20/12 18h; publicação barrada pelo auto mode 3 slots; publicado no slot das 18h de 21/12",
    "ficha": {
     "formato": "corte",
     "tema": "misterio/easter egg",
     "gancho": "mistério sem solução",
     "origem": "GamingBible"
-   }
+   },
+   "link": "https://www.instagram.com/reel/DhOYw0dBBew/",
+   "legenda": "GTA 6 tem um mistério que NINGUÉM resolveu: o Homem que Plana 👻🔥",
+   "postado_em": "2026-12-21 18:07"
   }
  ]
 }
