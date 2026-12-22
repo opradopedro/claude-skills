@@ -4288,7 +4288,7 @@
   {
    "data": "2026-12-21",
    "hora": "21:00",
-   "status": "publicando",
+   "status": "postado",
    "pasta": "producao/2026-12-21_2100",
    "arquivo": "radar_v198_gta6_crossplay_vazamento.mp4",
    "formato": "corte",
@@ -4307,9 +4307,9 @@
     "gancho": "vazou crossplay PS x Xbox",
     "origem": "GamingBible 21/12"
    },
-   "link": null,
-   "legenda": null,
-   "postado_em": null
+   "link": "https://www.instagram.com/reel/DhOullhqYRy/",
+   "legenda": "GTA 6 Online com crossplay entre PlayStation e Xbox? 🎮🔥 Vazou um datamine da versão de Xbox que pode mudar o online. (...) Você quer crossplay no GTA 6 Online? Comenta SIM ou NÃO 👇 E manda pra quem vai jogar GTA 6 com você! #gta6 #gtavi #gta6online #rockstargames #crossplay",
+   "postado_em": "2026-12-21 21:08"
   }
  ]
 }
