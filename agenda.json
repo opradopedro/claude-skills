@@ -4314,7 +4314,7 @@
   {
    "data": "2026-12-22",
    "hora": "12:00",
-   "status": "pendente",
+   "status": "postado",
    "pasta": "producao/2026-12-22_1200",
    "arquivo": "radar_v199_gta6_cuban_hermes.mp4",
    "formato": "corte",
@@ -4333,7 +4333,9 @@
     "tema": "carro secreto Cuban Hermes no contêiner",
     "gancho": "carro de Vice City escondido",
     "origem": "GamingBible 22/12"
-   }
+   },
+   "link": "https://www.instagram.com/reel/DhQ9DsciUN0/",
+   "postado_em": "2026-12-22 17:53 (slot 18h; publish das 12h fora barrado pelo auto mode)"
   }
  ]
 }
