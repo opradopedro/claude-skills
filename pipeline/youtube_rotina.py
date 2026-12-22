@@ -68,7 +68,13 @@ HORAS_RESERVADAS = {11, 17, 20}  # hora antes dos Reels de 12h, 18h e 21h: deixa
 def engajamento(p, metricas):
     cod = (p.get("link") or "").rstrip("/").rsplit("/", 1)[-1]
     m = (metricas.get(cod) or {}).get("atual") or {}
-    return m.get("playCount", 0) + 20 * (m.get("likeCount", 0) + 2 * m.get("commentCount", 0) + 3 * m.get("shares", 0) + 2 * m.get("saves", 0))
+
+    def n(k):  # 22/12: metricas.json pode trazer null (ex.: comentarios ocultos) -> conta como 0
+        try:
+            return float(m.get(k) or 0)
+        except (TypeError, ValueError):
+            return 0.0
+    return n("playCount") + 20 * (n("likeCount") + 2 * n("commentCount") + 3 * n("shares") + 2 * n("saves"))
 
 
 def quando_brt(p):
