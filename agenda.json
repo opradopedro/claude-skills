@@ -4310,6 +4310,30 @@
    "link": "https://www.instagram.com/reel/DhOullhqYRy/",
    "legenda": "GTA 6 Online com crossplay entre PlayStation e Xbox? 🎮🔥 Vazou um datamine da versão de Xbox que pode mudar o online. (...) Você quer crossplay no GTA 6 Online? Comenta SIM ou NÃO 👇 E manda pra quem vai jogar GTA 6 com você! #gta6 #gtavi #gta6online #rockstargames #crossplay",
    "postado_em": "2026-12-21 21:08"
+  },
+  {
+   "data": "2026-12-22",
+   "hora": "12:00",
+   "status": "pendente",
+   "pasta": "producao/2026-12-22_1200",
+   "arquivo": "radar_v199_gta6_cuban_hermes.mp4",
+   "formato": "corte",
+   "tema": "Carro secreto de Vice City em GTA 6: Cuban Hermes (chamas laranja, turbinado) trancado num contêiner na Ilha Draper (noroeste de Port Gellhorn); precisa do alicate de corte (Cut-Off Tool) da missão 'Meet the Heders' do cap. 3, tirar o contêiner vermelho com a empilhadeira (Telehandler) e arrombar o laranja; segurança chama a polícia; se explodir antes de registrar (US$ 21 mil no Pay 'N Spray) não tem outro (GamingBible 22/12)",
+   "gancho": "GTA 6 escondeu um carro clássico de Vice City dentro de um contêiner",
+   "origem": "https://www.gamingbible.com/news/gta-6-secret-vice-city-throwback-364853-20261222",
+   "capa": "Carro secreto de Vice City",
+   "capa_t": 6.5,
+   "capa_embutida": true,
+   "roteiro": "Mano, GTA 6 escondeu um carro clássico de Vice City dentro de um contêiner! É o Cuban Hermes, com as chamas laranja de sempre, agora com motor turbinado. Ele fica na Ilha Draper, a noroeste de Port Gellhorn. Primeiro você precisa do alicate de corte da missão do capítulo três. Depois é só tirar o contêiner vermelho da frente com a empilhadeira do porto e arrombar o laranja. Cuidado: a segurança chama a polícia, e se o carro explodir antes de você registrar, já era. Você vai buscar o seu? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
+   "vidiq_postId": "8c43a018-770c-411d-90bd-c820a4bbc0b4",
+   "vidiq_revision": "5b849704",
+   "obs": "33,9 s, VOZ OK 0,970 de 1ª, checar_sync OK, fim mudo. Prints do GamingBible (carro e empilhadeira) nas cenas 0, 3 e 9. Trocados _360 _214 _381 por _280 _330 _300. Publicação barrada pelo auto mode em 22/12 12h.",
+   "ficha": {
+    "formato": "corte",
+    "tema": "carro secreto Cuban Hermes no contêiner",
+    "gancho": "carro de Vice City escondido",
+    "origem": "GamingBible 22/12"
+   }
   }
  ]
 }
