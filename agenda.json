@@ -4284,6 +4284,32 @@
    "link": "https://www.instagram.com/reel/DhOYw0dBBew/",
    "legenda": "GTA 6 tem um mistério que NINGUÉM resolveu: o Homem que Plana 👻🔥",
    "postado_em": "2026-12-21 18:07"
+  },
+  {
+   "data": "2026-12-21",
+   "hora": "21:00",
+   "status": "publicando",
+   "pasta": "producao/2026-12-21_2100",
+   "arquivo": "radar_v198_gta6_crossplay_vazamento.mp4",
+   "formato": "corte",
+   "tema": "Datamine (Roro, r/GamingLeaksAndRumours) da versão de Xbox sugere crossplay PS5 x Xbox no GTA 6 Online: 4 referências (CrossNetworkFriend, CrossNetworkUserMustBeFriend: talvez só com amigos), volta dos Shark Cards, 12 missões co-op, moderação; insider Tez2 diz que é falso; nada confirmado (GamingBible 21/12)",
+   "gancho": "Vazou que GTA 6 Online pode ter crossplay entre PlayStation e Xbox",
+   "origem": "https://www.gamingbible.com/news/gta-6-online-crossplay-playstation-xbox-leak-938751-20261221",
+   "capa": "Crossplay PS5 e Xbox?",
+   "capa_t": 5.6,
+   "capa_embutida": true,
+   "roteiro": "Mano, vazou que GTA 6 Online pode ter crossplay entre PlayStation e Xbox! Um dataminer chamado Roro fuçou os arquivos da versão de Xbox e achou quatro referências a jogo cruzado entre consoles, além da volta dos Shark Cards e doze missões cooperativas. Mas calma: um dos termos fala em amigo obrigatório, ou seja, talvez só dê pra jogar com amigo, sem lobby aberto. E um insider famoso da Rockstar já disse que é tudo falso. Nada confirmado ainda. E aí, você quer crossplay? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
+   "vidiq_postId": "144f526b-2f46-48c1-8d70-360b87b88bc1",
+   "obs": "34,0 s, voz 0,908 de 1ª (VOZ OK), checar_sync OK, fim mudo. Trocados _124 _178 _126 por _300 _280 _330.",
+   "ficha": {
+    "formato": "corte",
+    "tema": "vazamento crossplay GTA 6 Online",
+    "gancho": "vazou crossplay PS x Xbox",
+    "origem": "GamingBible 21/12"
+   },
+   "link": null,
+   "legenda": null,
+   "postado_em": null
   }
  ]
 }
