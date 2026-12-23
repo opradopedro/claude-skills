@@ -4363,7 +4363,7 @@
   {
    "data": "2026-12-23",
    "hora": "12:00",
-   "status": "pendente",
+   "status": "postado",
    "pasta": "producao/2026-12-23_1200",
    "arquivo": "radar_v201_gta6_upgrades_permanentes.mp4",
    "formato": "corte",
@@ -4373,7 +4373,15 @@
    "capa": "Upgrades grátis de vida e fôlego",
    "capa_t": 22.5,
    "roteiro": "Mano, GTA 6 tem upgrades permanentes de vida, fôlego e foco, e quase todos são de graça! Pra vida: toma a droga experimental no laboratório da base Mill Station, ou desce pro inferno e derrota o Satanás. Pro fôlego: escaneia o código do cartaz no banheiro e faz a missão da descarga, ou come o morango gigante do fazendeiro Kyle. Pro foco: paga só cinco dólares no estande de tiro Rodgers Ranch e faz os desafios. E o melhor de todos: resgata o alienígena e ganha os três de uma vez. Qual você vai fazer primeiro? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
-   "capa_embutida": true
+   "capa_embutida": true,
+   "link": "https://www.instagram.com/reel/DhS6UmLBfS_/",
+   "legenda": "GTA 6 tem upgrades PERMANENTES de vida, fôlego e foco, e quase todos são de graça 💪🔥",
+   "ficha": {
+    "formato": "corte",
+    "tema": "upgrades permanentes de vida/fôlego/foco (guia)",
+    "gancho": "GTA 6 tem upgrades permanentes de vida, fôlego e foco, e quase todos são de graça",
+    "origem": "GamingBible 22/12"
+   }
   }
  ]
 }
