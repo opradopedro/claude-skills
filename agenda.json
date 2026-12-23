@@ -4336,6 +4336,21 @@
    },
    "link": "https://www.instagram.com/reel/DhQ9DsciUN0/",
    "postado_em": "2026-12-22 17:53 (slot 18h; publish das 12h fora barrado pelo auto mode)"
+  },
+  {
+   "data": "2026-12-22",
+   "hora": "21:00",
+   "status": "pendente",
+   "pasta": "producao/2026-12-22_2100",
+   "arquivo": "radar_v200_gta6_perder_5_estrelas.mp4",
+   "formato": "corte",
+   "tema": "Como perder 5 estrelas de procurado em GTA 6: sair da vista (estrelas vermelhas = só procurando), trocar roupa e carro ou pintar, guardar armas longas, ir pra borda da área de busca no mapa, esconder em túnel/mato/embaixo de ponte; não matar policial porque vem a 6ª estrela, sem fuga até ser preso ou morto (GamingBible 22/12, Tom Earnshaw)",
+   "gancho": "Perder cinco estrelas em GTA 6 ficou bem mais difícil, mas tem jeito",
+   "origem": "https://www.gamingbible.com/news/gta-6-how-to-lose-5-star-wanted-level-526526-20261222",
+   "capa": "Como fugir de 5 estrelas",
+   "capa_t": 33.2,
+   "roteiro": "Mano, perder cinco estrelas em GTA 6 ficou bem mais difícil, mas tem jeito! Primeiro, sai da vista da polícia: quando as estrelas ficam vermelhas, eles só estão procurando. Aí troca de roupa, troca de carro ou pinta ele, e guarda as armas grandes. Olha o mapa e vai pra borda da área de busca. Depois se esconde num túnel, no mato ou embaixo de uma ponte. E não mata policial: se continuar a violência, vem a sexta estrela, e essa não tem fuga. É até ser preso ou morrer. Você já tomou seis estrelas? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
+   "capa_embutida": true
   }
  ]
 }
