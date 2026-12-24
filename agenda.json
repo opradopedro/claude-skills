@@ -4411,7 +4411,7 @@
   {
    "data": "2026-12-23",
    "hora": "21:00",
-   "status": "pendente",
+   "status": "postado",
    "pasta": "producao/2026-12-23_2100",
    "arquivo": "radar_v203_gta6_port_pirata_pc.mp4",
    "formato": "corte",
@@ -4424,7 +4424,14 @@
    "roteiro": "Mano, a Take-Two tá numa guerra contra os ports piratas de GTA 6 no PC, e tá perdendo! A versão de Xbox vazou logo depois do lançamento, e um modder chamado Skuza montou um port que roda no computador. A Take-Two derrubou com pedido de remoção, mas já apareceu uma versão nova, com gráfico melhor, menos memória e até geração de quadros por IA. Derruba um, nascem dois. Só que é ilegal, então não baixa: além de pirataria, pode vir com vírus. E a Rockstar ainda não deu data pro PC oficial. Você espera o oficial ou nem liga pro PC? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
    "vidiq_postId": "9b0cdc33-0097-4f4c-8f30-4723227670fc",
    "vidiq_revision": "985aed74",
-   "legenda": "GTA 6 no PC: a Take-Two derruba um port pirata e já aparece outro 🏴‍☠️💻"
+   "legenda": "GTA 6 no PC: a Take-Two derruba um port pirata e já aparece outro 🏴‍☠️💻",
+   "link": "https://www.instagram.com/reel/DhT4AMQAHv_/",
+   "ficha": {
+    "formato": "corte",
+    "tema": "ports piratas de GTA 6 no PC (VODKA 0.9.1 x DMCA da Take-Two)",
+    "gancho": "A Take-Two tá numa guerra contra os ports piratas de GTA 6 no PC, e tá perdendo",
+    "origem": "https://www.gamingbible.com/news/platform/pc/gta-6-pc-port-emerges-online-rockstar-games-war-unofficial-projects-716059-20261223"
+   }
   }
  ]
 }
