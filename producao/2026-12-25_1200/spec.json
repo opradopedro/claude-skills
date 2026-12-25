@@ -1,0 +1,19 @@
+{
+ "audio": "voz.mp3",
+ "out": "radar_v207_gta6_ator_boobie_ameacas.mp4",
+ "text": "Mano, o ator do Boobie Ike em GTA 6 tá recebendo ameaça de morte por causa da Lucia! O Mike Forbs contou numa entrevista que a vida dele começou a mudar depois do lançamento: chegava mensagem tipo \"como você ousa falar assim com a minha mina\". Teve gente dizendo que ia matar ele, e até mensagem que parecia de fã vinha com ofensa racista. Ele admite que o Boobie é muito desrespeitoso com a Lucia, mas é só um personagem. Você também ficou com raiva do Boobie? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
+ "merge": {
+  "GTA 6": "GTA 6"
+ },
+ "index": "/home/claude/fabrica-de-paginas/radar-gta6/broll/index.json",
+ "tags": [
+  "lucia",
+  "boate",
+  "festa",
+  "gangue",
+  "noite",
+  "interior"
+ ],
+ "seed": 207,
+ "font": "../../assets/fonts/Anton.ttf"
+}
