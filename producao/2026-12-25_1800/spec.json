@@ -1,0 +1,19 @@
+{
+ "audio": "voz.mp3",
+ "out": "radar_v208_gta6_pior_esconderijo.mp4",
+ "text": "Mano, a Rockstar explicou por que GTA 6 te deixa preso no pior esconderijo depois que a história acaba! É a cobertura do capítulo 5: a maior casa da história do GTA, com garagem de supercarro e heliponto. Só que a galera odeia: é grande demais, cheia de elevador, e não dá pra voltar pras casas antigas. O Rob Nelson, chefe da Rockstar North, disse que a ideia era virar a fantasia de poder: você pode ter tudo, menos a sua liberdade. E deixar o jogo continuar depois do final daria trabalho demais com tantos finais diferentes. Você trocaria a cobertura por um esconderijo simples? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
+ "merge": {
+  "GTA 6": "GTA 6"
+ },
+ "index": "/home/claude/fabrica-de-paginas/radar-gta6/broll/index.json",
+ "tags": [
+  "luxo",
+  "apartamento",
+  "terraco",
+  "elevador",
+  "helicoptero",
+  "interior"
+ ],
+ "seed": 208,
+ "font": "../../assets/fonts/Anton.ttf"
+}
