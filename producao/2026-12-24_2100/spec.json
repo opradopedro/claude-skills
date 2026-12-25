@@ -1,0 +1,19 @@
+{
+ "audio": "voz.mp3",
+ "out": "radar_v206_gta6_fantasma_carro.mp4",
+ "text": "Mano, GTA 6 tem uma fantasma que gruda no seu carro e não larga mais! De madrugada, numa estrada perto do Lago Tallaloko, no norte de Leonida, o poste fica verde e uma mulher transparente corre direto pra cima do carro. E não acaba aí: depois disso ela aparece quando você abre o porta-malas, atrapalha você dirigindo, e até o seu parceiro fala que o carro tá assombrado. O jeito de se livrar é vender ou explodir o carro. Você teria coragem de dirigir lá de noite? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
+ "merge": {
+  "GTA 6": "GTA 6"
+ },
+ "index": "/home/claude/fabrica-de-paginas/radar-gta6/broll/index.json",
+ "tags": [
+  "noite",
+  "carro",
+  "dirigindo",
+  "rodovia",
+  "bizarro",
+  "natureza"
+ ],
+ "seed": 206,
+ "font": "../../assets/fonts/Anton.ttf"
+}
