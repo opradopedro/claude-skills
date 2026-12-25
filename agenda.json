@@ -4481,7 +4481,7 @@
   {
    "data": "2026-12-24",
    "hora": "21:00",
-   "status": "pendente",
+   "status": "postado",
    "pasta": "producao/2026-12-24_2100",
    "arquivo": "radar_v206_gta6_fantasma_carro.mp4",
    "formato": "corte",
@@ -4491,7 +4491,18 @@
    "capa": "Fantasma gruda no carro",
    "capa_t": "3",
    "capa_embutida": true,
-   "roteiro": "Mano, GTA 6 tem uma fantasma que gruda no seu carro e não larga mais! De madrugada, numa estrada perto do Lago Tallaloko, no norte de Leonida, o poste fica verde e uma mulher transparente corre direto pra cima do carro. E não acaba aí: depois disso ela aparece quando você abre o porta-malas, atrapalha você dirigindo, e até o seu parceiro fala que o carro tá assombrado. O jeito de se livrar é vender ou explodir o carro. Você teria coragem de dirigir lá de noite? Manda pra quem vai jogar GTA 6 com você e segue o Radar."
+   "roteiro": "Mano, GTA 6 tem uma fantasma que gruda no seu carro e não larga mais! De madrugada, numa estrada perto do Lago Tallaloko, no norte de Leonida, o poste fica verde e uma mulher transparente corre direto pra cima do carro. E não acaba aí: depois disso ela aparece quando você abre o porta-malas, atrapalha você dirigindo, e até o seu parceiro fala que o carro tá assombrado. O jeito de se livrar é vender ou explodir o carro. Você teria coragem de dirigir lá de noite? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
+   "link": "https://www.instagram.com/reel/DhWcyMhh5sy/",
+   "vidiq_postId": "c227886b-44c5-472c-b3c7-1002d227be35",
+   "vidiq_revision": "fe9e1bbb",
+   "legenda": "GTA 6 tem uma FANTASMA que gruda no seu carro e não larga mais 👻🚗",
+   "ficha": {
+    "formato": "corte",
+    "tema": "Fantasma do Lago Tallaloko (norte de Leonida, acima do Monte Kalaga): de madrugada o poste fica verde e uma mulher transparente corre pro carro; depois assombra o carro (porta-malas, direção, parceiro comenta, médium); livrar = vender ou destruir o carro",
+    "gancho": "GTA 6 tem uma fantasma que gruda no seu carro e não larga mais",
+    "origem": "https://www.gamingbible.com/news/gta-6-creepiest-open-world-encounter-954245-20261209",
+    "notas": "34 s, VOZ OK 0,943 de 1a, checar_sync OK, fim mudo; 2 recortes do print do fantasma (GAMINGbible)"
+   }
   }
  ]
 }
