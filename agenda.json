@@ -4547,7 +4547,7 @@
   {
    "data": "2026-12-25",
    "hora": "21:00",
-   "status": "publicando",
+   "status": "postado",
    "pasta": "producao/2026-12-25_2100",
    "arquivo": "radar_v209_gta6_assalto_partida.mp4",
    "formato": "corte",
@@ -4557,7 +4557,16 @@
    "capa": "Assaltou o amigo no meio da partida",
    "capa_t": 5.8,
    "capa_embutida": true,
-   "roteiro": "Mano, um cara foi preso nos Estados Unidos por assaltar o amigo no meio de uma partida de GTA 6! Os dois tavam jogando de madrugada na Pensilvânia, quando ele puxou uma arma de verdade e mandou o amigo ficar de mão pra cima. Aí encheu as mochilas com três pares de Air Jordan e o Xbox, uns mil e cem dólares, e ainda ameaçou: se gritar pelo seu pai, eu atiro. A polícia achou ele escondido na varanda de uma casa, com tudo nas mochilas. Agora são oito acusações e fiança de duzentos mil dólares. Você ainda jogaria GTA com esse amigo? Manda pra quem vai jogar GTA 6 com você e segue o Radar."
+   "roteiro": "Mano, um cara foi preso nos Estados Unidos por assaltar o amigo no meio de uma partida de GTA 6! Os dois tavam jogando de madrugada na Pensilvânia, quando ele puxou uma arma de verdade e mandou o amigo ficar de mão pra cima. Aí encheu as mochilas com três pares de Air Jordan e o Xbox, uns mil e cem dólares, e ainda ameaçou: se gritar pelo seu pai, eu atiro. A polícia achou ele escondido na varanda de uma casa, com tudo nas mochilas. Agora são oito acusações e fiança de duzentos mil dólares. Você ainda jogaria GTA com esse amigo? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
+   "link": "https://www.instagram.com/reel/DhZA8EIOX3O/",
+   "legenda": "GTA 6 virou caso de polícia: um cara foi PRESO por assaltar o amigo no meio da partida 😳🔫 Os dois jogavam de madrugada na Pensilvânia (EUA) quando ele puxou uma arma de verdade, mandou o amigo ficar de mão pra cima e levou 3 pares de Air Jordan e o Xbox, uns US$ 1.100. A polícia achou ele escondido na varanda de uma casa, com tudo nas mochilas. São 8 acusações e fiança de US$ 200 mil.\n\nVocê ainda jogaria GTA com esse amigo? Manda pra quem vai jogar GTA 6 com você 👊\n\nFonte: Dexerto / Skook News / FOX56\n\n#gta6 #gtavi #gta #rockstargames #noticiasgames",
+   "publicado_em": "2026-12-25T21:10-03:00",
+   "ficha": {
+    "formato": "corte",
+    "tema": "Jahlique Sherwood, 22, preso em St. Clair (Pensilvânia) por assaltar o amigo com arma de verdade às 4h25 de 20/12 enquanto jogavam GTA 6: 3 pares de Air Jordan + Xbox (~US$ 1.100), ameaça 'se gritar pelo seu pai, eu atiro', achado na varanda de outra casa com tudo nas mochilas; 8 acusações, fiança US$ 200 mil, audiência 09/02/2027 (Dexerto 23/12, Skook News/FOX56)",
+    "gancho": "Um cara foi preso por assaltar o amigo no meio de uma partida de GTA 6",
+    "origem": "https://www.dexerto.com/gta/gun-wielding-gamer-arrested-for-stealing-mans-xbox-and-air-jordans-while-playing-gta-6-3439058/"
+   }
   }
  ]
 }
