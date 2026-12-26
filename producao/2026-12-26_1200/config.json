@@ -1,0 +1,1163 @@
+{
+ "audio": "voz.mp3",
+ "out": "radar_v210_gta6_carros_jurassic_park.mp4",
+ "font": "../../assets/fonts/Anton.ttf",
+ "handle": "@radar.gta6br",
+ "scenes": [
+  {
+   "src": "p_hero.jpg",
+   "start": 0,
+   "end": 2.6,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_300.mp4",
+   "start": 2.6,
+   "end": 4.67,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": -1,
+   "ss": 0.3
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_320.mp4",
+   "start": 4.67,
+   "end": 7.2,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 1,
+   "ss": 0.3
+  },
+  {
+   "src": "p_placa.jpg",
+   "start": 7.2,
+   "end": 9.4,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0
+  },
+  {
+   "src": "p_traseira.jpg",
+   "start": 9.4,
+   "end": 12.4,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0
+  },
+  {
+   "src": "p_dino.jpg",
+   "start": 12.4,
+   "end": 15.5,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0
+  },
+  {
+   "src": "p_casa.jpg",
+   "start": 15.5,
+   "end": 18.7,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0
+  },
+  {
+   "src": "p_crawler.jpg",
+   "start": 18.7,
+   "end": 21.0,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0
+  },
+  {
+   "src": "p_torre.jpg",
+   "start": 21.0,
+   "end": 23.3,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0
+  },
+  {
+   "src": "p_ligacao.jpg",
+   "start": 23.3,
+   "end": 26.0,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0
+  },
+  {
+   "src": "p_codigo.jpg",
+   "start": 26.0,
+   "end": 28.7,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0
+  },
+  {
+   "src": "p_teclado.jpg",
+   "start": 28.7,
+   "end": 30.0,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_254.mp4",
+   "start": 30.0,
+   "end": 32.1,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": -1,
+   "ss": 0.3
+  },
+  {
+   "src": "p_livery.jpg",
+   "start": 32.1,
+   "end": 33.7,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_229.mp4",
+   "start": 33.7,
+   "end": 35.5,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 1,
+   "ss": 0.3
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_280.mp4",
+   "start": 35.5,
+   "end": 37.36,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": -1,
+   "ss": 0.3
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.03,
+   "end": 0.671,
+   "text": "MANO",
+   "hl": false,
+   "w": [
+    0.03
+   ]
+  },
+  {
+   "start": 0.671,
+   "end": 2.072,
+   "text": "GTA 6 TEM DOIS",
+   "hl": true,
+   "w": [
+    0.671,
+    0.671,
+    1.492,
+    1.732
+   ]
+  },
+  {
+   "start": 2.072,
+   "end": 3.234,
+   "text": "CARROS DE JURASSIC",
+   "hl": false,
+   "w": [
+    2.072,
+    2.473,
+    2.553
+   ]
+  },
+  {
+   "start": 3.234,
+   "end": 4.675,
+   "text": "PARK ESCONDIDOS NO",
+   "hl": false,
+   "w": [
+    3.234,
+    3.694,
+    4.535
+   ]
+  },
+  {
+   "start": 4.675,
+   "end": 5.276,
+   "text": "MAPA",
+   "hl": false,
+   "w": [
+    4.675
+   ]
+  },
+  {
+   "start": 5.276,
+   "end": 5.656,
+   "text": "E DÁ PRA",
+   "hl": false,
+   "w": [
+    5.276,
+    5.376,
+    5.516
+   ]
+  },
+  {
+   "start": 5.656,
+   "end": 6.317,
+   "text": "FICAR COM OS",
+   "hl": false,
+   "w": [
+    5.656,
+    5.917,
+    6.077
+   ]
+  },
+  {
+   "start": 6.317,
+   "end": 7.198,
+   "text": "DOIS",
+   "hl": false,
+   "w": [
+    6.317
+   ]
+  },
+  {
+   "start": 7.198,
+   "end": 7.979,
+   "text": "O PRIMEIRO É",
+   "hl": false,
+   "w": [
+    7.198,
+    7.278,
+    7.879
+   ]
+  },
+  {
+   "start": 7.979,
+   "end": 9.421,
+   "text": "A MONTAGNE XL",
+   "hl": false,
+   "w": [
+    7.979,
+    8.059,
+    8.7
+   ]
+  },
+  {
+   "start": 9.421,
+   "end": 10.121,
+   "text": "A CARA DO",
+   "hl": false,
+   "w": [
+    9.421,
+    9.641,
+    9.981
+   ]
+  },
+  {
+   "start": 10.121,
+   "end": 11.022,
+   "text": "JIPE DO FILME",
+   "hl": false,
+   "w": [
+    10.121,
+    10.382,
+    10.502
+   ]
+  },
+  {
+   "start": 11.022,
+   "end": 11.343,
+   "text": "JÁ COM A",
+   "hl": false,
+   "w": [
+    11.022,
+    11.183,
+    11.283
+   ]
+  },
+  {
+   "start": 11.343,
+   "end": 12.444,
+   "text": "PINTURA DO PARQUE",
+   "hl": false,
+   "w": [
+    11.343,
+    11.723,
+    11.863
+   ]
+  },
+  {
+   "start": 12.444,
+   "end": 13.425,
+   "text": "RODA AMARELA E",
+   "hl": false,
+   "w": [
+    12.444,
+    12.704,
+    13.325
+   ]
+  },
+  {
+   "start": 13.425,
+   "end": 14.586,
+   "text": "ATÉ UM DINOSSAURO",
+   "hl": false,
+   "w": [
+    13.425,
+    13.685,
+    13.825
+   ]
+  },
+  {
+   "start": 14.586,
+   "end": 15.507,
+   "text": "NO TETO",
+   "hl": false,
+   "w": [
+    14.586,
+    14.746
+   ]
+  },
+  {
+   "start": 15.507,
+   "end": 16.408,
+   "text": "ELA FICA PARADA",
+   "hl": false,
+   "w": [
+    15.507,
+    15.708,
+    15.968
+   ]
+  },
+  {
+   "start": 16.408,
+   "end": 17.009,
+   "text": "NA GRAMA DE",
+   "hl": false,
+   "w": [
+    16.408,
+    16.589,
+    16.929
+   ]
+  },
+  {
+   "start": 17.009,
+   "end": 17.65,
+   "text": "UMA CASA EM",
+   "hl": false,
+   "w": [
+    17.009,
+    17.229,
+    17.53
+   ]
+  },
+  {
+   "start": 17.65,
+   "end": 18.671,
+   "text": "MILLPORT",
+   "hl": false,
+   "w": [
+    17.65
+   ]
+  },
+  {
+   "start": 18.671,
+   "end": 19.452,
+   "text": "O SEGUNDO É",
+   "hl": false,
+   "w": [
+    18.671,
+    18.771,
+    19.352
+   ]
+  },
+  {
+   "start": 19.452,
+   "end": 20.173,
+   "text": "O CRAWLER DA",
+   "hl": false,
+   "w": [
+    19.452,
+    19.592,
+    20.032
+   ]
+  },
+  {
+   "start": 20.173,
+   "end": 20.953,
+   "text": "NANCY",
+   "hl": false,
+   "w": [
+    20.173
+   ]
+  },
+  {
+   "start": 20.953,
+   "end": 21.534,
+   "text": "VAI NA TORRE",
+   "hl": false,
+   "w": [
+    20.953,
+    21.094,
+    21.274
+   ]
+  },
+  {
+   "start": 21.534,
+   "end": 22.135,
+   "text": "DE RÁDIO DO",
+   "hl": false,
+   "w": [
+    21.534,
+    21.694,
+    21.995
+   ]
+  },
+  {
+   "start": 22.135,
+   "end": 23.256,
+   "text": "MANIFEST CANYON",
+   "hl": false,
+   "w": [
+    22.135,
+    22.655
+   ]
+  },
+  {
+   "start": 23.256,
+   "end": 24.377,
+   "text": "ATENDE A LIGAÇÃO",
+   "hl": false,
+   "w": [
+    23.256,
+    23.616,
+    23.656
+   ]
+  },
+  {
+   "start": 24.377,
+   "end": 25.559,
+   "text": "ESPERA UNS DIAS",
+   "hl": false,
+   "w": [
+    24.377,
+    24.838,
+    24.998
+   ]
+  },
+  {
+   "start": 25.559,
+   "end": 25.959,
+   "text": "E PEGA O",
+   "hl": false,
+   "w": [
+    25.559,
+    25.639,
+    25.879
+   ]
+  },
+  {
+   "start": 25.959,
+   "end": 27.02,
+   "text": "CÓDIGO SEIS UM",
+   "hl": false,
+   "w": [
+    25.959,
+    26.52,
+    26.86
+   ]
+  },
+  {
+   "start": 27.02,
+   "end": 27.761,
+   "text": "CINCO SEIS NO",
+   "hl": false,
+   "w": [
+    27.02,
+    27.341,
+    27.641
+   ]
+  },
+  {
+   "start": 27.761,
+   "end": 28.702,
+   "text": "COMPUTADOR",
+   "hl": false,
+   "w": [
+    27.761
+   ]
+  },
+  {
+   "start": 28.702,
+   "end": 29.523,
+   "text": "E NA GARAGEM",
+   "hl": false,
+   "w": [
+    28.702,
+    28.782,
+    28.922
+   ]
+  },
+  {
+   "start": 29.523,
+   "end": 30.424,
+   "text": "AINDA TEM DEZ",
+   "hl": false,
+   "w": [
+    29.523,
+    29.803,
+    30.064
+   ]
+  },
+  {
+   "start": 30.424,
+   "end": 31.265,
+   "text": "MIL DÓLARES TE",
+   "hl": false,
+   "w": [
+    30.424,
+    30.704,
+    31.185
+   ]
+  },
+  {
+   "start": 31.265,
+   "end": 32.146,
+   "text": "ESPERANDO",
+   "hl": false,
+   "w": [
+    31.265
+   ]
+  },
+  {
+   "start": 32.146,
+   "end": 32.887,
+   "text": "VOCÊ IA ATRÁS",
+   "hl": false,
+   "w": [
+    32.146,
+    32.486,
+    32.626
+   ]
+  },
+  {
+   "start": 32.887,
+   "end": 33.748,
+   "text": "DOS DOIS?",
+   "hl": false,
+   "w": [
+    32.887,
+    33.047
+   ]
+  },
+  {
+   "start": 33.748,
+   "end": 34.328,
+   "text": "MANDA PRA QUEM",
+   "hl": false,
+   "w": [
+    33.748,
+    34.028,
+    34.168
+   ]
+  },
+  {
+   "start": 34.328,
+   "end": 35.47,
+   "text": "VAI JOGAR GTA 6",
+   "hl": true,
+   "w": [
+    34.328,
+    34.448,
+    34.749,
+    34.749
+   ]
+  },
+  {
+   "start": 35.47,
+   "end": 36.291,
+   "text": "COM VOCÊ E",
+   "hl": false,
+   "w": [
+    35.47,
+    35.59,
+    36.15
+   ]
+  },
+  {
+   "start": 36.291,
+   "end": 36.861,
+   "text": "SEGUE O RADAR",
+   "hl": false,
+   "w": [
+    36.291,
+    36.551,
+    36.591
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "txt": "Mano,",
+   "falado": "Mano",
+   "tela": 0.03
+  },
+  {
+   "txt": "GTA 6",
+   "falado": "ge te a seis",
+   "tela": 0.671
+  },
+  {
+   "txt": "tem",
+   "falado": "tem",
+   "tela": 1.492
+  },
+  {
+   "txt": "dois",
+   "falado": "dois",
+   "tela": 1.732
+  },
+  {
+   "txt": "carros",
+   "falado": "carros",
+   "tela": 2.072
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 2.473
+  },
+  {
+   "txt": "Jurassic",
+   "falado": "dju rá sic",
+   "tela": 2.553
+  },
+  {
+   "txt": "Park",
+   "falado": "párk",
+   "tela": 3.234
+  },
+  {
+   "txt": "escondidos",
+   "falado": "escondidos",
+   "tela": 3.694
+  },
+  {
+   "txt": "no",
+   "falado": "no",
+   "tela": 4.535
+  },
+  {
+   "txt": "mapa,",
+   "falado": "mapa",
+   "tela": 4.675
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 5.276
+  },
+  {
+   "txt": "dá",
+   "falado": "dá",
+   "tela": 5.376
+  },
+  {
+   "txt": "pra",
+   "falado": "pra",
+   "tela": 5.516
+  },
+  {
+   "txt": "ficar",
+   "falado": "ficar",
+   "tela": 5.656
+  },
+  {
+   "txt": "com",
+   "falado": "com",
+   "tela": 5.917
+  },
+  {
+   "txt": "os",
+   "falado": "os",
+   "tela": 6.077
+  },
+  {
+   "txt": "dois!",
+   "falado": "dois",
+   "tela": 6.317
+  },
+  {
+   "txt": "O",
+   "falado": "O",
+   "tela": 7.198
+  },
+  {
+   "txt": "primeiro",
+   "falado": "primeiro",
+   "tela": 7.278
+  },
+  {
+   "txt": "é",
+   "falado": "é",
+   "tela": 7.879
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 7.979
+  },
+  {
+   "txt": "Montagne",
+   "falado": "mon tá nhe",
+   "tela": 8.059
+  },
+  {
+   "txt": "XL,",
+   "falado": "xis éle",
+   "tela": 8.7
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 9.421
+  },
+  {
+   "txt": "cara",
+   "falado": "cara",
+   "tela": 9.641
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 9.981
+  },
+  {
+   "txt": "jipe",
+   "falado": "jipe",
+   "tela": 10.121
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 10.382
+  },
+  {
+   "txt": "filme,",
+   "falado": "filme",
+   "tela": 10.502
+  },
+  {
+   "txt": "já",
+   "falado": "já",
+   "tela": 11.022
+  },
+  {
+   "txt": "com",
+   "falado": "com",
+   "tela": 11.183
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 11.283
+  },
+  {
+   "txt": "pintura",
+   "falado": "pintura",
+   "tela": 11.343
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 11.723
+  },
+  {
+   "txt": "parque,",
+   "falado": "parque",
+   "tela": 11.863
+  },
+  {
+   "txt": "roda",
+   "falado": "roda",
+   "tela": 12.444
+  },
+  {
+   "txt": "amarela",
+   "falado": "amarela",
+   "tela": 12.704
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 13.325
+  },
+  {
+   "txt": "até",
+   "falado": "até",
+   "tela": 13.425
+  },
+  {
+   "txt": "um",
+   "falado": "um",
+   "tela": 13.685
+  },
+  {
+   "txt": "dinossauro",
+   "falado": "dinossauro",
+   "tela": 13.825
+  },
+  {
+   "txt": "no",
+   "falado": "no",
+   "tela": 14.586
+  },
+  {
+   "txt": "teto.",
+   "falado": "teto",
+   "tela": 14.746
+  },
+  {
+   "txt": "Ela",
+   "falado": "Ela",
+   "tela": 15.507
+  },
+  {
+   "txt": "fica",
+   "falado": "fica",
+   "tela": 15.708
+  },
+  {
+   "txt": "parada",
+   "falado": "parada",
+   "tela": 15.968
+  },
+  {
+   "txt": "na",
+   "falado": "na",
+   "tela": 16.408
+  },
+  {
+   "txt": "grama",
+   "falado": "grama",
+   "tela": 16.589
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 16.929
+  },
+  {
+   "txt": "uma",
+   "falado": "uma",
+   "tela": 17.009
+  },
+  {
+   "txt": "casa",
+   "falado": "casa",
+   "tela": 17.229
+  },
+  {
+   "txt": "em",
+   "falado": "em",
+   "tela": 17.53
+  },
+  {
+   "txt": "Millport.",
+   "falado": "míl port",
+   "tela": 17.65
+  },
+  {
+   "txt": "O",
+   "falado": "O",
+   "tela": 18.671
+  },
+  {
+   "txt": "segundo",
+   "falado": "segundo",
+   "tela": 18.771
+  },
+  {
+   "txt": "é",
+   "falado": "é",
+   "tela": 19.352
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 19.452
+  },
+  {
+   "txt": "Crawler",
+   "falado": "cró ler",
+   "tela": 19.592
+  },
+  {
+   "txt": "da",
+   "falado": "da",
+   "tela": 20.032
+  },
+  {
+   "txt": "Nancy:",
+   "falado": "nén si",
+   "tela": 20.173
+  },
+  {
+   "txt": "vai",
+   "falado": "vai",
+   "tela": 20.953
+  },
+  {
+   "txt": "na",
+   "falado": "na",
+   "tela": 21.094
+  },
+  {
+   "txt": "torre",
+   "falado": "torre",
+   "tela": 21.274
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 21.534
+  },
+  {
+   "txt": "rádio",
+   "falado": "rádio",
+   "tela": 21.694
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 21.995
+  },
+  {
+   "txt": "Manifest",
+   "falado": "má ni fest",
+   "tela": 22.135
+  },
+  {
+   "txt": "Canyon,",
+   "falado": "ké nion",
+   "tela": 22.655
+  },
+  {
+   "txt": "atende",
+   "falado": "atende",
+   "tela": 23.256
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 23.616
+  },
+  {
+   "txt": "ligação,",
+   "falado": "ligação",
+   "tela": 23.656
+  },
+  {
+   "txt": "espera",
+   "falado": "espera",
+   "tela": 24.377
+  },
+  {
+   "txt": "uns",
+   "falado": "uns",
+   "tela": 24.838
+  },
+  {
+   "txt": "dias",
+   "falado": "dias",
+   "tela": 24.998
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 25.559
+  },
+  {
+   "txt": "pega",
+   "falado": "pega",
+   "tela": 25.639
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 25.879
+  },
+  {
+   "txt": "código",
+   "falado": "código",
+   "tela": 25.959
+  },
+  {
+   "txt": "seis",
+   "falado": "seis",
+   "tela": 26.52
+  },
+  {
+   "txt": "um",
+   "falado": "um",
+   "tela": 26.86
+  },
+  {
+   "txt": "cinco",
+   "falado": "cinco",
+   "tela": 27.02
+  },
+  {
+   "txt": "seis",
+   "falado": "seis",
+   "tela": 27.341
+  },
+  {
+   "txt": "no",
+   "falado": "no",
+   "tela": 27.641
+  },
+  {
+   "txt": "computador.",
+   "falado": "computador",
+   "tela": 27.761
+  },
+  {
+   "txt": "E",
+   "falado": "E",
+   "tela": 28.702
+  },
+  {
+   "txt": "na",
+   "falado": "na",
+   "tela": 28.782
+  },
+  {
+   "txt": "garagem",
+   "falado": "garagem",
+   "tela": 28.922
+  },
+  {
+   "txt": "ainda",
+   "falado": "ainda",
+   "tela": 29.523
+  },
+  {
+   "txt": "tem",
+   "falado": "tem",
+   "tela": 29.803
+  },
+  {
+   "txt": "dez",
+   "falado": "dez",
+   "tela": 30.064
+  },
+  {
+   "txt": "mil",
+   "falado": "mil",
+   "tela": 30.424
+  },
+  {
+   "txt": "dólares",
+   "falado": "dólares",
+   "tela": 30.704
+  },
+  {
+   "txt": "te",
+   "falado": "te",
+   "tela": 31.185
+  },
+  {
+   "txt": "esperando.",
+   "falado": "esperando",
+   "tela": 31.265
+  },
+  {
+   "txt": "Você",
+   "falado": "Você",
+   "tela": 32.146
+  },
+  {
+   "txt": "ia",
+   "falado": "ia",
+   "tela": 32.486
+  },
+  {
+   "txt": "atrás",
+   "falado": "atrás",
+   "tela": 32.626
+  },
+  {
+   "txt": "dos",
+   "falado": "dos",
+   "tela": 32.887
+  },
+  {
+   "txt": "dois?",
+   "falado": "dois",
+   "tela": 33.047
+  },
+  {
+   "txt": "Manda",
+   "falado": "Manda",
+   "tela": 33.748
+  },
+  {
+   "txt": "pra",
+   "falado": "pra",
+   "tela": 34.028
+  },
+  {
+   "txt": "quem",
+   "falado": "quem",
+   "tela": 34.168
+  },
+  {
+   "txt": "vai",
+   "falado": "vai",
+   "tela": 34.328
+  },
+  {
+   "txt": "jogar",
+   "falado": "jogar",
+   "tela": 34.448
+  },
+  {
+   "txt": "GTA 6",
+   "falado": "ge te a seis",
+   "tela": 34.749
+  },
+  {
+   "txt": "com",
+   "falado": "com",
+   "tela": 35.47
+  },
+  {
+   "txt": "você",
+   "falado": "você",
+   "tela": 35.59
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 36.15
+  },
+  {
+   "txt": "segue",
+   "falado": "segue",
+   "tela": 36.291
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 36.551
+  },
+  {
+   "txt": "Radar.",
+   "falado": "Radar",
+   "tela": 36.591
+  }
+ ]
+}

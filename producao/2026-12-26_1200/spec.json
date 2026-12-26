@@ -1,0 +1,19 @@
+{
+ "audio": "voz.mp3",
+ "out": "radar_v210_gta6_carros_jurassic_park.mp4",
+ "text": "Mano, GTA 6 tem dois carros de Jurassic Park escondidos no mapa, e dá pra ficar com os dois! O primeiro é a Montagne XL, a cara do jipe do filme, já com a pintura do parque, roda amarela e até um dinossauro no teto. Ela fica parada na grama de uma casa em Millport. O segundo é o Crawler da Nancy: vai na torre de rádio do Manifest Canyon, atende a ligação, espera uns dias e pega o código seis um cinco seis no computador. E na garagem ainda tem dez mil dólares te esperando. Você ia atrás dos dois? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
+ "merge": {
+  "GTA 6": "GTA 6"
+ },
+ "index": "/home/claude/fabrica-de-paginas/radar-gta6/broll/index.json",
+ "tags": [
+  "carro",
+  "off-road",
+  "campo",
+  "dia",
+  "natureza",
+  "estrada"
+ ],
+ "seed": 210,
+ "font": "../../assets/fonts/Anton.ttf"
+}
