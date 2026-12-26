@@ -1,0 +1,19 @@
+{
+ "audio": "voz.mp3",
+ "out": "radar_v209_gta6_assalto_partida.mp4",
+ "text": "Mano, um cara foi preso nos Estados Unidos por assaltar o amigo no meio de uma partida de GTA 6! Os dois tavam jogando de madrugada na Pensilvânia, quando ele puxou uma arma de verdade e mandou o amigo ficar de mão pra cima. Aí encheu as mochilas com três pares de Air Jordan e o Xbox, uns mil e cem dólares, e ainda ameaçou: se gritar pelo seu pai, eu atiro. A polícia achou ele escondido na varanda de uma casa, com tudo nas mochilas. Agora são oito acusações e fiança de duzentos mil dólares. Você ainda jogaria GTA com esse amigo? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
+ "merge": {
+  "GTA 6": "GTA 6"
+ },
+ "index": "/home/claude/fabrica-de-paginas/radar-gta6/broll/index.json",
+ "tags": [
+  "policia",
+  "arma",
+  "assalto",
+  "noite",
+  "perseguicao",
+  "carro"
+ ],
+ "seed": 209,
+ "font": "../../assets/fonts/Anton.ttf"
+}
