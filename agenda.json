@@ -4615,7 +4615,7 @@
   {
    "data": "2026-12-26",
    "hora": "21:00",
-   "status": "pendente",
+   "status": "postado",
    "pasta": "producao/2026-12-26_2100",
    "arquivo": "radar_v212_gta6_vinheta_escondida.mp4",
    "formato": "corte",
@@ -4632,7 +4632,9 @@
     "origem": "Dexerto 26/12"
    },
    "legenda": "GTA 6 escondeu uma opção que a galera tava implorando 👀 Sabe aquela borda escura nos cantos da tela, a vinheta? Ela dá cara de filme, mas tem jogador dizendo que dá até dor de cabeça, e um post reclamando passou de 11 mil votos no Reddit. Agora o insider Tex2 achou no último patch a opção \"Reduzir vinheta\", só que ela tá escondida do menu e a Rockstar pode liberar a qualquer momento pelo servidor. A Rockstar diz que a vinheta é escolha artística.\n\nE você: tira ou deixa? Comenta TIRA ou DEIXA 👇 e manda pra quem vai jogar GTA 6 com você!\n\nFonte: Dexerto / Tex2\n\n#gta6 #gtavi #rockstargames #gta #games",
-   "capa_embutida": true
+   "capa_embutida": true,
+   "link": "https://www.instagram.com/reel/DhbmaLWy0Ws/",
+   "publicado": "2026-12-26T21:13:00-03:00"
   }
  ]
 }
