@@ -1,0 +1,19 @@
+{
+ "audio": "voz.mp3",
+ "out": "radar_v212_gta6_vinheta_escondida.mp4",
+ "text": "Mano, GTA 6 escondeu uma opção que muita gente tava pedindo! Sabe aquela borda escura nos cantos da tela, a tal da vinheta? Ela deixa a imagem com cara de filme, mas tem jogador dizendo que dá até dor de cabeça. Um post reclamando passou de onze mil votos no Reddit. Agora, o insider Tex dois achou no último patch a opção \"reduzir vinheta\", só que ela tá escondida do menu, e a Rockstar pode liberar a qualquer momento pelo servidor. A Rockstar diz que a vinheta é escolha artística. E você, tira ou deixa? Comenta aí e segue o Radar.",
+ "merge": {
+  "GTA 6": "GTA 6"
+ },
+ "index": "/home/claude/fabrica-de-paginas/radar-gta6/broll/index.json",
+ "tags": [
+  "cidade",
+  "dia",
+  "praia",
+  "carro",
+  "moto",
+  "paisagem"
+ ],
+ "seed": 212,
+ "font": "../../assets/fonts/Anton.ttf"
+}

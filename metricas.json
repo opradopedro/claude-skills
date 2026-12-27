@@ -6549,11 +6549,11 @@
    "shares": 0,
    "saves": 2,
    "avgWatchTimeMs": 7526,
-   "avgWatchedPct": 20.34,
+   "avgWatchedPct": 20.3,
    "skipRate": 40.5,
-   "durationSeconds": null,
-   "coletado": "2026-12-26T20:53Z",
-   "horas": 5.8
+   "durationSeconds": 37,
+   "coletado": "2026-12-26T23:53Z",
+   "horas": 8.8
   }
  },
  "DhZA8EIOX3O": {
@@ -6565,12 +6565,12 @@
    "commentCount": null,
    "shares": 0,
    "saves": 0,
-   "avgWatchTimeMs": 12306,
-   "avgWatchedPct": 30.76,
-   "skipRate": 32.5,
-   "durationSeconds": null,
-   "coletado": "2026-12-26T20:53Z",
-   "horas": 20.9
+   "avgWatchTimeMs": 12215,
+   "avgWatchedPct": 30.5,
+   "skipRate": 33.1,
+   "durationSeconds": 40,
+   "coletado": "2026-12-26T23:53Z",
+   "horas": 23.9
   }
  },
  "DhYs5F7qcTU": {
@@ -6582,12 +6582,25 @@
    "commentCount": null,
    "shares": 7,
    "saves": 10,
-   "avgWatchTimeMs": 20559,
-   "avgWatchedPct": 47.81,
-   "skipRate": 31.2,
-   "durationSeconds": null,
-   "coletado": "2026-12-26T20:53Z",
-   "horas": 23.8
+   "avgWatchTimeMs": 20554,
+   "avgWatchedPct": 47.8,
+   "skipRate": 31.4,
+   "durationSeconds": 43,
+   "coletado": "2026-12-26T23:53Z",
+   "horas": 26.8
+  },
+  "h24": {
+   "playCount": null,
+   "likeCount": null,
+   "commentCount": null,
+   "shares": 7,
+   "saves": 10,
+   "avgWatchTimeMs": 20554,
+   "avgWatchedPct": 47.8,
+   "skipRate": 31.4,
+   "durationSeconds": 43,
+   "coletado": "2026-12-26T23:53Z",
+   "horas": 26.8
   }
  },
  "DhYD9M7MSJD": {
@@ -6600,11 +6613,11 @@
    "shares": 0,
    "saves": 0,
    "avgWatchTimeMs": 15160,
-   "avgWatchedPct": 50.53,
+   "avgWatchedPct": 50.5,
    "skipRate": 24.4,
-   "durationSeconds": null,
-   "coletado": "2026-12-26T20:53Z",
-   "horas": 29.8
+   "durationSeconds": 30,
+   "coletado": "2026-12-26T23:53Z",
+   "horas": 32.8
   },
   "h24": {
    "playCount": null,
@@ -6648,6 +6661,23 @@
    "durationSeconds": null,
    "coletado": "2026-12-26T20:53Z",
    "horas": 44.8
+  }
+ },
+ "DhbRnavPSh8": {
+  "publicado": "2026-12-26T21:04:40+0000",
+  "legenda": "GTA 6 na mira de 38 MIL médicos",
+  "atual": {
+   "playCount": null,
+   "likeCount": null,
+   "commentCount": null,
+   "shares": 0,
+   "saves": 1,
+   "avgWatchTimeMs": 19609,
+   "avgWatchedPct": 46.7,
+   "skipRate": 35.4,
+   "durationSeconds": 42,
+   "coletado": "2026-12-26T23:53Z",
+   "horas": 2.8
   }
  }
 }

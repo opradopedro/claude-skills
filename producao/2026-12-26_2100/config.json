@@ -1,0 +1,1092 @@
+{
+ "audio": "voz.mp3",
+ "out": "radar_v212_gta6_vinheta_escondida.mp4",
+ "font": "../../assets/fonts/Anton.ttf",
+ "handle": "@radar.gta6br",
+ "scenes": [
+  {
+   "src": "p_moto.jpg",
+   "start": 0.0,
+   "end": 2.032,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_212.mp4",
+   "start": 2.032,
+   "end": 4.494,
+   "layout": "full",
+   "cx": 0.764,
+   "pan": -1,
+   "ss": 0.1
+  },
+  {
+   "src": "p_canto.jpg",
+   "start": 4.494,
+   "end": 6.275,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0
+  },
+  {
+   "src": "p_dirigivel.jpg",
+   "start": 6.275,
+   "end": 8.357,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_300.mp4",
+   "start": 8.357,
+   "end": 10.459,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 1,
+   "ss": 0.3
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_224.mp4",
+   "start": 10.459,
+   "end": 12.02,
+   "layout": "full",
+   "cx": 0.925,
+   "pan": -1,
+   "ss": 0.44
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_313.mp4",
+   "start": 12.02,
+   "end": 13.601,
+   "layout": "full",
+   "cx": 0.724,
+   "pan": 1,
+   "ss": 0.24
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_320.mp4",
+   "start": 13.601,
+   "end": 15.783,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": -1,
+   "ss": 0.3
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_280.mp4",
+   "start": 15.783,
+   "end": 17.484,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 1,
+   "ss": 0.3
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_261.mp4",
+   "start": 17.484,
+   "end": 19.186,
+   "layout": "full",
+   "cx": 0.521,
+   "pan": -1,
+   "ss": 1.4
+  },
+  {
+   "src": "p_moto.jpg",
+   "start": 19.186,
+   "end": 21.267,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_254.mp4",
+   "start": 21.267,
+   "end": 23.309,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": -1,
+   "ss": 0.3
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_330.mp4",
+   "start": 23.309,
+   "end": 24.75,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 1,
+   "ss": 0.3
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_170.mp4",
+   "start": 24.75,
+   "end": 26.752,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": -1,
+   "ss": 0.3
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_229.mp4",
+   "start": 26.752,
+   "end": 28.694,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 1,
+   "ss": 0.3
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_155.mp4",
+   "start": 28.694,
+   "end": 30.175,
+   "layout": "full",
+   "cx": 0.285,
+   "pan": -1,
+   "ss": 0.54
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_257.mp4",
+   "start": 30.175,
+   "end": 31.716,
+   "layout": "full",
+   "cx": 0.399,
+   "pan": 1,
+   "ss": 2.11
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_208.mp4",
+   "start": 31.716,
+   "end": 33.758,
+   "layout": "full",
+   "cx": 0.266,
+   "pan": -1,
+   "ss": 0.61
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_166.mp4",
+   "start": 33.758,
+   "end": 35.776,
+   "layout": "full",
+   "cx": 0.542,
+   "pan": 1,
+   "ss": 0.25
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.07,
+   "end": 0.631,
+   "text": "MANO",
+   "hl": false,
+   "w": [
+    0.07
+   ]
+  },
+  {
+   "start": 0.631,
+   "end": 2.032,
+   "text": "GTA 6 ESCONDEU UMA",
+   "hl": true,
+   "w": [
+    0.631,
+    0.631,
+    1.431,
+    1.912
+   ]
+  },
+  {
+   "start": 2.032,
+   "end": 3.073,
+   "text": "OPÇÃO QUE MUITA",
+   "hl": false,
+   "w": [
+    2.032,
+    2.472,
+    2.672
+   ]
+  },
+  {
+   "start": 3.073,
+   "end": 4.494,
+   "text": "GENTE TAVA PEDINDO",
+   "hl": false,
+   "w": [
+    3.073,
+    3.393,
+    3.613
+   ]
+  },
+  {
+   "start": 4.494,
+   "end": 5.334,
+   "text": "SABE AQUELA BORDA",
+   "hl": false,
+   "w": [
+    4.494,
+    4.714,
+    5.054
+   ]
+  },
+  {
+   "start": 5.334,
+   "end": 6.275,
+   "text": "ESCURA NOS CANTOS",
+   "hl": false,
+   "w": [
+    5.334,
+    5.775,
+    5.975
+   ]
+  },
+  {
+   "start": 6.275,
+   "end": 6.916,
+   "text": "DA TELA",
+   "hl": false,
+   "w": [
+    6.275,
+    6.435
+   ]
+  },
+  {
+   "start": 6.916,
+   "end": 7.456,
+   "text": "A TAL DA",
+   "hl": false,
+   "w": [
+    6.916,
+    7.056,
+    7.276
+   ]
+  },
+  {
+   "start": 7.456,
+   "end": 8.357,
+   "text": "VINHETA?",
+   "hl": false,
+   "w": [
+    7.456
+   ]
+  },
+  {
+   "start": 8.357,
+   "end": 8.837,
+   "text": "ELA DEIXA A",
+   "hl": false,
+   "w": [
+    8.357,
+    8.557,
+    8.817
+   ]
+  },
+  {
+   "start": 8.837,
+   "end": 9.638,
+   "text": "IMAGEM COM CARA",
+   "hl": false,
+   "w": [
+    8.837,
+    9.258,
+    9.418
+   ]
+  },
+  {
+   "start": 9.638,
+   "end": 10.459,
+   "text": "DE FILME",
+   "hl": false,
+   "w": [
+    9.638,
+    9.818
+   ]
+  },
+  {
+   "start": 10.459,
+   "end": 11.299,
+   "text": "MAS TEM JOGADOR",
+   "hl": false,
+   "w": [
+    10.459,
+    10.679,
+    10.839
+   ]
+  },
+  {
+   "start": 11.299,
+   "end": 12.02,
+   "text": "DIZENDO QUE DÁ",
+   "hl": false,
+   "w": [
+    11.299,
+    11.72,
+    11.88
+   ]
+  },
+  {
+   "start": 12.02,
+   "end": 12.66,
+   "text": "ATÉ DOR DE",
+   "hl": false,
+   "w": [
+    12.02,
+    12.32,
+    12.52
+   ]
+  },
+  {
+   "start": 12.66,
+   "end": 13.601,
+   "text": "CABEÇA",
+   "hl": false,
+   "w": [
+    12.66
+   ]
+  },
+  {
+   "start": 13.601,
+   "end": 14.742,
+   "text": "UM POST RECLAMANDO",
+   "hl": false,
+   "w": [
+    13.601,
+    13.761,
+    14.142
+   ]
+  },
+  {
+   "start": 14.742,
+   "end": 15.783,
+   "text": "PASSOU DE ONZE",
+   "hl": false,
+   "w": [
+    14.742,
+    15.122,
+    15.443
+   ]
+  },
+  {
+   "start": 15.783,
+   "end": 16.584,
+   "text": "MIL VOTOS NO",
+   "hl": false,
+   "w": [
+    15.783,
+    16.023,
+    16.444
+   ]
+  },
+  {
+   "start": 16.584,
+   "end": 17.484,
+   "text": "REDDIT",
+   "hl": false,
+   "w": [
+    16.584
+   ]
+  },
+  {
+   "start": 17.484,
+   "end": 18.145,
+   "text": "AGORA",
+   "hl": false,
+   "w": [
+    17.484
+   ]
+  },
+  {
+   "start": 18.145,
+   "end": 19.186,
+   "text": "O INSIDER TEX",
+   "hl": false,
+   "w": [
+    18.145,
+    18.225,
+    18.845
+   ]
+  },
+  {
+   "start": 19.186,
+   "end": 20.247,
+   "text": "DOIS ACHOU NO",
+   "hl": false,
+   "w": [
+    19.186,
+    19.746,
+    20.086
+   ]
+  },
+  {
+   "start": 20.247,
+   "end": 21.267,
+   "text": "ÚLTIMO PATCH A",
+   "hl": false,
+   "w": [
+    20.247,
+    20.607,
+    21.167
+   ]
+  },
+  {
+   "start": 21.267,
+   "end": 23.309,
+   "text": "OPÇÃO \"REDUZIR VINHETA\"",
+   "hl": false,
+   "w": [
+    21.267,
+    21.928,
+    22.528
+   ]
+  },
+  {
+   "start": 23.309,
+   "end": 23.87,
+   "text": "SÓ QUE ELA",
+   "hl": false,
+   "w": [
+    23.309,
+    23.469,
+    23.649
+   ]
+  },
+  {
+   "start": 23.87,
+   "end": 24.75,
+   "text": "TÁ ESCONDIDA DO",
+   "hl": false,
+   "w": [
+    23.87,
+    23.99,
+    24.65
+   ]
+  },
+  {
+   "start": 24.75,
+   "end": 25.331,
+   "text": "MENU",
+   "hl": false,
+   "w": [
+    24.75
+   ]
+  },
+  {
+   "start": 25.331,
+   "end": 26.011,
+   "text": "E A ROCKSTAR",
+   "hl": false,
+   "w": [
+    25.331,
+    25.431,
+    25.531
+   ]
+  },
+  {
+   "start": 26.011,
+   "end": 26.752,
+   "text": "PODE LIBERAR A",
+   "hl": false,
+   "w": [
+    26.011,
+    26.272,
+    26.672
+   ]
+  },
+  {
+   "start": 26.752,
+   "end": 27.853,
+   "text": "QUALQUER MOMENTO PELO",
+   "hl": false,
+   "w": [
+    26.752,
+    27.172,
+    27.633
+   ]
+  },
+  {
+   "start": 27.853,
+   "end": 28.694,
+   "text": "SERVIDOR",
+   "hl": false,
+   "w": [
+    27.853
+   ]
+  },
+  {
+   "start": 28.694,
+   "end": 29.514,
+   "text": "A ROCKSTAR DIZ",
+   "hl": false,
+   "w": [
+    28.694,
+    28.794,
+    29.274
+   ]
+  },
+  {
+   "start": 29.514,
+   "end": 30.175,
+   "text": "QUE A VINHETA",
+   "hl": false,
+   "w": [
+    29.514,
+    29.634,
+    29.694
+   ]
+  },
+  {
+   "start": 30.175,
+   "end": 31.716,
+   "text": "É ESCOLHA ARTÍSTICA",
+   "hl": false,
+   "w": [
+    30.175,
+    30.295,
+    30.715
+   ]
+  },
+  {
+   "start": 31.716,
+   "end": 32.457,
+   "text": "E VOCÊ",
+   "hl": false,
+   "w": [
+    31.716,
+    31.816
+   ]
+  },
+  {
+   "start": 32.457,
+   "end": 33.758,
+   "text": "TIRA OU DEIXA?",
+   "hl": false,
+   "w": [
+    32.457,
+    32.917,
+    33.077
+   ]
+  },
+  {
+   "start": 33.758,
+   "end": 34.658,
+   "text": "COMENTA AÍ E",
+   "hl": false,
+   "w": [
+    33.758,
+    34.178,
+    34.498
+   ]
+  },
+  {
+   "start": 34.658,
+   "end": 35.289,
+   "text": "SEGUE O RADAR",
+   "hl": false,
+   "w": [
+    34.658,
+    34.919,
+    34.979
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "txt": "Mano,",
+   "falado": "Mano",
+   "tela": 0.07
+  },
+  {
+   "txt": "GTA 6",
+   "falado": "ge te a seis",
+   "tela": 0.631
+  },
+  {
+   "txt": "escondeu",
+   "falado": "escondeu",
+   "tela": 1.431
+  },
+  {
+   "txt": "uma",
+   "falado": "uma",
+   "tela": 1.912
+  },
+  {
+   "txt": "opção",
+   "falado": "opção",
+   "tela": 2.032
+  },
+  {
+   "txt": "que",
+   "falado": "que",
+   "tela": 2.472
+  },
+  {
+   "txt": "muita",
+   "falado": "muita",
+   "tela": 2.672
+  },
+  {
+   "txt": "gente",
+   "falado": "gente",
+   "tela": 3.073
+  },
+  {
+   "txt": "tava",
+   "falado": "tava",
+   "tela": 3.393
+  },
+  {
+   "txt": "pedindo!",
+   "falado": "pedindo",
+   "tela": 3.613
+  },
+  {
+   "txt": "Sabe",
+   "falado": "Sabe",
+   "tela": 4.494
+  },
+  {
+   "txt": "aquela",
+   "falado": "aquela",
+   "tela": 4.714
+  },
+  {
+   "txt": "borda",
+   "falado": "borda",
+   "tela": 5.054
+  },
+  {
+   "txt": "escura",
+   "falado": "escura",
+   "tela": 5.334
+  },
+  {
+   "txt": "nos",
+   "falado": "nos",
+   "tela": 5.775
+  },
+  {
+   "txt": "cantos",
+   "falado": "cantos",
+   "tela": 5.975
+  },
+  {
+   "txt": "da",
+   "falado": "da",
+   "tela": 6.275
+  },
+  {
+   "txt": "tela,",
+   "falado": "tela",
+   "tela": 6.435
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 6.916
+  },
+  {
+   "txt": "tal",
+   "falado": "tal",
+   "tela": 7.056
+  },
+  {
+   "txt": "da",
+   "falado": "da",
+   "tela": 7.276
+  },
+  {
+   "txt": "vinheta?",
+   "falado": "vinheta",
+   "tela": 7.456
+  },
+  {
+   "txt": "Ela",
+   "falado": "Ela",
+   "tela": 8.357
+  },
+  {
+   "txt": "deixa",
+   "falado": "deixa",
+   "tela": 8.557
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 8.817
+  },
+  {
+   "txt": "imagem",
+   "falado": "imagem",
+   "tela": 8.837
+  },
+  {
+   "txt": "com",
+   "falado": "com",
+   "tela": 9.258
+  },
+  {
+   "txt": "cara",
+   "falado": "cara",
+   "tela": 9.418
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 9.638
+  },
+  {
+   "txt": "filme,",
+   "falado": "filme",
+   "tela": 9.818
+  },
+  {
+   "txt": "mas",
+   "falado": "mas",
+   "tela": 10.459
+  },
+  {
+   "txt": "tem",
+   "falado": "tem",
+   "tela": 10.679
+  },
+  {
+   "txt": "jogador",
+   "falado": "jogador",
+   "tela": 10.839
+  },
+  {
+   "txt": "dizendo",
+   "falado": "dizendo",
+   "tela": 11.299
+  },
+  {
+   "txt": "que",
+   "falado": "que",
+   "tela": 11.72
+  },
+  {
+   "txt": "dá",
+   "falado": "dá",
+   "tela": 11.88
+  },
+  {
+   "txt": "até",
+   "falado": "até",
+   "tela": 12.02
+  },
+  {
+   "txt": "dor",
+   "falado": "dor",
+   "tela": 12.32
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 12.52
+  },
+  {
+   "txt": "cabeça.",
+   "falado": "cabeça",
+   "tela": 12.66
+  },
+  {
+   "txt": "Um",
+   "falado": "Um",
+   "tela": 13.601
+  },
+  {
+   "txt": "post",
+   "falado": "post",
+   "tela": 13.761
+  },
+  {
+   "txt": "reclamando",
+   "falado": "reclamando",
+   "tela": 14.142
+  },
+  {
+   "txt": "passou",
+   "falado": "passou",
+   "tela": 14.742
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 15.122
+  },
+  {
+   "txt": "onze",
+   "falado": "onze",
+   "tela": 15.443
+  },
+  {
+   "txt": "mil",
+   "falado": "mil",
+   "tela": 15.783
+  },
+  {
+   "txt": "votos",
+   "falado": "votos",
+   "tela": 16.023
+  },
+  {
+   "txt": "no",
+   "falado": "no",
+   "tela": 16.444
+  },
+  {
+   "txt": "Reddit.",
+   "falado": "Reddit",
+   "tela": 16.584
+  },
+  {
+   "txt": "Agora,",
+   "falado": "Agora",
+   "tela": 17.484
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 18.145
+  },
+  {
+   "txt": "insider",
+   "falado": "insider",
+   "tela": 18.225
+  },
+  {
+   "txt": "Tex",
+   "falado": "Tex",
+   "tela": 18.845
+  },
+  {
+   "txt": "dois",
+   "falado": "dois",
+   "tela": 19.186
+  },
+  {
+   "txt": "achou",
+   "falado": "achou",
+   "tela": 19.746
+  },
+  {
+   "txt": "no",
+   "falado": "no",
+   "tela": 20.086
+  },
+  {
+   "txt": "último",
+   "falado": "último",
+   "tela": 20.247
+  },
+  {
+   "txt": "patch",
+   "falado": "patch",
+   "tela": 20.607
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 21.167
+  },
+  {
+   "txt": "opção",
+   "falado": "opção",
+   "tela": 21.267
+  },
+  {
+   "txt": "\"reduzir",
+   "falado": "\"reduzir",
+   "tela": 21.928
+  },
+  {
+   "txt": "vinheta\",",
+   "falado": "vinheta",
+   "tela": 22.528
+  },
+  {
+   "txt": "só",
+   "falado": "só",
+   "tela": 23.309
+  },
+  {
+   "txt": "que",
+   "falado": "que",
+   "tela": 23.469
+  },
+  {
+   "txt": "ela",
+   "falado": "ela",
+   "tela": 23.649
+  },
+  {
+   "txt": "tá",
+   "falado": "tá",
+   "tela": 23.87
+  },
+  {
+   "txt": "escondida",
+   "falado": "escondida",
+   "tela": 23.99
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 24.65
+  },
+  {
+   "txt": "menu,",
+   "falado": "menu",
+   "tela": 24.75
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 25.331
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 25.431
+  },
+  {
+   "txt": "Rockstar",
+   "falado": "róc star",
+   "tela": 25.531
+  },
+  {
+   "txt": "pode",
+   "falado": "pode",
+   "tela": 26.011
+  },
+  {
+   "txt": "liberar",
+   "falado": "liberar",
+   "tela": 26.272
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 26.672
+  },
+  {
+   "txt": "qualquer",
+   "falado": "qualquer",
+   "tela": 26.752
+  },
+  {
+   "txt": "momento",
+   "falado": "momento",
+   "tela": 27.172
+  },
+  {
+   "txt": "pelo",
+   "falado": "pelo",
+   "tela": 27.633
+  },
+  {
+   "txt": "servidor.",
+   "falado": "servidor",
+   "tela": 27.853
+  },
+  {
+   "txt": "A",
+   "falado": "A",
+   "tela": 28.694
+  },
+  {
+   "txt": "Rockstar",
+   "falado": "róc star",
+   "tela": 28.794
+  },
+  {
+   "txt": "diz",
+   "falado": "diz",
+   "tela": 29.274
+  },
+  {
+   "txt": "que",
+   "falado": "que",
+   "tela": 29.514
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 29.634
+  },
+  {
+   "txt": "vinheta",
+   "falado": "vinheta",
+   "tela": 29.694
+  },
+  {
+   "txt": "é",
+   "falado": "é",
+   "tela": 30.175
+  },
+  {
+   "txt": "escolha",
+   "falado": "escolha",
+   "tela": 30.295
+  },
+  {
+   "txt": "artística.",
+   "falado": "artística",
+   "tela": 30.715
+  },
+  {
+   "txt": "E",
+   "falado": "E",
+   "tela": 31.716
+  },
+  {
+   "txt": "você,",
+   "falado": "você",
+   "tela": 31.816
+  },
+  {
+   "txt": "tira",
+   "falado": "tira",
+   "tela": 32.457
+  },
+  {
+   "txt": "ou",
+   "falado": "ou",
+   "tela": 32.917
+  },
+  {
+   "txt": "deixa?",
+   "falado": "deixa",
+   "tela": 33.077
+  },
+  {
+   "txt": "Comenta",
+   "falado": "Comenta",
+   "tela": 33.758
+  },
+  {
+   "txt": "aí",
+   "falado": "aí",
+   "tela": 34.178
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 34.498
+  },
+  {
+   "txt": "segue",
+   "falado": "segue",
+   "tela": 34.658
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 34.919
+  },
+  {
+   "txt": "Radar.",
+   "falado": "Radar",
+   "tela": 34.979
+  }
+ ]
+}
