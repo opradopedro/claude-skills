@@ -1,0 +1,18 @@
+{
+ "audio": "voz.mp3",
+ "out": "radar_v213_gta6_teste_gravidez.mp4",
+ "text": "Mano, um youtuber rodou GTA 6 dentro de um teste de gravidez! É sério. O Morph trocou a telinha de um teste Clearblue por uma tela colorida minúscula, de cento e sessenta por oitenta pixels. O jogo roda num Xbox Series X, e um programa feito por ele encolhe a imagem e manda pra telinha. No começo dava meio quadro por segundo. Depois de dois dias de trabalho, passou de doze. Ele confundiu uma lixeira com um pedestre e não conseguia ler nada. Nota pros gráficos: um. Portabilidade: dez. E você, jogaria assim? Comenta aí e segue o Radar.",
+ "merge": {
+  "GTA 6": "GTA 6"
+ },
+ "index": "/home/claude/fabrica-de-paginas/radar-gta6/broll/index.json",
+ "tags": [
+  "cidade",
+  "dia",
+  "praia",
+  "carro",
+  "paisagem"
+ ],
+ "seed": 213,
+ "font": "../../assets/fonts/Anton.ttf"
+}
