@@ -1,0 +1,19 @@
+{
+ "audio": "voz.mp3",
+ "out": "radar_v215_gta6_mod_los_santos.mp4",
+ "text": "Mano, colocaram Los Santos dentro do GTA 6! Alguém postou no Reddit um vídeo voando de helicóptero por cima da cidade do GTA 5, só que com a iluminação e os gráficos do GTA 6. Até o mapa do menu virou Los Santos. A cidade ainda tá vazia, sem gente e sem trânsito, e não tem download. E o detalhe: o GTA 6 nem saiu oficialmente pra PC. Um fã brincou: esperei treze anos pra jogar GTA 5 de novo. E o criador já quer Liberty City. Você jogaria? Comenta aí e segue o Radar.",
+ "merge": {
+  "GTA 6": "GTA 6",
+  "GTA 5": "GTA 5"
+ },
+ "index": "/home/claude/fabrica-de-paginas/radar-gta6/broll/index.json",
+ "tags": [
+  "cidade",
+  "aereo",
+  "helicoptero",
+  "carro",
+  "noite"
+ ],
+ "seed": 215,
+ "font": "../../assets/fonts/Anton.ttf"
+}

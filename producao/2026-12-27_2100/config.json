@@ -1,0 +1,988 @@
+{
+ "audio": "voz.mp3",
+ "out": "radar_v215_gta6_mod_los_santos.mp4",
+ "font": "../../assets/fonts/Anton.ttf",
+ "handle": "@radar.gta6br",
+ "scenes": [
+  {
+   "src": "p_heli.jpg",
+   "start": 0.0,
+   "end": 2.413,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_320.mp4",
+   "start": 2.413,
+   "end": 4.094,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0.3,
+   "pan": 1
+  },
+  {
+   "src": "p_inteira.jpg",
+   "start": 4.094,
+   "end": 5.596,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0
+  },
+  {
+   "src": "p_cidade.jpg",
+   "start": 5.596,
+   "end": 7.178,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0
+  },
+  {
+   "src": "p_montanha.jpg",
+   "start": 7.178,
+   "end": 8.679,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0
+  },
+  {
+   "src": "p_heli.jpg",
+   "start": 8.679,
+   "end": 10.681,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_254.mp4",
+   "start": 10.681,
+   "end": 12.563,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0.3,
+   "pan": -1
+  },
+  {
+   "src": "p_mapa.jpg",
+   "start": 12.563,
+   "end": 14.325,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0
+  },
+  {
+   "src": "p_montanha.jpg",
+   "start": 14.325,
+   "end": 15.847,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0
+  },
+  {
+   "src": "p_inteira.jpg",
+   "start": 15.847,
+   "end": 17.448,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_229.mp4",
+   "start": 17.448,
+   "end": 18.83,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0.3,
+   "pan": 1
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_280.mp4",
+   "start": 18.83,
+   "end": 20.892,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0.3,
+   "pan": -1
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_300.mp4",
+   "start": 20.892,
+   "end": 22.834,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0.3,
+   "pan": 1
+  },
+  {
+   "src": "p_heli.jpg",
+   "start": 22.834,
+   "end": 25.176,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0
+  },
+  {
+   "src": "p_cidade.jpg",
+   "start": 25.176,
+   "end": 27.058,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_218.mp4",
+   "start": 27.058,
+   "end": 28.64,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0.3,
+   "pan": -1
+  },
+  {
+   "src": "p_inteira.jpg",
+   "start": 28.64,
+   "end": 30.282,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_260.mp4",
+   "start": 30.282,
+   "end": 32.128,
+   "layout": "full",
+   "cx": 0.5,
+   "ss": 0.3,
+   "pan": 1
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.03,
+   "end": 0.931,
+   "text": "MANO",
+   "hl": false,
+   "w": [
+    0.03
+   ]
+  },
+  {
+   "start": 0.931,
+   "end": 2.413,
+   "text": "COLOCARAM LOS SANTOS",
+   "hl": false,
+   "w": [
+    0.931,
+    1.592,
+    1.892
+   ]
+  },
+  {
+   "start": 2.413,
+   "end": 4.094,
+   "text": "DENTRO DO GTA 6",
+   "hl": true,
+   "w": [
+    2.413,
+    2.673,
+    2.793,
+    2.793
+   ]
+  },
+  {
+   "start": 4.094,
+   "end": 4.795,
+   "text": "ALGUÉM POSTOU NO",
+   "hl": false,
+   "w": [
+    4.094,
+    4.395,
+    4.655
+   ]
+  },
+  {
+   "start": 4.795,
+   "end": 5.596,
+   "text": "REDDIT UM VÍDEO",
+   "hl": false,
+   "w": [
+    4.795,
+    5.256,
+    5.336
+   ]
+  },
+  {
+   "start": 5.596,
+   "end": 6.677,
+   "text": "VOANDO DE HELICÓPTERO",
+   "hl": false,
+   "w": [
+    5.596,
+    5.976,
+    6.036
+   ]
+  },
+  {
+   "start": 6.677,
+   "end": 7.178,
+   "text": "POR CIMA DA",
+   "hl": false,
+   "w": [
+    6.677,
+    6.837,
+    7.057
+   ]
+  },
+  {
+   "start": 7.178,
+   "end": 8.679,
+   "text": "CIDADE DO GTA 5",
+   "hl": true,
+   "w": [
+    7.178,
+    7.538,
+    7.638,
+    7.638
+   ]
+  },
+  {
+   "start": 8.679,
+   "end": 9.1,
+   "text": "SÓ QUE COM",
+   "hl": false,
+   "w": [
+    8.679,
+    8.839,
+    8.959
+   ]
+  },
+  {
+   "start": 9.1,
+   "end": 9.9,
+   "text": "A ILUMINAÇÃO E",
+   "hl": false,
+   "w": [
+    9.1,
+    9.14,
+    9.82
+   ]
+  },
+  {
+   "start": 9.9,
+   "end": 10.681,
+   "text": "OS GRÁFICOS DO",
+   "hl": false,
+   "w": [
+    9.9,
+    10.04,
+    10.581
+   ]
+  },
+  {
+   "start": 10.681,
+   "end": 11.842,
+   "text": "GTA 6",
+   "hl": true,
+   "w": [
+    10.681,
+    10.681
+   ]
+  },
+  {
+   "start": 11.842,
+   "end": 12.563,
+   "text": "ATÉ O MAPA",
+   "hl": false,
+   "w": [
+    11.842,
+    12.143,
+    12.223
+   ]
+  },
+  {
+   "start": 12.563,
+   "end": 13.264,
+   "text": "DO MENU VIROU",
+   "hl": false,
+   "w": [
+    12.563,
+    12.663,
+    13.004
+   ]
+  },
+  {
+   "start": 13.264,
+   "end": 14.325,
+   "text": "LOS SANTOS",
+   "hl": false,
+   "w": [
+    13.264,
+    13.484
+   ]
+  },
+  {
+   "start": 14.325,
+   "end": 15.026,
+   "text": "A CIDADE AINDA",
+   "hl": false,
+   "w": [
+    14.325,
+    14.445,
+    14.805
+   ]
+  },
+  {
+   "start": 15.026,
+   "end": 15.847,
+   "text": "TÁ VAZIA",
+   "hl": false,
+   "w": [
+    15.026,
+    15.126
+   ]
+  },
+  {
+   "start": 15.847,
+   "end": 16.527,
+   "text": "SEM GENTE E",
+   "hl": false,
+   "w": [
+    15.847,
+    16.067,
+    16.447
+   ]
+  },
+  {
+   "start": 16.527,
+   "end": 17.448,
+   "text": "SEM TRÂNSITO",
+   "hl": false,
+   "w": [
+    16.527,
+    16.727
+   ]
+  },
+  {
+   "start": 17.448,
+   "end": 17.909,
+   "text": "E NÃO TEM",
+   "hl": false,
+   "w": [
+    17.448,
+    17.548,
+    17.749
+   ]
+  },
+  {
+   "start": 17.909,
+   "end": 18.83,
+   "text": "DOWNLOAD",
+   "hl": false,
+   "w": [
+    17.909
+   ]
+  },
+  {
+   "start": 18.83,
+   "end": 19.811,
+   "text": "E O DETALHE",
+   "hl": false,
+   "w": [
+    18.83,
+    18.95,
+    19.03
+   ]
+  },
+  {
+   "start": 19.811,
+   "end": 20.892,
+   "text": "O GTA 6 NEM",
+   "hl": true,
+   "w": [
+    19.811,
+    19.891,
+    19.891,
+    20.692
+   ]
+  },
+  {
+   "start": 20.892,
+   "end": 21.853,
+   "text": "SAIU OFICIALMENTE",
+   "hl": false,
+   "w": [
+    20.892,
+    21.212
+   ]
+  },
+  {
+   "start": 21.853,
+   "end": 22.834,
+   "text": "PRA PC",
+   "hl": false,
+   "w": [
+    21.853,
+    21.993
+   ]
+  },
+  {
+   "start": 22.834,
+   "end": 23.935,
+   "text": "UM FÃ BRINCOU",
+   "hl": false,
+   "w": [
+    22.834,
+    22.974,
+    23.174
+   ]
+  },
+  {
+   "start": 23.935,
+   "end": 25.176,
+   "text": "ESPEREI TREZE ANOS",
+   "hl": false,
+   "w": [
+    23.935,
+    24.435,
+    24.896
+   ]
+  },
+  {
+   "start": 25.176,
+   "end": 26.257,
+   "text": "PRA JOGAR GTA 5",
+   "hl": true,
+   "w": [
+    25.176,
+    25.336,
+    25.577,
+    25.577
+   ]
+  },
+  {
+   "start": 26.257,
+   "end": 27.058,
+   "text": "DE NOVO",
+   "hl": false,
+   "w": [
+    26.257,
+    26.398
+   ]
+  },
+  {
+   "start": 27.058,
+   "end": 27.799,
+   "text": "E O CRIADOR",
+   "hl": false,
+   "w": [
+    27.058,
+    27.178,
+    27.238
+   ]
+  },
+  {
+   "start": 27.799,
+   "end": 28.64,
+   "text": "JÁ QUER LIBERTY",
+   "hl": false,
+   "w": [
+    27.799,
+    27.979,
+    28.219
+   ]
+  },
+  {
+   "start": 28.64,
+   "end": 29.281,
+   "text": "CITY",
+   "hl": false,
+   "w": [
+    28.64
+   ]
+  },
+  {
+   "start": 29.281,
+   "end": 30.282,
+   "text": "VOCÊ JOGARIA?",
+   "hl": false,
+   "w": [
+    29.281,
+    29.541
+   ]
+  },
+  {
+   "start": 30.282,
+   "end": 31.062,
+   "text": "COMENTA AÍ E",
+   "hl": false,
+   "w": [
+    30.282,
+    30.702,
+    30.962
+   ]
+  },
+  {
+   "start": 31.062,
+   "end": 31.653,
+   "text": "SEGUE O RADAR",
+   "hl": false,
+   "w": [
+    31.062,
+    31.303,
+    31.343
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "txt": "Mano,",
+   "falado": "Mano",
+   "tela": 0.03
+  },
+  {
+   "txt": "colocaram",
+   "falado": "colocaram",
+   "tela": 0.931
+  },
+  {
+   "txt": "Los",
+   "falado": "lós",
+   "tela": 1.592
+  },
+  {
+   "txt": "Santos",
+   "falado": "sân tos",
+   "tela": 1.892
+  },
+  {
+   "txt": "dentro",
+   "falado": "dentro",
+   "tela": 2.413
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 2.673
+  },
+  {
+   "txt": "GTA 6!",
+   "falado": "ge te a seis",
+   "tela": 2.793
+  },
+  {
+   "txt": "Alguém",
+   "falado": "Alguém",
+   "tela": 4.094
+  },
+  {
+   "txt": "postou",
+   "falado": "postou",
+   "tela": 4.395
+  },
+  {
+   "txt": "no",
+   "falado": "no",
+   "tela": 4.655
+  },
+  {
+   "txt": "Reddit",
+   "falado": "ré dit",
+   "tela": 4.795
+  },
+  {
+   "txt": "um",
+   "falado": "um",
+   "tela": 5.256
+  },
+  {
+   "txt": "vídeo",
+   "falado": "vídeo",
+   "tela": 5.336
+  },
+  {
+   "txt": "voando",
+   "falado": "voando",
+   "tela": 5.596
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 5.976
+  },
+  {
+   "txt": "helicóptero",
+   "falado": "helicóptero",
+   "tela": 6.036
+  },
+  {
+   "txt": "por",
+   "falado": "por",
+   "tela": 6.677
+  },
+  {
+   "txt": "cima",
+   "falado": "cima",
+   "tela": 6.837
+  },
+  {
+   "txt": "da",
+   "falado": "da",
+   "tela": 7.057
+  },
+  {
+   "txt": "cidade",
+   "falado": "cidade",
+   "tela": 7.178
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 7.538
+  },
+  {
+   "txt": "GTA 5,",
+   "falado": "ge te a cinco",
+   "tela": 7.638
+  },
+  {
+   "txt": "só",
+   "falado": "só",
+   "tela": 8.679
+  },
+  {
+   "txt": "que",
+   "falado": "que",
+   "tela": 8.839
+  },
+  {
+   "txt": "com",
+   "falado": "com",
+   "tela": 8.959
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 9.1
+  },
+  {
+   "txt": "iluminação",
+   "falado": "iluminação",
+   "tela": 9.14
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 9.82
+  },
+  {
+   "txt": "os",
+   "falado": "os",
+   "tela": 9.9
+  },
+  {
+   "txt": "gráficos",
+   "falado": "gráficos",
+   "tela": 10.04
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 10.581
+  },
+  {
+   "txt": "GTA 6.",
+   "falado": "ge te a seis",
+   "tela": 10.681
+  },
+  {
+   "txt": "Até",
+   "falado": "Até",
+   "tela": 11.842
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 12.143
+  },
+  {
+   "txt": "mapa",
+   "falado": "mapa",
+   "tela": 12.223
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 12.563
+  },
+  {
+   "txt": "menu",
+   "falado": "menu",
+   "tela": 12.663
+  },
+  {
+   "txt": "virou",
+   "falado": "virou",
+   "tela": 13.004
+  },
+  {
+   "txt": "Los",
+   "falado": "lós",
+   "tela": 13.264
+  },
+  {
+   "txt": "Santos.",
+   "falado": "sân tos",
+   "tela": 13.484
+  },
+  {
+   "txt": "A",
+   "falado": "A",
+   "tela": 14.325
+  },
+  {
+   "txt": "cidade",
+   "falado": "cidade",
+   "tela": 14.445
+  },
+  {
+   "txt": "ainda",
+   "falado": "ainda",
+   "tela": 14.805
+  },
+  {
+   "txt": "tá",
+   "falado": "tá",
+   "tela": 15.026
+  },
+  {
+   "txt": "vazia,",
+   "falado": "vazia",
+   "tela": 15.126
+  },
+  {
+   "txt": "sem",
+   "falado": "sem",
+   "tela": 15.847
+  },
+  {
+   "txt": "gente",
+   "falado": "gente",
+   "tela": 16.067
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 16.447
+  },
+  {
+   "txt": "sem",
+   "falado": "sem",
+   "tela": 16.527
+  },
+  {
+   "txt": "trânsito,",
+   "falado": "trânsito",
+   "tela": 16.727
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 17.448
+  },
+  {
+   "txt": "não",
+   "falado": "não",
+   "tela": 17.548
+  },
+  {
+   "txt": "tem",
+   "falado": "tem",
+   "tela": 17.749
+  },
+  {
+   "txt": "download.",
+   "falado": "download",
+   "tela": 17.909
+  },
+  {
+   "txt": "E",
+   "falado": "E",
+   "tela": 18.83
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 18.95
+  },
+  {
+   "txt": "detalhe:",
+   "falado": "detalhe",
+   "tela": 19.03
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 19.811
+  },
+  {
+   "txt": "GTA 6",
+   "falado": "ge te a seis",
+   "tela": 19.891
+  },
+  {
+   "txt": "nem",
+   "falado": "nem",
+   "tela": 20.692
+  },
+  {
+   "txt": "saiu",
+   "falado": "saiu",
+   "tela": 20.892
+  },
+  {
+   "txt": "oficialmente",
+   "falado": "oficialmente",
+   "tela": 21.212
+  },
+  {
+   "txt": "pra",
+   "falado": "pra",
+   "tela": 21.853
+  },
+  {
+   "txt": "PC.",
+   "falado": "pe ce",
+   "tela": 21.993
+  },
+  {
+   "txt": "Um",
+   "falado": "Um",
+   "tela": 22.834
+  },
+  {
+   "txt": "fã",
+   "falado": "fã",
+   "tela": 22.974
+  },
+  {
+   "txt": "brincou:",
+   "falado": "brincou",
+   "tela": 23.174
+  },
+  {
+   "txt": "esperei",
+   "falado": "esperei",
+   "tela": 23.935
+  },
+  {
+   "txt": "treze",
+   "falado": "treze",
+   "tela": 24.435
+  },
+  {
+   "txt": "anos",
+   "falado": "anos",
+   "tela": 24.896
+  },
+  {
+   "txt": "pra",
+   "falado": "pra",
+   "tela": 25.176
+  },
+  {
+   "txt": "jogar",
+   "falado": "jogar",
+   "tela": 25.336
+  },
+  {
+   "txt": "GTA 5",
+   "falado": "ge te a cinco",
+   "tela": 25.577
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 26.257
+  },
+  {
+   "txt": "novo.",
+   "falado": "novo",
+   "tela": 26.398
+  },
+  {
+   "txt": "E",
+   "falado": "E",
+   "tela": 27.058
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 27.178
+  },
+  {
+   "txt": "criador",
+   "falado": "criador",
+   "tela": 27.238
+  },
+  {
+   "txt": "já",
+   "falado": "já",
+   "tela": 27.799
+  },
+  {
+   "txt": "quer",
+   "falado": "quer",
+   "tela": 27.979
+  },
+  {
+   "txt": "Liberty",
+   "falado": "lí ber ti",
+   "tela": 28.219
+  },
+  {
+   "txt": "City.",
+   "falado": "ci ti",
+   "tela": 28.64
+  },
+  {
+   "txt": "Você",
+   "falado": "Você",
+   "tela": 29.281
+  },
+  {
+   "txt": "jogaria?",
+   "falado": "jogaria",
+   "tela": 29.541
+  },
+  {
+   "txt": "Comenta",
+   "falado": "Comenta",
+   "tela": 30.282
+  },
+  {
+   "txt": "aí",
+   "falado": "aí",
+   "tela": 30.702
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 30.962
+  },
+  {
+   "txt": "segue",
+   "falado": "segue",
+   "tela": 31.062
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 31.303
+  },
+  {
+   "txt": "Radar.",
+   "falado": "Radar",
+   "tela": 31.343
+  }
+ ]
+}

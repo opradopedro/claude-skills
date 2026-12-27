@@ -6543,17 +6543,30 @@
   "publicado": "2026-12-26T15:08:38Z",
   "legenda": "GTA 6 tem DOIS carros de Jurassic Park",
   "atual": {
-   "playCount": null,
-   "likeCount": null,
-   "commentCount": null,
+   "playCount": 129,
+   "likeCount": 5,
+   "commentCount": 0,
    "shares": 0,
    "saves": 2,
-   "avgWatchTimeMs": 7526,
-   "avgWatchedPct": 20.3,
-   "skipRate": 40.5,
+   "avgWatchTimeMs": 7445,
+   "avgWatchedPct": 20.1,
+   "skipRate": 40.7,
    "durationSeconds": 37,
-   "coletado": "2026-12-26T23:53Z",
-   "horas": 8.8
+   "coletado": "2026-12-27T23:52Z",
+   "horas": 32.7
+  },
+  "h24": {
+   "playCount": 129,
+   "likeCount": 5,
+   "commentCount": 0,
+   "shares": 0,
+   "saves": 2,
+   "avgWatchTimeMs": 7445,
+   "avgWatchedPct": 20.1,
+   "skipRate": 40.7,
+   "durationSeconds": 37,
+   "coletado": "2026-12-27T23:52Z",
+   "horas": 32.7
   }
  },
  "DhZA8EIOX3O": {
@@ -6667,17 +6680,81 @@
   "publicado": "2026-12-26T21:04:40+0000",
   "legenda": "GTA 6 na mira de 38 MIL médicos",
   "atual": {
-   "playCount": null,
-   "likeCount": null,
-   "commentCount": null,
+   "playCount": 1390,
+   "likeCount": 28,
+   "commentCount": 5,
+   "shares": 0,
+   "saves": 2,
+   "avgWatchTimeMs": 19839,
+   "avgWatchedPct": 47.2,
+   "skipRate": 34.8,
+   "durationSeconds": 42,
+   "coletado": "2026-12-27T23:52Z",
+   "horas": 26.8
+  },
+  "h24": {
+   "playCount": 1390,
+   "likeCount": 28,
+   "commentCount": 5,
+   "shares": 0,
+   "saves": 2,
+   "avgWatchTimeMs": 19839,
+   "avgWatchedPct": 47.2,
+   "skipRate": 34.8,
+   "durationSeconds": 42,
+   "coletado": "2026-12-27T23:52Z",
+   "horas": 26.8
+  }
+ },
+ "Dhd22bMu7Wt": {
+  "publicado": "2026-12-27T21:08:20.000Z",
+  "legenda": "GTA 6: ator do jogo disse que jogar videogame é PERDA DE TEMPO",
+  "atual": {
+   "playCount": 156,
+   "likeCount": 3,
+   "commentCount": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatchTimeMs": 23141,
+   "avgWatchedPct": 72.3,
+   "skipRate": 26.8,
+   "durationSeconds": 32,
+   "coletado": "2026-12-27T23:52Z",
+   "horas": 2.7
+  }
+ },
+ "DhdNrbjAOc5": {
+  "publicado": "2026-12-27T15:09:28.000Z",
+  "legenda": "Um youtuber rodou GTA 6 dentro de um TESTE DE GRAVIDEZ",
+  "atual": {
+   "playCount": 123,
+   "likeCount": 2,
+   "commentCount": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatchTimeMs": 8063,
+   "avgWatchedPct": 22.4,
+   "skipRate": 47,
+   "durationSeconds": 36,
+   "coletado": "2026-12-27T23:52Z",
+   "horas": 8.7
+  }
+ },
+ "DhbmaLWy0Ws": {
+  "publicado": "2026-12-27T00:06:12.000Z",
+  "legenda": "GTA 6 escondeu uma opção que a galera tava implorando",
+  "atual": {
+   "playCount": 132,
+   "likeCount": 1,
+   "commentCount": 0,
    "shares": 0,
    "saves": 1,
-   "avgWatchTimeMs": 19609,
-   "avgWatchedPct": 46.7,
-   "skipRate": 35.4,
-   "durationSeconds": 42,
-   "coletado": "2026-12-26T23:53Z",
-   "horas": 2.8
+   "avgWatchTimeMs": 10697,
+   "avgWatchedPct": 30.6,
+   "skipRate": 38.7,
+   "durationSeconds": 35,
+   "coletado": "2026-12-27T23:52Z",
+   "horas": 23.8
   }
  }
 }
