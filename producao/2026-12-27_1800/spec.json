@@ -1,0 +1,18 @@
+{
+ "audio": "voz.mp3",
+ "out": "radar_v214_gta6_ator_perda_de_tempo.mp4",
+ "text": "Mano, um ator de GTA 6 disse que jogar videogame é perda de tempo! O Michael Jai White, que faz o Kordell, o fisiculturista chefe de assalto de Vice City, falou numa entrevista que jogar game, pra um homem adulto, é a definição de tempo perdido. E o detalhe: ele passou quase três anos no projeto e nunca jogou um minuto de GTA 6. Achou que era um trampo de duas semanas, e virou captura de movimento, voz e até coreografia de luta. Ele tá certo ou viajou? Comenta aí e segue o Radar.",
+ "merge": {
+  "GTA 6": "GTA 6"
+ },
+ "index": "/home/claude/fabrica-de-paginas/radar-gta6/broll/index.json",
+ "tags": [
+  "cidade",
+  "noite",
+  "carro",
+  "praia",
+  "acao"
+ ],
+ "seed": 214,
+ "font": "../../assets/fonts/Anton.ttf"
+}
