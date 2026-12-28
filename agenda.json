@@ -4681,7 +4681,7 @@
   {
    "data": "2026-12-27",
    "hora": "21:00",
-   "status": "pendente",
+   "status": "postado",
    "pasta": "producao/2026-12-27_2100",
    "arquivo": "radar_v215_gta6_mod_los_santos.mp4",
    "formato": "corte",
@@ -4698,7 +4698,11 @@
     "tema": "mod Los Santos no GTA 6",
     "gancho": "Colocaram Los Santos dentro do GTA 6",
     "origem": "Dexerto 27/12"
-   }
+   },
+   "link": "https://www.instagram.com/reel/DheKhA0JcLQ/",
+   "postado_em": "2026-12-27T21:01-03:00",
+   "postId": "c202a1e0-c13b-4b01-8c55-99d3f81303db",
+   "ficha_tecnica": "32,1 s, voz Orus 0,932, checar_sync OK, fim sem chiado; print do mod (Dexerto/Reddit) em 5 cortes + clipes _320 _254 _229 _280 _300 _218 _260"
   }
  ]
 }
