@@ -6716,11 +6716,11 @@
    "shares": 0,
    "saves": 0,
    "avgWatchTimeMs": null,
-   "avgWatchedPct": 70.3,
-   "skipRate": 29.5,
+   "avgWatchedPct": null,
+   "skipRate": null,
    "durationSeconds": null,
-   "coletado": "2026-12-28T15:00Z",
-   "horas": 17.9
+   "coletado": "2026-12-28T20:51Z",
+   "horas": 23.7
   }
  },
  "DhdNrbjAOc5": {
@@ -6733,11 +6733,24 @@
    "shares": 0,
    "saves": 0,
    "avgWatchTimeMs": null,
-   "avgWatchedPct": 22.4,
-   "skipRate": 47,
+   "avgWatchedPct": null,
+   "skipRate": null,
    "durationSeconds": null,
-   "coletado": "2026-12-28T15:00Z",
-   "horas": 23.8
+   "coletado": "2026-12-28T20:51Z",
+   "horas": 29.7
+  },
+  "h24": {
+   "playCount": 123,
+   "likeCount": 2,
+   "commentCount": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": null,
+   "skipRate": null,
+   "durationSeconds": null,
+   "coletado": "2026-12-28T20:51Z",
+   "horas": 29.7
   }
  },
  "DhbmaLWy0Ws": {
@@ -6750,11 +6763,11 @@
    "shares": 0,
    "saves": 1,
    "avgWatchTimeMs": null,
-   "avgWatchedPct": 30.4,
-   "skipRate": 38.3,
+   "avgWatchedPct": null,
+   "skipRate": null,
    "durationSeconds": null,
-   "coletado": "2026-12-28T15:00Z",
-   "horas": 38.9
+   "coletado": "2026-12-28T20:51Z",
+   "horas": 44.8
   },
   "h24": {
    "playCount": 133,
@@ -6780,11 +6793,28 @@
    "shares": 0,
    "saves": 0,
    "avgWatchTimeMs": null,
-   "avgWatchedPct": 31.5,
-   "skipRate": 44.4,
+   "avgWatchedPct": null,
+   "skipRate": null,
    "durationSeconds": null,
-   "coletado": "2026-12-28T15:00Z",
-   "horas": 15.0
+   "coletado": "2026-12-28T20:51Z",
+   "horas": 20.9
+  }
+ },
+ "DhfybDdx5_h": {
+  "publicado": "2026-12-28T15:08:07+0000",
+  "legenda": "",
+  "atual": {
+   "playCount": 1284,
+   "likeCount": 29,
+   "commentCount": 1,
+   "shares": 4,
+   "saves": 1,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": null,
+   "skipRate": null,
+   "durationSeconds": null,
+   "coletado": "2026-12-28T20:51Z",
+   "horas": 5.7
   }
  }
 }

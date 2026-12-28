@@ -4765,6 +4765,31 @@
    "postado_em": "2026-12-28T12:10-03:00",
    "postId": "dc3d956c-8c27-422d-9758-8a8438db3bb8",
    "ficha_tecnica": "32,3 s, VOZ OK 0,944 de 1ª, checar_sync OK, fim mudo; clipes do banco; trocados _069 _236 _044 _049 _271 _105 _240 _290 (escuro/minimapa/HUD) por _160 _300 _140 _178 _280 _254 _229 _170"
+  },
+  {
+   "data": "2026-12-28",
+   "hora": "18:00",
+   "status": "postado",
+   "formato": "corte",
+   "tema": "Teoria: GTA 6 cortou aluguel de esconderijos. Imóveis CribCrash (paródia do Airbnb) espalhados por Leonida, um em Little Cuba, com móveis e cama mas sem dormir; post de u/LastLightthe24 em r/GTA 27/12 (apagado); outros acham que é p/ GTA Online; sem confirmação (Dexerto 28/12)",
+   "gancho": "A Rockstar cortou um recurso escondido do GTA 6",
+   "arquivo": "radar_v217_gta6_cribcrash_airbnb.mp4",
+   "pasta": "producao/2026-12-28_1800",
+   "capa": "O Airbnb que sumiu",
+   "capa_t": 1.0,
+   "capa_embutida": true,
+   "roteiro": "Mano, a galera acha que a Rockstar cortou um recurso escondido do GTA 6! Espalhados por Leonida, tem uns imóveis da CribCrash, uma paródia do Airbnb. Um deles fica em Little Cuba. Lá dentro tem móveis, tem cama arrumada, mas o Jason e a Lucia não conseguem dormir em nenhum. A teoria que bombou no Reddit: dava pra alugar esses lugares como esconderijo pelo mapa todo, e a Rockstar tirou. Outros acham que vai ser coisa do GTA Online. Você alugaria um esconderijo no GTA 6? Comenta aí e segue o Radar.",
+   "origem": "https://www.dexerto.com/gta/gta-6-players-think-airbnb-feature-was-scrapped-after-finding-clues-3439606/",
+   "postId": "7cdff28f-bb3c-4185-a8dc-7538a60dfed7",
+   "ficha": {
+    "formato": "corte",
+    "gancho": "A Rockstar cortou um recurso escondido do GTA 6",
+    "origem": "Dexerto 28/12 / r/GTA",
+    "tema": "CribCrash, o Airbnb cortado do GTA 6"
+   },
+   "ficha_tecnica": "32,0 s, VOZ OK 0,956 de 1ª, checar_sync OK, fim mudo; foto oficial (Lucia no celular na cama) do Dexerto + clipes; trocados _127 _383 _064 _186 _004 _156 _047 _290 _252 _201 por _300 _320 _254 lead.jpg _095 _229 _160 _280 _260 _170",
+   "link": "https://www.instagram.com/reel/DhgbMxuMM-k/",
+   "postado_em": "2026-12-28T18:08-03:00"
   }
  ]
 }

@@ -1,6 +1,6 @@
 # O que está funcionando no @radar.gta6br
 
-Atualizado em 28/12/2026 12:00 (Brasília) com 154 Reels com nota. Média geral: 59.1/100.
+Atualizado em 28/12/2026 17:51 (Brasília) com 151 Reels com nota. Média geral: 59.3/100.
 Gerado por `pipeline/aprendizado.py relatorio`; não editar à mão.
 
 Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% alcance.
@@ -10,381 +10,373 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 
 | Opção | Posts | Média | Ajustada | |
 |---|---|---|---|---|
-| corte | 151 | 59.6 | 59.6 |  |
-| painel | 3 | 32.4 | 43.1 | pausado |
+| corte | 148 | 59.9 | 59.9 |  |
+| painel | 3 | 32.4 | 43.2 | pausado |
 
 ## Tema
 
 | Opção | Posts | Média | Ajustada | |
 |---|---|---|---|---|
-| NPC imortal do sniper (easter egg de terror) | 1 | 77.5 | 65.2 |  |
-| modelo real da capa (bastidores da arte) | 1 | 76.8 | 65.0 |  |
-| podcast Final Act: destino de Michael, Franklin e Trevor | 1 | 76.9 | 65.0 |  |
-| combate não letal / jogar GTA 6 sem matar | 1 | 76.4 | 64.8 |  |
-| mecanica/polemica: sem replay de missao | 1 | 76.3 | 64.8 |  |
-| recursos cortados de GTA 6 | 1 | 76.3 | 64.8 |  |
-| Preso dizendo ser o Jason Duval | 1 | 76.0 | 64.7 |  |
-| briga de casal: ex ligou pra polícia por GTA 6 na conta Xbox | 1 | 74.8 | 64.3 |  |
-| Igor Sarzynski, diretor criativo de Cyberpunk 2 (Project Orion, CD Projekt Red), postou no Bluesky que GTA 6 deu 'depressão de dev de mundo aberto', chamou o jogo de 'provavelmente a maior conquista artística da história' (escala, densidade, coerência, cuidado) e brincou 'Cyberpunk 2 está cancelado, vou varrer folhas no quintal'; depois disse que o time faz algo com sabor próprio; o jogo segue em produção (GTA BOOM 23/11) | 1 | 74.5 | 64.2 |  |
-| premiacao | 1 | 73.2 | 63.8 |  |
-| personagens/polemica | 1 | 73.0 | 63.7 |  |
-| personagens/historia | 1 | 72.8 | 63.6 |  |
-| polemica | 1 | 72.3 | 63.5 |  |
-| bastidores: elenco e sigilo da Rockstar | 1 | 72.5 | 63.5 |  |
-| bastidores/desenvolvimento | 2 | 67.7 | 63.4 |  |
-| horário de lançamento: meia-noite local, Nova Zelândia 16 h antes do Brasil | 1 | 72.1 | 63.4 |  |
-| notas/reviews: 99 no Metacritic | 1 | 72.1 | 63.4 |  |
-| polícia real x GTA 6 / chamados caíram | 1 | 71.9 | 63.3 |  |
-| famoso jogando GTA 6 | 1 | 71.5 | 63.2 |  |
-| profecia viral: internet acaba 2 dias antes de GTA 6 | 1 | 71.3 | 63.1 |  |
-| bastidores | 5 | 64.6 | 63.0 |  |
-| noticia/vazamentos | 1 | 70.9 | 63.0 |  |
-| GTA 6 pode perder o GOTY no The Game Awards pelo calendário | 1 | 71.0 | 63.0 |  |
-| jogar GTA 6 de graça (PlayMyPS5) | 1 | 70.5 | 62.9 |  |
-| alerta/utilidade | 3 | 65.3 | 62.8 |  |
-| prévia Edge: mapa cedo, combustível, transporte | 1 | 70.2 | 62.8 |  |
-| curiosidade/marketing | 2 | 66.3 | 62.7 |  |
-| mecanica/polemica: cheats so depois de zerar | 1 | 70.0 | 62.7 |  |
-| 2ª atualização de GTA 6 arruma a chuva | 1 | 70.0 | 62.7 |  |
-| gameplay | 2 | 66.2 | 62.6 |  |
-| recorde de pré-venda na PlayStation Store + recursos do PS5 Pro | 1 | 69.8 | 62.6 |  |
-| easter egg Scarface / arma secreta Little Friend W-10 | 1 | 69.3 | 62.5 |  |
-| curiosidade/economia | 1 | 69.0 | 62.4 |  |
-| noticia/mercado | 1 | 68.5 | 62.2 |  |
-| classificação etária 18+ no mundo todo e crítica da USK | 1 | 68.0 | 62.0 |  |
-| Miami-Dade aprova acordo de US$ 3,9 mi com a Rockstar (luzes no aeroporto, metrô, semáforos) | 1 | 67.6 | 61.9 |  |
-| easter egg do palhaço assassino no elevador do Haymarket | 1 | 67.6 | 61.9 |  |
-| polemica/censura | 1 | 67.2 | 61.8 |  |
-| preco_compra | 2 | 64.3 | 61.7 |  |
-| pré-download oficial dia 10 e 212 GB | 1 | 66.8 | 61.6 |  |
-| polêmica: médicos x violência em hospitais | 1 | 66.3 | 61.5 |  |
-| lista/personagens | 1 | 66.0 | 61.4 |  |
-| sistema de nojo e NPCs com memória | 1 | 65.7 | 61.3 |  |
-| possível censura do GTA 6 no Japão (CERO Z sem aviso de sexo/drogas, download menor) | 1 | 65.9 | 61.3 |  |
-| tecnico/console | 1 | 65.8 | 61.3 |  |
-| bastidores: música/rádios e dinheiro | 1 | 65.8 | 61.3 |  |
-| fã aluga hotel 1 semana p/ jogar GTA 6 sozinho (esposa acha traição) | 1 | 64.9 | 61.0 |  |
-| Take-Two: pré-venda do GTA 6 muito acima do esperado (resultado do trimestre, 09/11) | 1 | 64.6 | 60.9 |  |
-| curiosidade/numeros | 2 | 62.8 | 60.9 |  |
-| gameplay/mecanica | 1 | 64.3 | 60.8 |  |
-| marca/humor | 1 | 64.3 | 60.8 |  |
-| gameplay/mapa | 1 | 63.7 | 60.6 |  |
-| teoria | 1 | 63.5 | 60.5 |  |
-| bastidor de dublagem / celebridade no jogo | 1 | 63.3 | 60.5 |  |
-| regra contra spoiler do final / política de vídeos da Rockstar | 1 | 63.1 | 60.4 |  |
-| Sony + Back Market recompram PS5 usado por até US$ 400 antes do GTA 6 | 1 | 62.2 | 60.1 |  |
-| pesquisa: do que os fãs abririam mão por GTA 6 antes (pet, sexo, bebida) | 1 | 61.8 | 60.0 |  |
-| curiosidade/dinheiro | 1 | 61.2 | 59.8 |  |
-| rumor/elenco | 1 | 61.0 | 59.7 |  |
-| Grotti Cheetah real (Ferrari Testarossa da West Coast Customs) à venda por £1 milhão na Selfridges | 1 | 60.9 | 59.7 |  |
-| curiosidade/streamer | 1 | 61.0 | 59.7 |  |
-| Perfil Criminal / sistema de moral | 1 | 60.3 | 59.5 |  |
-| PC: ex-diretor da Rockstar diz que porte feito por fãs com IA pode encurtar a espera do PC | 1 | 60.5 | 59.5 |  |
-| votação de sindicato dos funcionários da Rockstar UK na semana do lançamento | 1 | 60.3 | 59.5 |  |
-| imagens oficiais novas: Galeria de Lançamento (39 screenshots, 05/11) | 1 | 60.2 | 59.4 |  |
-| pc | 1 | 59.6 | 59.2 |  |
-| recorde de intenção de compra (Circana) | 1 | 59.5 | 59.2 |  |
-| GTA 6 a 30 FPS em todos os consoles, inclusive PS5 Pro (polêmica de desempenho) | 1 | 58.6 | 58.9 |  |
-| noticia/polemica | 3 | 58.7 | 58.8 |  |
-| polícia inglesa zoa motorista que vai passar o lançamento do GTA 6 preso | 1 | 57.9 | 58.7 |  |
-| Arion Kurtaj (21, Lapsus$), autor do vazamento de GTA 6 em 2022 (~90 vídeos do jogo inacabado, prejuízo de ~US$ 5 mi à Rockstar), foi condenado a 7 anos em 23/11 no Woolwich Crown Court (Londres) e saiu no mesmo dia em liberdade condicional: juiz descontou 2 anos de internação em hospital psiquiátrico de segurança e o tempo preso; ordem de 5 anos restringe internet e proíbe Discord e Telegram; o jogo tirou 99 no Metacritic (GTA BOOM 24/11, BBC, The Record) | 1 | 58.1 | 58.7 |  |
-| historia | 1 | 57.8 | 58.6 |  |
-| lancamento | 1 | 57.7 | 58.6 |  |
-| bastidores/curiosidade | 1 | 57.6 | 58.6 |  |
-| caixa Vice City Collection de US$ 399 sem o jogo (polêmica de preço) | 1 | 57.5 | 58.5 |  |
-| Michael Jai White (Kordell, fisiculturista chefe de assalto de Vice City) diz à VladTV que jogar videogame, para homem adulto, é 'a definição de tempo perdido'; quase 3 anos no projeto e nunca jogou GTA 6; achou que seria trabalho de 2 semanas e virou mocap, voz e coreografia de luta (Dexerto 27/12) | 1 | 57.1 | 58.4 |  |
-| boate NINE1NINE de verdade em Miami | 1 | 56.9 | 58.3 |  |
-| milionário faz a conta: GTA 6 economiza US$ 5 mil | 1 | 56.8 | 58.3 |  |
-| GTA 6 no PC em 6-7 meses segundo Pachter | 1 | 56.5 | 58.2 |  |
-| Take-Two (DMCA de 24/11 publicado pelo GitHub) derrubou o Leonida, projeto de recompilação para rodar no Windows a build de Xbox de GTA 6 que vazou (Cyberleek, build 1.0.2.1; .exe saiu 23/11): repositório ItsNotRexed e 2.900+ forks, 3.007 repositórios bloqueados; modders fizeram o jogo abrir no PC até os menus de configuração em poucas horas; Take-Two chamou de obra derivada e disse que o aviso de 'sem arquivos do jogo' era 'intencionalmente enganoso'; Rockstar não anunciou versão de PC (heise 25/11, GamesRadar) | 1 | 56.6 | 58.2 |  |
-| easter egg carros Jurassic Park | 1 | 56.5 | 58.2 |  |
-| novidade oficial | 1 | 56.3 | 58.1 |  |
-| gameplay/sistemas | 1 | 56.1 | 58.1 |  |
-| pré-venda: Vintage Vice City Pack, último bônus, prazo 20/11 | 1 | 55.7 | 57.9 |  |
-| vendas/numeros: 7,7 mi de reservas e US$ 751 mi (Sensor Tower 03/11) | 1 | 55.3 | 57.8 |  |
-| vendas/numeros: previsão de 45 mi no lançamento (Piper Sandler) x 7,7 mi de reservas | 1 | 55.4 | 57.8 |  |
-| trailer | 3 | 56.7 | 57.6 |  |
-| noticia/review | 2 | 56.1 | 57.6 |  |
-| Take-Two confirma GTA 6 pronto (desenvolvimento acabou) + pré-download começou (209,8 GB no PS5) | 1 | 53.7 | 57.3 |  |
-| musica/trilha | 2 | 55.2 | 57.1 |  |
-| evento oficial: festival de música do GTA 6 em Miami | 1 | 53.2 | 57.1 |  |
-| GTA 6 derrubando console velho (superaquecimento) | 1 | 53.2 | 57.1 |  |
-| noticia/recorde | 1 | 52.5 | 56.9 |  |
-| patch: opção escondida de vinheta | 1 | 52.5 | 56.9 |  |
-| curiosidade/comunidade | 1 | 51.9 | 56.7 |  |
-| gameplay/policia | 1 | 51.4 | 56.5 |  |
-| mídia física: caixas nas lojas, 230 GB no verso e ícone online | 1 | 51.3 | 56.5 |  |
-| marketing/polemica | 1 | 51.3 | 56.5 |  |
-| vazamentos | 2 | 53.8 | 56.4 |  |
-| tênis Nike x Travis Scott de GTA 6 (vazamento) | 1 | 50.4 | 56.2 |  |
-| recordes de venda física na Europa sem disco | 1 | 50.2 | 56.1 |  |
-| mapa | 1 | 49.2 | 55.8 |  |
-| piloto desenha a arte do GTA VI no céu com a rota do avião | 1 | 49.4 | 55.8 |  |
-| marketing/mundo real | 1 | 48.5 | 55.5 |  |
-| evento/lancamento | 2 | 51.7 | 55.4 |  |
-| noticias | 5 | 53.5 | 55.1 |  |
-| Miami Heat vira Vice City em 18/11 (véspera do GTA 6) | 1 | 47.0 | 55.0 |  |
-| Rockstar lançou de surpresa em 23/11 a Deluxe Edition de Grand Theft Auto VI: The Album (Atlantic Records), com 23 faixas novas; Anitta tem a faixa 'Touch & Go'; também Travis Scott (abre com 'Burn This Shit Down'), Offset, Latto, Kodak Black, 21 Savage; com o álbum normal de 20/11 (34 faixas) são 57; só streaming, não destrava nada no jogo; trilha original do Justice em 11/12 (GTA BOOM 23/11) | 1 | 47.0 | 55.0 |  |
-| console_tecnico | 2 | 48.9 | 54.0 |  |
-| chefe da Take-Two fala de pirataria antes do GTA 6 | 1 | 43.5 | 53.9 |  |
-| vendas/numeros | 4 | 51.2 | 53.8 |  |
-| gameplay novo no South Park (cena real) | 1 | 43.3 | 53.8 |  |
-| gameplay/bastidores | 2 | 48.2 | 53.7 |  |
-| especialistas reais analisam detalhes do jogo | 1 | 42.9 | 53.7 |  |
-| evento/crossover | 1 | 42.5 | 53.5 |  |
-| GTA 6 x Hollywood (Jogos Vorazes) | 1 | 41.1 | 53.1 |  |
-| mod Los Santos no GTA 6 | 1 | 39.9 | 52.7 |  |
-| marketing | 2 | 46.2 | 52.6 |  |
-| Baleia que explode em GTA 6 | 1 | 37.9 | 52.0 |  |
-| GTA 6 num teste de gravidez | 1 | 37.1 | 51.7 |  |
-| mito | 1 | 35.0 | 51.0 |  |
-| Premiê da Grécia, Kyriakos Mitsotakis, sugeriu no TikTok (20/11) pedir GTA 6 de Natal aos avós ao divulgar auxílio de 400 euros para 2 mi de aposentados, com logo e música do jogo; GTA 6 é PEGI 18 e o governo quer limitar rede social para menores de 15; PASOK criticou no mesmo dia e o ex-premiê Alexis Tsipras pediu aos avós que não comprem (GTA BOOM 23/11) | 1 | 33.3 | 50.5 |  |
-| marketing/bastidores | 1 | 26.1 | 48.1 |  |
-| álbum de GTA 6 em 1º na Billboard 200 | 1 | 25.9 | 48.0 |  |
-| criadores/streamers | 1 | 17.1 | 45.1 |  |
+| NPC imortal do sniper (easter egg de terror) | 1 | 77.5 | 65.4 |  |
+| modelo real da capa (bastidores da arte) | 1 | 76.8 | 65.2 |  |
+| podcast Final Act: destino de Michael, Franklin e Trevor | 1 | 76.9 | 65.2 |  |
+| combate não letal / jogar GTA 6 sem matar | 1 | 76.4 | 65.0 |  |
+| mecanica/polemica: sem replay de missao | 1 | 76.3 | 65.0 |  |
+| recursos cortados de GTA 6 | 1 | 76.3 | 65.0 |  |
+| Preso dizendo ser o Jason Duval | 1 | 76.0 | 64.9 |  |
+| briga de casal: ex ligou pra polícia por GTA 6 na conta Xbox | 1 | 74.8 | 64.5 |  |
+| Igor Sarzynski, diretor criativo de Cyberpunk 2 (Project Orion, CD Projekt Red), postou no Bluesky que GTA 6 deu 'depressão de dev de mundo aberto', chamou o jogo de 'provavelmente a maior conquista artística da história' (escala, densidade, coerência, cuidado) e brincou 'Cyberpunk 2 está cancelado, vou varrer folhas no quintal'; depois disse que o time faz algo com sabor próprio; o jogo segue em produção (GTA BOOM 23/11) | 1 | 74.5 | 64.4 |  |
+| premiacao | 1 | 73.2 | 64.0 |  |
+| personagens/polemica | 1 | 73.0 | 63.9 |  |
+| personagens/historia | 1 | 72.8 | 63.8 |  |
+| polemica | 1 | 72.3 | 63.7 |  |
+| bastidores: elenco e sigilo da Rockstar | 1 | 72.5 | 63.7 |  |
+| horário de lançamento: meia-noite local, Nova Zelândia 16 h antes do Brasil | 1 | 72.1 | 63.6 |  |
+| notas/reviews: 99 no Metacritic | 1 | 72.1 | 63.6 |  |
+| bastidores/desenvolvimento | 2 | 67.7 | 63.5 |  |
+| polícia real x GTA 6 / chamados caíram | 1 | 71.9 | 63.5 |  |
+| famoso jogando GTA 6 | 1 | 71.5 | 63.4 |  |
+| profecia viral: internet acaba 2 dias antes de GTA 6 | 1 | 71.3 | 63.3 |  |
+| noticia/vazamentos | 1 | 70.9 | 63.2 |  |
+| GTA 6 pode perder o GOTY no The Game Awards pelo calendário | 1 | 71.0 | 63.2 |  |
+| bastidores | 5 | 64.6 | 63.1 |  |
+| jogar GTA 6 de graça (PlayMyPS5) | 1 | 70.5 | 63.1 |  |
+| prévia Edge: mapa cedo, combustível, transporte | 1 | 70.2 | 63.0 |  |
+| alerta/utilidade | 3 | 65.3 | 62.9 |  |
+| mecanica/polemica: cheats so depois de zerar | 1 | 70.0 | 62.9 |  |
+| 2ª atualização de GTA 6 arruma a chuva | 1 | 70.0 | 62.9 |  |
+| gameplay | 2 | 66.2 | 62.8 |  |
+| curiosidade/marketing | 2 | 66.3 | 62.8 |  |
+| recorde de pré-venda na PlayStation Store + recursos do PS5 Pro | 1 | 69.8 | 62.8 |  |
+| easter egg Scarface / arma secreta Little Friend W-10 | 1 | 69.3 | 62.7 |  |
+| curiosidade/economia | 1 | 69.0 | 62.6 |  |
+| noticia/mercado | 1 | 68.5 | 62.4 |  |
+| classificação etária 18+ no mundo todo e crítica da USK | 1 | 68.0 | 62.2 |  |
+| Miami-Dade aprova acordo de US$ 3,9 mi com a Rockstar (luzes no aeroporto, metrô, semáforos) | 1 | 67.6 | 62.1 |  |
+| easter egg do palhaço assassino no elevador do Haymarket | 1 | 67.6 | 62.1 |  |
+| polemica/censura | 1 | 67.2 | 62.0 |  |
+| preco_compra | 2 | 64.3 | 61.8 |  |
+| pré-download oficial dia 10 e 212 GB | 1 | 66.8 | 61.8 |  |
+| polêmica: médicos x violência em hospitais | 1 | 66.3 | 61.7 |  |
+| lista/personagens | 1 | 66.0 | 61.6 |  |
+| sistema de nojo e NPCs com memória | 1 | 65.7 | 61.5 |  |
+| possível censura do GTA 6 no Japão (CERO Z sem aviso de sexo/drogas, download menor) | 1 | 65.9 | 61.5 |  |
+| tecnico/console | 1 | 65.8 | 61.5 |  |
+| bastidores: música/rádios e dinheiro | 1 | 65.8 | 61.5 |  |
+| fã aluga hotel 1 semana p/ jogar GTA 6 sozinho (esposa acha traição) | 1 | 64.9 | 61.2 |  |
+| Take-Two: pré-venda do GTA 6 muito acima do esperado (resultado do trimestre, 09/11) | 1 | 64.6 | 61.1 |  |
+| curiosidade/numeros | 2 | 62.8 | 61.1 |  |
+| gameplay/mecanica | 1 | 64.3 | 61.0 |  |
+| marca/humor | 1 | 64.3 | 61.0 |  |
+| gameplay/mapa | 1 | 63.7 | 60.8 |  |
+| teoria | 1 | 63.5 | 60.7 |  |
+| bastidor de dublagem / celebridade no jogo | 1 | 63.3 | 60.7 |  |
+| regra contra spoiler do final / política de vídeos da Rockstar | 1 | 63.1 | 60.6 |  |
+| Sony + Back Market recompram PS5 usado por até US$ 400 antes do GTA 6 | 1 | 62.2 | 60.3 |  |
+| pesquisa: do que os fãs abririam mão por GTA 6 antes (pet, sexo, bebida) | 1 | 61.8 | 60.2 |  |
+| curiosidade/dinheiro | 1 | 61.2 | 60.0 |  |
+| rumor/elenco | 1 | 61.0 | 59.9 |  |
+| Grotti Cheetah real (Ferrari Testarossa da West Coast Customs) à venda por £1 milhão na Selfridges | 1 | 60.9 | 59.9 |  |
+| curiosidade/streamer | 1 | 61.0 | 59.9 |  |
+| Perfil Criminal / sistema de moral | 1 | 60.3 | 59.7 |  |
+| PC: ex-diretor da Rockstar diz que porte feito por fãs com IA pode encurtar a espera do PC | 1 | 60.5 | 59.7 |  |
+| votação de sindicato dos funcionários da Rockstar UK na semana do lançamento | 1 | 60.3 | 59.7 |  |
+| imagens oficiais novas: Galeria de Lançamento (39 screenshots, 05/11) | 1 | 60.2 | 59.6 |  |
+| pc | 1 | 59.6 | 59.4 |  |
+| recorde de intenção de compra (Circana) | 1 | 59.5 | 59.4 |  |
+| GTA 6 a 30 FPS em todos os consoles, inclusive PS5 Pro (polêmica de desempenho) | 1 | 58.6 | 59.1 |  |
+| noticia/polemica | 3 | 58.7 | 58.9 |  |
+| polícia inglesa zoa motorista que vai passar o lançamento do GTA 6 preso | 1 | 57.9 | 58.9 |  |
+| Arion Kurtaj (21, Lapsus$), autor do vazamento de GTA 6 em 2022 (~90 vídeos do jogo inacabado, prejuízo de ~US$ 5 mi à Rockstar), foi condenado a 7 anos em 23/11 no Woolwich Crown Court (Londres) e saiu no mesmo dia em liberdade condicional: juiz descontou 2 anos de internação em hospital psiquiátrico de segurança e o tempo preso; ordem de 5 anos restringe internet e proíbe Discord e Telegram; o jogo tirou 99 no Metacritic (GTA BOOM 24/11, BBC, The Record) | 1 | 58.1 | 58.9 |  |
+| historia | 1 | 57.8 | 58.8 |  |
+| lancamento | 1 | 57.7 | 58.8 |  |
+| bastidores/curiosidade | 1 | 57.6 | 58.8 |  |
+| caixa Vice City Collection de US$ 399 sem o jogo (polêmica de preço) | 1 | 57.5 | 58.7 |  |
+| boate NINE1NINE de verdade em Miami | 1 | 56.9 | 58.5 |  |
+| milionário faz a conta: GTA 6 economiza US$ 5 mil | 1 | 56.8 | 58.5 |  |
+| GTA 6 no PC em 6-7 meses segundo Pachter | 1 | 56.5 | 58.4 |  |
+| Take-Two (DMCA de 24/11 publicado pelo GitHub) derrubou o Leonida, projeto de recompilação para rodar no Windows a build de Xbox de GTA 6 que vazou (Cyberleek, build 1.0.2.1; .exe saiu 23/11): repositório ItsNotRexed e 2.900+ forks, 3.007 repositórios bloqueados; modders fizeram o jogo abrir no PC até os menus de configuração em poucas horas; Take-Two chamou de obra derivada e disse que o aviso de 'sem arquivos do jogo' era 'intencionalmente enganoso'; Rockstar não anunciou versão de PC (heise 25/11, GamesRadar) | 1 | 56.6 | 58.4 |  |
+| easter egg carros Jurassic Park | 1 | 56.5 | 58.4 |  |
+| novidade oficial | 1 | 56.3 | 58.3 |  |
+| gameplay/sistemas | 1 | 56.1 | 58.3 |  |
+| pré-venda: Vintage Vice City Pack, último bônus, prazo 20/11 | 1 | 55.7 | 58.1 |  |
+| vendas/numeros: 7,7 mi de reservas e US$ 751 mi (Sensor Tower 03/11) | 1 | 55.3 | 58.0 |  |
+| vendas/numeros: previsão de 45 mi no lançamento (Piper Sandler) x 7,7 mi de reservas | 1 | 55.4 | 58.0 |  |
+| trailer | 3 | 56.7 | 57.7 |  |
+| noticia/review | 2 | 56.1 | 57.7 |  |
+| Take-Two confirma GTA 6 pronto (desenvolvimento acabou) + pré-download começou (209,8 GB no PS5) | 1 | 53.7 | 57.5 |  |
+| musica/trilha | 2 | 55.2 | 57.3 |  |
+| evento oficial: festival de música do GTA 6 em Miami | 1 | 53.2 | 57.3 |  |
+| GTA 6 derrubando console velho (superaquecimento) | 1 | 53.2 | 57.3 |  |
+| noticia/recorde | 1 | 52.5 | 57.1 |  |
+| patch: opção escondida de vinheta | 1 | 52.5 | 57.1 |  |
+| curiosidade/comunidade | 1 | 51.9 | 56.9 |  |
+| gameplay/policia | 1 | 51.4 | 56.7 |  |
+| mídia física: caixas nas lojas, 230 GB no verso e ícone online | 1 | 51.3 | 56.7 |  |
+| marketing/polemica | 1 | 51.3 | 56.7 |  |
+| vazamentos | 2 | 53.8 | 56.6 |  |
+| tênis Nike x Travis Scott de GTA 6 (vazamento) | 1 | 50.4 | 56.4 |  |
+| recordes de venda física na Europa sem disco | 1 | 50.2 | 56.3 |  |
+| mapa | 1 | 49.2 | 56.0 |  |
+| piloto desenha a arte do GTA VI no céu com a rota do avião | 1 | 49.4 | 56.0 |  |
+| marketing/mundo real | 1 | 48.5 | 55.7 |  |
+| evento/lancamento | 2 | 51.7 | 55.5 |  |
+| noticias | 5 | 53.5 | 55.2 |  |
+| Miami Heat vira Vice City em 18/11 (véspera do GTA 6) | 1 | 47.0 | 55.2 |  |
+| Rockstar lançou de surpresa em 23/11 a Deluxe Edition de Grand Theft Auto VI: The Album (Atlantic Records), com 23 faixas novas; Anitta tem a faixa 'Touch & Go'; também Travis Scott (abre com 'Burn This Shit Down'), Offset, Latto, Kodak Black, 21 Savage; com o álbum normal de 20/11 (34 faixas) são 57; só streaming, não destrava nada no jogo; trilha original do Justice em 11/12 (GTA BOOM 23/11) | 1 | 47.0 | 55.2 |  |
+| console_tecnico | 2 | 48.9 | 54.1 |  |
+| chefe da Take-Two fala de pirataria antes do GTA 6 | 1 | 43.5 | 54.1 |  |
+| gameplay novo no South Park (cena real) | 1 | 43.3 | 54.0 |  |
+| vendas/numeros | 4 | 51.2 | 53.9 | pausado |
+| especialistas reais analisam detalhes do jogo | 1 | 42.9 | 53.9 |  |
+| gameplay/bastidores | 2 | 48.2 | 53.8 |  |
+| evento/crossover | 1 | 42.5 | 53.7 |  |
+| GTA 6 x Hollywood (Jogos Vorazes) | 1 | 41.1 | 53.3 |  |
+| marketing | 2 | 46.2 | 52.8 |  |
+| Baleia que explode em GTA 6 | 1 | 37.9 | 52.2 |  |
+| mito | 1 | 35.0 | 51.2 |  |
+| Premiê da Grécia, Kyriakos Mitsotakis, sugeriu no TikTok (20/11) pedir GTA 6 de Natal aos avós ao divulgar auxílio de 400 euros para 2 mi de aposentados, com logo e música do jogo; GTA 6 é PEGI 18 e o governo quer limitar rede social para menores de 15; PASOK criticou no mesmo dia e o ex-premiê Alexis Tsipras pediu aos avós que não comprem (GTA BOOM 23/11) | 1 | 33.3 | 50.7 |  |
+| marketing/bastidores | 1 | 26.1 | 48.3 |  |
+| álbum de GTA 6 em 1º na Billboard 200 | 1 | 25.9 | 48.2 |  |
+| criadores/streamers | 1 | 17.1 | 45.3 |  |
 
 ## Gancho
 
 | Opção | Posts | Média | Ajustada | |
 |---|---|---|---|---|
-| bônus de pré-venda virou DLC paga de US$ 4,99 um dia depois do lançamento | 1 | 77.5 | 65.2 |  |
-| GTA 6 tem um NPC que não morre e caça você pela mira do sniper | 1 | 77.5 | 65.2 |  |
-| a mina da capa de GTA 6 é de verdade | 1 | 76.8 | 65.0 |  |
-| GTA 6 finalmente contou o que aconteceu com Michael, Franklin e Trevor | 1 | 76.9 | 65.0 |  |
-| numero gigante (8 horas) + comparação com Fortnite | 1 | 76.6 | 64.9 |  |
-| dá pra fazer um assalto em GTA 6 sem matar ninguém | 1 | 76.4 | 64.8 |  |
-| GTA 6 não deixa você jogar de novo uma missão | 1 | 76.3 | 64.8 |  |
-| um cara foi preso nos Estados Unidos dizendo que era o Jason Duval, de GTA 6 | 1 | 76.0 | 64.7 |  |
-| O diretor de Cyberpunk 2 viu GTA 6 e disse que o jogo dele foi cancelado | 1 | 74.5 | 64.2 |  |
-| meme famoso entrou no jogo | 1 | 73.0 | 63.7 |  |
-| retorno de personagem | 1 | 72.8 | 63.6 |  |
-| historia_emocional | 1 | 72.5 | 63.5 |  |
-| tem gente que vai jogar 16 horas antes de você | 1 | 72.1 | 63.4 |  |
-| GTA 6 acabou de tirar 99 no Metacritic | 1 | 72.1 | 63.4 |  |
-| um brasileiro jurou que a internet vai acabar dois dias antes do GTA 6 | 1 | 71.3 | 63.1 |  |
-| GTA 6 pode perder o Jogo do Ano | 1 | 71.0 | 63.0 |  |
-| pegadinha | 1 | 70.5 | 62.9 |  |
-| em GTA 6 você não vai poder usar código de trapaça logo de cara | 1 | 70.0 | 62.7 |  |
-| saiu a segunda atualização de GTA 6 e a chuva finalmente tá do jeito certo | 1 | 70.0 | 62.7 |  |
-| GTA 6 quebrou recorde antes de sair | 1 | 69.8 | 62.6 |  |
-| GTA 6 tem uma arma secreta escondida num motel | 1 | 69.3 | 62.5 |  |
-| noticia | 5 | 63.1 | 62.0 |  |
-| GTA 6 é proibido pra menor de dezoito no mundo inteiro | 1 | 68.0 | 62.0 |  |
-| GTA 6 tem um easter egg de palhaço assassino escondido num elevador | 1 | 67.6 | 61.9 |  |
-| censura bizarra | 1 | 67.2 | 61.8 |  |
-| a Rockstar confirmou: GTA 6 vai pedir até 212 gigas | 1 | 66.8 | 61.6 |  |
-| 38 mil médicos querem que a Rockstar mude GTA 6 | 1 | 66.3 | 61.5 |  |
-| ex-pesquisador revela pesquisa nível espionagem | 1 | 66.0 | 61.4 |  |
-| numero gigante | 1 | 66.2 | 61.4 |  |
-| GTA 6 pode chegar cortado no Japão | 1 | 65.9 | 61.3 |  |
-| truque do Quick Resume destrava o FPS de GTA 6 no Xbox, mas o Jason anda em dobro | 1 | 65.8 | 61.3 |  |
-| numero_chocante | 1 | 65.8 | 61.3 |  |
-| pergunta | 11 | 61.4 | 61.0 |  |
-| votacao | 1 | 64.9 | 61.0 |  |
-| polêmica | 1 | 64.9 | 61.0 |  |
-| GTA 6 tá vendendo mais do que a própria Take-Two esperava | 1 | 64.6 | 60.9 |  |
-| absurdo | 1 | 64.3 | 60.8 |  |
-| se você pensa em postar o final de GTA 6, para tudo | 1 | 63.1 | 60.4 |  |
-| a Sony quer comprar o seu PS5 usado antes do GTA 6 sair | 1 | 62.2 | 60.1 |  |
-| tem gente que largaria o próprio pet por uma semana de GTA 6 antes de todo mundo | 1 | 61.8 | 60.0 |  |
-| GTA 6 virou carro de verdade | 1 | 60.9 | 59.7 |  |
-| IShowSpeed zerou GTA 6 em 52 h sem dormir e perdeu o save de 98% | 1 | 61.0 | 59.7 |  |
-| GTA 6 vai te julgar por cada crime | 1 | 60.3 | 59.5 |  |
-| um ex-diretor da Rockstar acha que a IA pode adiantar o GTA 6 no PC | 1 | 60.5 | 59.5 |  |
-| GTA 6 sai em 1 semana e os funcionários da Rockstar tão votando por um sindicato | 1 | 60.3 | 59.5 |  |
-| numero chocante | 6 | 59.6 | 59.4 |  |
-| rumor + oficial | 1 | 60.0 | 59.4 |  |
-| 39 imagens novas hoje | 1 | 60.2 | 59.4 |  |
-| curiosidade_real | 3 | 59.4 | 59.2 |  |
-| comparacao | 4 | 58.9 | 58.9 |  |
-| polemica | 3 | 58.8 | 58.9 |  |
-| GTA 6 vai rodar a 30 FPS até no PS5 Pro | 1 | 58.6 | 58.9 |  |
-| a polícia zoou um cara que vai passar o lançamento do GTA 6 na cadeia | 1 | 57.9 | 58.7 |  |
-| O hacker que vazou GTA 6 pegou sete anos e saiu livre no mesmo dia | 1 | 58.1 | 58.7 |  |
-| GTA 6 tem uma caixa de quase 400 dólares e o jogo nem vem dentro | 1 | 57.5 | 58.5 |  |
-| Um ator de GTA 6 disse que jogar videogame é perda de tempo | 1 | 57.1 | 58.4 |  |
+| bônus de pré-venda virou DLC paga de US$ 4,99 um dia depois do lançamento | 1 | 77.5 | 65.4 |  |
+| GTA 6 tem um NPC que não morre e caça você pela mira do sniper | 1 | 77.5 | 65.4 |  |
+| a mina da capa de GTA 6 é de verdade | 1 | 76.8 | 65.2 |  |
+| GTA 6 finalmente contou o que aconteceu com Michael, Franklin e Trevor | 1 | 76.9 | 65.2 |  |
+| numero gigante (8 horas) + comparação com Fortnite | 1 | 76.6 | 65.1 |  |
+| dá pra fazer um assalto em GTA 6 sem matar ninguém | 1 | 76.4 | 65.0 |  |
+| GTA 6 não deixa você jogar de novo uma missão | 1 | 76.3 | 65.0 |  |
+| um cara foi preso nos Estados Unidos dizendo que era o Jason Duval, de GTA 6 | 1 | 76.0 | 64.9 |  |
+| O diretor de Cyberpunk 2 viu GTA 6 e disse que o jogo dele foi cancelado | 1 | 74.5 | 64.4 |  |
+| meme famoso entrou no jogo | 1 | 73.0 | 63.9 |  |
+| retorno de personagem | 1 | 72.8 | 63.8 |  |
+| historia_emocional | 1 | 72.5 | 63.7 |  |
+| tem gente que vai jogar 16 horas antes de você | 1 | 72.1 | 63.6 |  |
+| GTA 6 acabou de tirar 99 no Metacritic | 1 | 72.1 | 63.6 |  |
+| um brasileiro jurou que a internet vai acabar dois dias antes do GTA 6 | 1 | 71.3 | 63.3 |  |
+| GTA 6 pode perder o Jogo do Ano | 1 | 71.0 | 63.2 |  |
+| pegadinha | 1 | 70.5 | 63.1 |  |
+| em GTA 6 você não vai poder usar código de trapaça logo de cara | 1 | 70.0 | 62.9 |  |
+| saiu a segunda atualização de GTA 6 e a chuva finalmente tá do jeito certo | 1 | 70.0 | 62.9 |  |
+| GTA 6 quebrou recorde antes de sair | 1 | 69.8 | 62.8 |  |
+| GTA 6 tem uma arma secreta escondida num motel | 1 | 69.3 | 62.7 |  |
+| GTA 6 é proibido pra menor de dezoito no mundo inteiro | 1 | 68.0 | 62.2 |  |
+| noticia | 5 | 63.1 | 62.1 |  |
+| GTA 6 tem um easter egg de palhaço assassino escondido num elevador | 1 | 67.6 | 62.1 |  |
+| censura bizarra | 1 | 67.2 | 62.0 |  |
+| a Rockstar confirmou: GTA 6 vai pedir até 212 gigas | 1 | 66.8 | 61.8 |  |
+| 38 mil médicos querem que a Rockstar mude GTA 6 | 1 | 66.3 | 61.7 |  |
+| ex-pesquisador revela pesquisa nível espionagem | 1 | 66.0 | 61.6 |  |
+| numero gigante | 1 | 66.2 | 61.6 |  |
+| GTA 6 pode chegar cortado no Japão | 1 | 65.9 | 61.5 |  |
+| truque do Quick Resume destrava o FPS de GTA 6 no Xbox, mas o Jason anda em dobro | 1 | 65.8 | 61.5 |  |
+| numero_chocante | 1 | 65.8 | 61.5 |  |
+| votacao | 1 | 64.9 | 61.2 |  |
+| polêmica | 1 | 64.9 | 61.2 |  |
+| pergunta | 11 | 61.4 | 61.1 |  |
+| GTA 6 tá vendendo mais do que a própria Take-Two esperava | 1 | 64.6 | 61.1 |  |
+| absurdo | 1 | 64.3 | 61.0 |  |
+| se você pensa em postar o final de GTA 6, para tudo | 1 | 63.1 | 60.6 |  |
+| a Sony quer comprar o seu PS5 usado antes do GTA 6 sair | 1 | 62.2 | 60.3 |  |
+| tem gente que largaria o próprio pet por uma semana de GTA 6 antes de todo mundo | 1 | 61.8 | 60.2 |  |
+| GTA 6 virou carro de verdade | 1 | 60.9 | 59.9 |  |
+| IShowSpeed zerou GTA 6 em 52 h sem dormir e perdeu o save de 98% | 1 | 61.0 | 59.9 |  |
+| GTA 6 vai te julgar por cada crime | 1 | 60.3 | 59.7 |  |
+| um ex-diretor da Rockstar acha que a IA pode adiantar o GTA 6 no PC | 1 | 60.5 | 59.7 |  |
+| GTA 6 sai em 1 semana e os funcionários da Rockstar tão votando por um sindicato | 1 | 60.3 | 59.7 |  |
+| rumor + oficial | 1 | 60.0 | 59.6 |  |
+| 39 imagens novas hoje | 1 | 60.2 | 59.6 |  |
+| numero chocante | 6 | 59.6 | 59.5 |  |
+| curiosidade_real | 3 | 59.4 | 59.4 |  |
+| GTA 6 vai rodar a 30 FPS até no PS5 Pro | 1 | 58.6 | 59.1 |  |
+| comparacao | 4 | 58.9 | 59.0 |  |
+| polemica | 3 | 58.8 | 59.0 |  |
+| a polícia zoou um cara que vai passar o lançamento do GTA 6 na cadeia | 1 | 57.9 | 58.9 |  |
+| O hacker que vazou GTA 6 pegou sete anos e saiu livre no mesmo dia | 1 | 58.1 | 58.9 |  |
+| GTA 6 tem uma caixa de quase 400 dólares e o jogo nem vem dentro | 1 | 57.5 | 58.7 |  |
+| vida real | 1 | 56.6 | 58.4 |  |
+| GTA 6 no PC pode chegar bem mais rápido do que você imagina | 1 | 56.5 | 58.4 |  |
+| A Take-Two derrubou mais de três mil projetos do GitHub de uma vez só, por causa de GTA 6 | 1 | 56.6 | 58.4 |  |
+| GTA 6 tem dois carros de Jurassic Park escondidos no mapa | 1 | 56.5 | 58.4 |  |
 | revelacao | 25 | 58.2 | 58.3 |  |
-| vida real | 1 | 56.6 | 58.2 |  |
-| GTA 6 no PC pode chegar bem mais rápido do que você imagina | 1 | 56.5 | 58.2 |  |
-| A Take-Two derrubou mais de três mil projetos do GitHub de uma vez só, por causa de GTA 6 | 1 | 56.6 | 58.2 |  |
-| GTA 6 tem dois carros de Jurassic Park escondidos no mapa | 1 | 56.5 | 58.2 |  |
-| faltam 13 dias pra garantir o último bônus de pré-venda | 1 | 55.7 | 57.9 |  |
-| numero_choque | 1 | 55.3 | 57.8 |  |
-| GTA 6 pode vender 45 milhões de cópias logo no lançamento? | 1 | 55.4 | 57.8 |  |
-| GTA 6 tá pronto e o desenvolvimento acabou | 1 | 53.7 | 57.3 |  |
-| alerta/utilidade | 1 | 53.2 | 57.1 |  |
-| recorde | 1 | 52.7 | 56.9 |  |
-| GTA 6 escondeu uma opção que muita gente tava pedindo | 1 | 52.5 | 56.9 |  |
-| idosos de asilo francês largaram o Scrabble pra jogar GTA 6 | 1 | 51.9 | 56.7 |  |
+| faltam 13 dias pra garantir o último bônus de pré-venda | 1 | 55.7 | 58.1 |  |
+| numero_choque | 1 | 55.3 | 58.0 |  |
+| GTA 6 pode vender 45 milhões de cópias logo no lançamento? | 1 | 55.4 | 58.0 |  |
+| GTA 6 tá pronto e o desenvolvimento acabou | 1 | 53.7 | 57.5 |  |
+| alerta/utilidade | 1 | 53.2 | 57.3 |  |
+| recorde | 1 | 52.7 | 57.1 |  |
+| GTA 6 escondeu uma opção que muita gente tava pedindo | 1 | 52.5 | 57.1 |  |
+| idosos de asilo francês largaram o Scrabble pra jogar GTA 6 | 1 | 51.9 | 56.9 |  |
+| as caixas do GTA 6 já começaram a chegar nas lojas | 1 | 51.3 | 56.7 |  |
 | enquete | 7 | 55.9 | 56.6 |  |
-| as caixas do GTA 6 já começaram a chegar nas lojas | 1 | 51.3 | 56.5 |  |
-| GTA 6 nem vem com disco na caixa e mesmo assim quebrou recorde de venda física | 1 | 50.2 | 56.1 |  |
-| mentira_verdade | 2 | 52.6 | 55.8 |  |
-| um piloto desenhou o GTA 6 no céu dos Estados Unidos | 1 | 49.4 | 55.8 |  |
-| numero gigante + Brasil na lista | 1 | 49.0 | 55.7 |  |
-| curiosidade + preço | 1 | 48.5 | 55.5 |  |
-| o Miami Heat vai virar Vice City um dia antes do GTA 6 sair | 1 | 47.0 | 55.0 |  |
-| A Anitta tá na trilha oficial do GTA 6 | 1 | 47.0 | 55.0 |  |
-| alerta | 3 | 51.9 | 54.8 |  |
-| o chefão da dona do GTA 6 falou de pirataria | 1 | 43.5 | 53.9 |  |
-| lista | 3 | 49.5 | 53.3 | pausado |
-| Colocaram Los Santos dentro do GTA 6 | 1 | 39.9 | 52.7 |  |
-| curiosidade | 6 | 50.0 | 52.3 | pausado |
-| tem uma baleia escondida em GTA 6 que explode quando você chega perto | 1 | 37.9 | 52.0 |  |
-| Um youtuber rodou GTA 6 dentro de um teste de gravidez | 1 | 37.1 | 51.7 |  |
-| GTA 6 virou presente de Natal indicado por um primeiro-ministro | 1 | 33.3 | 50.5 |  |
-| o álbum de GTA 6 fez uma coisa que nenhum jogo da história tinha feito | 1 | 25.9 | 48.0 |  |
-| Arthur Morgan vai jogar GTA 6 | 1 | 17.1 | 45.1 |  |
+| GTA 6 nem vem com disco na caixa e mesmo assim quebrou recorde de venda física | 1 | 50.2 | 56.3 |  |
+| mentira_verdade | 2 | 52.6 | 56.0 |  |
+| um piloto desenhou o GTA 6 no céu dos Estados Unidos | 1 | 49.4 | 56.0 |  |
+| numero gigante + Brasil na lista | 1 | 49.0 | 55.9 |  |
+| curiosidade + preço | 1 | 48.5 | 55.7 |  |
+| o Miami Heat vai virar Vice City um dia antes do GTA 6 sair | 1 | 47.0 | 55.2 |  |
+| A Anitta tá na trilha oficial do GTA 6 | 1 | 47.0 | 55.2 |  |
+| alerta | 3 | 51.9 | 54.9 |  |
+| o chefão da dona do GTA 6 falou de pirataria | 1 | 43.5 | 54.1 |  |
+| lista | 3 | 49.5 | 53.4 | pausado |
+| curiosidade | 6 | 50.0 | 52.4 | pausado |
+| tem uma baleia escondida em GTA 6 que explode quando você chega perto | 1 | 37.9 | 52.2 |  |
+| GTA 6 virou presente de Natal indicado por um primeiro-ministro | 1 | 33.3 | 50.7 |  |
+| o álbum de GTA 6 fez uma coisa que nenhum jogo da história tinha feito | 1 | 25.9 | 48.2 |  |
+| Arthur Morgan vai jogar GTA 6 | 1 | 17.1 | 45.3 |  |
 
 ## Origem
 
 | Opção | Posts | Média | Ajustada | |
 |---|---|---|---|---|
-| GTA BOOM 18/11 | 2 | 73.2 | 66.1 |  |
-| GTA BOOM 19/11 (post conjunto dos atores no Instagram) | 1 | 78.9 | 65.7 |  |
-| GTA BOOM 24/11 (gtaboom.com/gta-6-has-an-unkillable-npc-who-hunts-you-through-a-sniper-scope-here-is-how-to-find-him-c4de); prints do artigo | 1 | 77.5 | 65.2 |  |
-| GTA BOOM 24/11 (gtaboom.com/sabii-garcia-gta-6-cover-girl-reference-shoot-835d); arte oficial da capa | 1 | 76.8 | 65.0 |  |
-| GTA BOOM 24/11 (the-final-act-podcast-in-gta-6...) | 1 | 76.9 | 65.0 |  |
-| GTA BOOM 21/11 (Circana/Mat Piscatella) | 1 | 76.6 | 64.9 |  |
-| GTABase (Rob Nelson, Rockstar North) | 1 | 76.4 | 64.8 |  |
-| GTA BOOM 25/11 (PC Games, Rob Nelson/Scott Mitchell) | 1 | 76.3 | 64.8 |  |
-| GTA BOOM 13/11 + teaser oficial no X | 1 | 76.0 | 64.7 |  |
-| RockstarINTEL 26/10 (NateTheHate) | 1 | 75.0 | 64.4 |  |
-| GTA BOOM 25/11 (TikTok de Ciara Benson) | 1 | 74.8 | 64.3 |  |
-| GamesRadar 16/10 | 1 | 74.5 | 64.2 |  |
-| GTA BOOM 22/11 | 2 | 69.2 | 64.2 |  |
-| Kotaku 15/10 (FAQ do The Game Awards) | 1 | 73.2 | 63.8 |  |
-| GTA BOOM 20/11 (créditos oficiais) | 1 | 73.0 | 63.7 |  |
-| GTA BOOM 19/11 (créditos oficiais da Rockstar) | 1 | 72.8 | 63.6 |  |
-| TMZ via GTA BOOM 18/11 | 1 | 72.3 | 63.5 |  |
-| GTA BOOM 02/12 18h27Z | 1 | 72.5 | 63.5 |  |
-| vice.com/en/article/gta-6-midnight-release-times-file-size-preload (03/11) | 1 | 72.1 | 63.4 |  |
-| GTA BOOM 18/11 (Metacritic) | 1 | 72.1 | 63.4 |  |
-| GTA BOOM 01/12 19h20Z (Greensboro Police no X) | 1 | 71.9 | 63.3 |  |
-| GTA BOOM 27/11 (live do Verstappen na Twitch) | 1 | 71.5 | 63.2 |  |
-| VGTimes 03/11 (post viral no X) | 1 | 71.3 | 63.1 |  |
-| VGTimes 28/10 (Jeremy Conrad/ManaByte; Tom Henderson) | 1 | 70.9 | 63.0 |  |
-| GTA BOOM 27/10 (Ray Ampoloquio) | 1 | 71.0 | 63.0 |  |
-| GTA BOOM 25/11 | 1 | 70.5 | 62.9 |  |
-| noticia (Rob Nelson via IGN/Insider Gaming) | 1 | 70.4 | 62.8 |  |
-| noticia (Edge via GTA BOOM/GTABase) | 1 | 70.2 | 62.8 |  |
-| PlayStation Blog 10/11 | 1 | 69.8 | 62.6 |  |
-| GTA BOOM 22/10 (Rob Nelson, Jennifer Kolbe) | 1 | 69.4 | 62.5 |  |
-| GTA BOOM 27/11 (guia com prints do jogo) | 1 | 69.3 | 62.5 |  |
-| IBTimes UK (José García Montalvo, Universidade Pompeu Fabra) | 1 | 69.0 | 62.4 |  |
-| VGTimes 27/10 (PlayStation Game Size, banco da PSN) | 1 | 69.1 | 62.4 |  |
-| noticia Beebom 13/11 (update 01.002.000 no PS5) | 1 | 68.7 | 62.3 |  |
-| GamingBible 27/10 (Emberville), MP1st (Fable fev/2027), Lords of the Fallen II e Squadron 42 adiados p/ 2027 | 1 | 68.5 | 62.2 |  |
-| GTABoom / Insider Gaming (calendário da Take-Two) | 1 | 68.1 | 62.1 |  |
-| gtaboom.com/gta-6-is-now-rated-adults-only-in-every-major-market (17/10); USK | 1 | 68.0 | 62.0 |  |
-| GTA BOOM 29/10 + comunicado de Miami-Dade | 1 | 67.6 | 61.9 |  |
-| GTA BOOM 27/11 | 1 | 67.6 | 61.9 |  |
-| GTA BOOM 20/11 (Game*Spark) | 1 | 67.2 | 61.8 |  |
-| gtaintel (GamesRadar, comunicado da Rockstar sobre pré-download) | 1 | 66.6 | 61.6 |  |
-| Rockstar via VGTimes 03/11 | 1 | 66.8 | 61.6 |  |
-| site oficial da Rockstar (via Push Square) | 1 | 66.0 | 61.4 |  |
-| IGN via GTA BOOM 17/11 | 1 | 66.0 | 61.4 |  |
-| GTA BOOM 20/11 (release da Take-Two) | 1 | 66.2 | 61.4 |  |
-| GTA BOOM 29/10 (Edge); abertura com a cena real do South Park (YouTube QH-XIqBDbwo) | 1 | 65.7 | 61.3 |  |
-| GTA BOOM 11/11 / PowerUp Gaming 07/11 | 1 | 65.9 | 61.3 |  |
-| GTA BOOM 23/11 (Fuzion Xbox Testing) | 1 | 65.8 | 61.3 |  |
-| GTA BOOM 02/12 21h30Z | 1 | 65.8 | 61.3 |  |
-| Game Informer via Dexerto 29/09 | 1 | 65.6 | 61.2 |  |
-| Kotaku 12/10 | 1 | 64.9 | 61.0 |  |
-| Reddit via IBTimes UK 19/11 | 1 | 64.9 | 61.0 |  |
-| Variety/Yahoo 09/11 | 1 | 64.6 | 60.9 |  |
-| GTA BOOM 15/11 (The Guardian hands-on) | 1 | 64.3 | 60.8 |  |
-| Mediaweek via GTA BOOM 16/11 | 1 | 64.3 | 60.8 |  |
-| Rockstar, trailer de lançamento 15/10 | 1 | 63.9 | 60.7 |  |
-| The Game Business via Beebom 16/10 | 1 | 64.0 | 60.7 |  |
-| Kotaku 21/10 | 1 | 63.8 | 60.6 |  |
-| Bloomberg (Jason Schreier na Rockstar North) via Player.One/ComicBook 26/10 | 1 | 63.7 | 60.6 |  |
-| gringa | 1 | 63.5 | 60.5 |  |
-| GTA BOOM 01/12 21h38Z (Bad Friends podcast) | 1 | 63.3 | 60.5 |  |
-| GTA BOOM 30/11 | 3 | 61.3 | 60.4 |  |
-| bgr.com/2308410/sony-offers-money-for-used-ps5-before-gta-6 (05/11); hothardware; tweaktown | 1 | 62.2 | 60.1 |  |
-| Unwind Media via VGTimes 03/11 | 1 | 61.8 | 60.0 |  |
-| VGTimes 28/10 (concurso Virgin Media Ireland) | 1 | 61.2 | 59.8 |  |
-| VGTimes 26/10 (live de Manni L. Perez) | 1 | 61.0 | 59.7 |  |
-| GTA BOOM 11/11 / Selfridges | 1 | 60.9 | 59.7 |  |
-| Jason Schreier via Gameranx 20/10 | 1 | 60.5 | 59.5 |  |
-| vgtimes.com/gaming-news/173731 (Rock Paper Shotgun, Obbe Vermeij) | 1 | 60.5 | 59.5 |  |
-| The Register / IBTimes UK 12/11 | 1 | 60.3 | 59.5 |  |
-| Kotaku 16/10 | 1 | 60.2 | 59.4 |  |
-| PS Store FAQ via Beebom; The Game Haus 19/10 | 1 | 60.0 | 59.4 |  |
-| Dexerto (Has It Leaked) + Shacknews (Rockstar) | 1 | 60.0 | 59.4 |  |
-| Push Square / GodisaGeek 24/10 (aviso no PS5) | 1 | 60.2 | 59.4 |  |
-| rockstarintel.com/39-new-gta-6-screenshots-released-for-launch; videogameschronicle.com; pcgamer.com | 1 | 60.2 | 59.4 |  |
-| GTA BOOM 12/11 + gtavi-thealbum.com | 1 | 59.7 | 59.3 |  |
-| Forbes/GamesBeat 13/10 | 1 | 59.6 | 59.2 |  |
-| GTA BOOM 29/10 (Circana) | 1 | 59.5 | 59.2 |  |
-| Rockstar Newswire 10/11 via Shacknews/VGC | 1 | 58.6 | 58.9 |  |
-| vgtimes.com/gaming-news/173445 (04/11); TikTok @derbyspolice | 1 | 57.9 | 58.7 |  |
-| GTA BOOM 24/11 | 1 | 58.1 | 58.7 |  |
-| Bloomberg via Notebookcheck 18/10 | 1 | 57.8 | 58.6 |  |
-| noticia Xbox Wire 10/11 (Xbox Cloud Gaming / Xbox One) | 1 | 57.7 | 58.6 |  |
-| noticia | 1 | 57.6 | 58.6 |  |
-| Rockstar Store / GTA BOOM / TechRadar | 1 | 57.5 | 58.5 |  |
-| https://www.dexerto.com/gta/gta-6-actor-says-playing-video-games-is-the-definition-of-wasted-time-3439453/ | 1 | 57.1 | 58.4 |  |
-| noticia (GTA BOOM 30/10, E11EVEN Miami) | 1 | 56.9 | 58.3 |  |
-| VGTimes 01/11 (vídeo viral de Mark Tilbury) | 1 | 56.8 | 58.3 |  |
-| Dexerto (iGrandTheftAuto) 20/10 | 1 | 56.6 | 58.2 |  |
-| notícia GTA BOOM 27/10 (BBC Business Today) | 1 | 56.5 | 58.2 |  |
-| heise 25/11 (DMCA Take-Two 24/11 no GitHub), GamesRadar | 1 | 56.6 | 58.2 |  |
-| GamingBible 26/12 (prints do guia) | 1 | 56.5 | 58.2 |  |
-| Rockstar Newswire 08/10 via endgametools/ghacks | 1 | 56.3 | 58.1 |  |
-| GTA BOOM 13/11 (prévia The Guardian) | 1 | 56.1 | 58.1 |  |
-| thesixthaxis.com 24/06; dexerto.com/wikis/gta-6/preorder-bonuses; gfinityesports.com | 1 | 55.7 | 57.9 |  |
-| Piper Sandler via Wccftech/OpenCritic; Sensor Tower | 1 | 55.4 | 57.8 |  |
-| GTA BOOM / Notebookcheck 10/11 | 1 | 53.7 | 57.3 |  |
-| Rockstar no X / Axios Miami 09/11 | 1 | 53.2 | 57.1 |  |
-| GTA BOOM 27/11 (técnico Modyfikator89 no X) | 1 | 53.2 | 57.1 |  |
-| GTA BOOM 13/11 + comunicados DE-CIX/Virgin Media O2 | 1 | 52.5 | 56.9 |  |
-| GTA BOOM 18/11 (StreamsCharts) | 1 | 52.7 | 56.9 |  |
-| GTA BOOM 21/11 (ICI Paris Île-de-France) | 1 | 51.9 | 56.7 |  |
-| Push Square/GameRant 16/10 (posts de fãs) | 1 | 51.7 | 56.6 |  |
-| VGTimes 29/10 (visita da imprensa à Rockstar North, 90 min de gameplay) | 1 | 51.4 | 56.5 |  |
-| rockstarintel.com/gta-6-box-copies-begin-arriving-reveals-online-feature-new-screenshots-and-more (07/11) | 1 | 51.3 | 56.5 |  |
-| GTA BOOM 17/11 (Devolver Digital) | 1 | 51.3 | 56.5 |  |
-| Insider Gaming / Sensor Tower (20/10) | 1 | 50.9 | 56.3 |  |
-| VGTimes 28/10 (listagem Apple Music do Grand Theft Auto VI Original Score) | 1 | 50.4 | 56.2 |  |
-| VGTimes 02/11 (Sole Retriever/Livestock) | 1 | 50.4 | 56.2 |  |
-| GTA BOOM 26/11 | 1 | 50.2 | 56.1 |  |
-| Rockstar (site oficial) | 1 | 49.2 | 55.8 |  |
-| Flightradar24 no X (06/11); katv.com e beebom.com | 1 | 49.4 | 55.8 |  |
-| GTA BOOM 20/11 (Ampere Analysis via GamesBeat) | 1 | 49.0 | 55.7 |  |
-| GameSpot (22/10) | 1 | 48.5 | 55.5 |  |
-| nba.com/heat/uniforms/2627-heat-vice-city-uniform-collection; gematsu.com 02/10; gtaboom 04/10 | 1 | 47.0 | 55.0 |  |
-| Dexerto 26/12 | 3 | 52.0 | 54.8 |  |
-| Eurogamer via comicshoplocator 16/10 | 1 | 45.9 | 54.7 |  |
-| GTA BOOM 23/11 | 3 | 51.6 | 54.6 |  |
-| WSJ 'The CEO Behind Grand Theft Auto VI' via vgtimes.com/gaming-news/173722 (06/11) | 1 | 43.5 | 53.9 |  |
-| YouTube Blog + GTA BOOM 12/11 | 1 | 43.7 | 53.9 |  |
-| VGTimes 30/10; cena do episódio via YouTube QH-XIqBDbwo | 1 | 43.3 | 53.8 |  |
-| TechRadar (Jason Schreier/Bloomberg) 20/10 | 2 | 48.2 | 53.7 |  |
-| GTA BOOM 01/12 22h23Z | 1 | 42.9 | 53.7 |  |
+| GTA BOOM 18/11 | 2 | 73.2 | 66.2 |  |
+| GTA BOOM 19/11 (post conjunto dos atores no Instagram) | 1 | 78.9 | 65.9 |  |
+| GTA BOOM 24/11 (gtaboom.com/gta-6-has-an-unkillable-npc-who-hunts-you-through-a-sniper-scope-here-is-how-to-find-him-c4de); prints do artigo | 1 | 77.5 | 65.4 |  |
+| GTA BOOM 24/11 (gtaboom.com/sabii-garcia-gta-6-cover-girl-reference-shoot-835d); arte oficial da capa | 1 | 76.8 | 65.2 |  |
+| GTA BOOM 24/11 (the-final-act-podcast-in-gta-6...) | 1 | 76.9 | 65.2 |  |
+| GTA BOOM 21/11 (Circana/Mat Piscatella) | 1 | 76.6 | 65.1 |  |
+| GTABase (Rob Nelson, Rockstar North) | 1 | 76.4 | 65.0 |  |
+| GTA BOOM 25/11 (PC Games, Rob Nelson/Scott Mitchell) | 1 | 76.3 | 65.0 |  |
+| GTA BOOM 13/11 + teaser oficial no X | 1 | 76.0 | 64.9 |  |
+| RockstarINTEL 26/10 (NateTheHate) | 1 | 75.0 | 64.6 |  |
+| GTA BOOM 25/11 (TikTok de Ciara Benson) | 1 | 74.8 | 64.5 |  |
+| GamesRadar 16/10 | 1 | 74.5 | 64.4 |  |
+| GTA BOOM 22/11 | 2 | 69.2 | 64.3 |  |
+| Kotaku 15/10 (FAQ do The Game Awards) | 1 | 73.2 | 64.0 |  |
+| GTA BOOM 20/11 (créditos oficiais) | 1 | 73.0 | 63.9 |  |
+| GTA BOOM 19/11 (créditos oficiais da Rockstar) | 1 | 72.8 | 63.8 |  |
+| TMZ via GTA BOOM 18/11 | 1 | 72.3 | 63.7 |  |
+| GTA BOOM 02/12 18h27Z | 1 | 72.5 | 63.7 |  |
+| vice.com/en/article/gta-6-midnight-release-times-file-size-preload (03/11) | 1 | 72.1 | 63.6 |  |
+| GTA BOOM 18/11 (Metacritic) | 1 | 72.1 | 63.6 |  |
+| GTA BOOM 01/12 19h20Z (Greensboro Police no X) | 1 | 71.9 | 63.5 |  |
+| GTA BOOM 27/11 (live do Verstappen na Twitch) | 1 | 71.5 | 63.4 |  |
+| VGTimes 03/11 (post viral no X) | 1 | 71.3 | 63.3 |  |
+| VGTimes 28/10 (Jeremy Conrad/ManaByte; Tom Henderson) | 1 | 70.9 | 63.2 |  |
+| GTA BOOM 27/10 (Ray Ampoloquio) | 1 | 71.0 | 63.2 |  |
+| GTA BOOM 25/11 | 1 | 70.5 | 63.1 |  |
+| noticia (Rob Nelson via IGN/Insider Gaming) | 1 | 70.4 | 63.0 |  |
+| noticia (Edge via GTA BOOM/GTABase) | 1 | 70.2 | 63.0 |  |
+| PlayStation Blog 10/11 | 1 | 69.8 | 62.8 |  |
+| GTA BOOM 22/10 (Rob Nelson, Jennifer Kolbe) | 1 | 69.4 | 62.7 |  |
+| GTA BOOM 27/11 (guia com prints do jogo) | 1 | 69.3 | 62.7 |  |
+| IBTimes UK (José García Montalvo, Universidade Pompeu Fabra) | 1 | 69.0 | 62.6 |  |
+| VGTimes 27/10 (PlayStation Game Size, banco da PSN) | 1 | 69.1 | 62.6 |  |
+| noticia Beebom 13/11 (update 01.002.000 no PS5) | 1 | 68.7 | 62.5 |  |
+| GamingBible 27/10 (Emberville), MP1st (Fable fev/2027), Lords of the Fallen II e Squadron 42 adiados p/ 2027 | 1 | 68.5 | 62.4 |  |
+| GTABoom / Insider Gaming (calendário da Take-Two) | 1 | 68.1 | 62.3 |  |
+| gtaboom.com/gta-6-is-now-rated-adults-only-in-every-major-market (17/10); USK | 1 | 68.0 | 62.2 |  |
+| GTA BOOM 29/10 + comunicado de Miami-Dade | 1 | 67.6 | 62.1 |  |
+| GTA BOOM 27/11 | 1 | 67.6 | 62.1 |  |
+| GTA BOOM 20/11 (Game*Spark) | 1 | 67.2 | 62.0 |  |
+| gtaintel (GamesRadar, comunicado da Rockstar sobre pré-download) | 1 | 66.6 | 61.8 |  |
+| Rockstar via VGTimes 03/11 | 1 | 66.8 | 61.8 |  |
+| site oficial da Rockstar (via Push Square) | 1 | 66.0 | 61.6 |  |
+| IGN via GTA BOOM 17/11 | 1 | 66.0 | 61.6 |  |
+| GTA BOOM 20/11 (release da Take-Two) | 1 | 66.2 | 61.6 |  |
+| GTA BOOM 29/10 (Edge); abertura com a cena real do South Park (YouTube QH-XIqBDbwo) | 1 | 65.7 | 61.5 |  |
+| GTA BOOM 11/11 / PowerUp Gaming 07/11 | 1 | 65.9 | 61.5 |  |
+| GTA BOOM 23/11 (Fuzion Xbox Testing) | 1 | 65.8 | 61.5 |  |
+| GTA BOOM 02/12 21h30Z | 1 | 65.8 | 61.5 |  |
+| Game Informer via Dexerto 29/09 | 1 | 65.6 | 61.4 |  |
+| Kotaku 12/10 | 1 | 64.9 | 61.2 |  |
+| Reddit via IBTimes UK 19/11 | 1 | 64.9 | 61.2 |  |
+| Variety/Yahoo 09/11 | 1 | 64.6 | 61.1 |  |
+| GTA BOOM 15/11 (The Guardian hands-on) | 1 | 64.3 | 61.0 |  |
+| Mediaweek via GTA BOOM 16/11 | 1 | 64.3 | 61.0 |  |
+| Rockstar, trailer de lançamento 15/10 | 1 | 63.9 | 60.9 |  |
+| The Game Business via Beebom 16/10 | 1 | 64.0 | 60.9 |  |
+| Kotaku 21/10 | 1 | 63.8 | 60.8 |  |
+| Bloomberg (Jason Schreier na Rockstar North) via Player.One/ComicBook 26/10 | 1 | 63.7 | 60.8 |  |
+| gringa | 1 | 63.5 | 60.7 |  |
+| GTA BOOM 01/12 21h38Z (Bad Friends podcast) | 1 | 63.3 | 60.7 |  |
+| GTA BOOM 30/11 | 3 | 61.3 | 60.5 |  |
+| bgr.com/2308410/sony-offers-money-for-used-ps5-before-gta-6 (05/11); hothardware; tweaktown | 1 | 62.2 | 60.3 |  |
+| Unwind Media via VGTimes 03/11 | 1 | 61.8 | 60.2 |  |
+| VGTimes 28/10 (concurso Virgin Media Ireland) | 1 | 61.2 | 60.0 |  |
+| VGTimes 26/10 (live de Manni L. Perez) | 1 | 61.0 | 59.9 |  |
+| GTA BOOM 11/11 / Selfridges | 1 | 60.9 | 59.9 |  |
+| Jason Schreier via Gameranx 20/10 | 1 | 60.5 | 59.7 |  |
+| vgtimes.com/gaming-news/173731 (Rock Paper Shotgun, Obbe Vermeij) | 1 | 60.5 | 59.7 |  |
+| The Register / IBTimes UK 12/11 | 1 | 60.3 | 59.7 |  |
+| Kotaku 16/10 | 1 | 60.2 | 59.6 |  |
+| PS Store FAQ via Beebom; The Game Haus 19/10 | 1 | 60.0 | 59.6 |  |
+| Dexerto (Has It Leaked) + Shacknews (Rockstar) | 1 | 60.0 | 59.6 |  |
+| Push Square / GodisaGeek 24/10 (aviso no PS5) | 1 | 60.2 | 59.6 |  |
+| rockstarintel.com/39-new-gta-6-screenshots-released-for-launch; videogameschronicle.com; pcgamer.com | 1 | 60.2 | 59.6 |  |
+| GTA BOOM 12/11 + gtavi-thealbum.com | 1 | 59.7 | 59.5 |  |
+| Forbes/GamesBeat 13/10 | 1 | 59.6 | 59.4 |  |
+| GTA BOOM 29/10 (Circana) | 1 | 59.5 | 59.4 |  |
+| Dexerto 26/12 | 2 | 59.4 | 59.4 |  |
+| Rockstar Newswire 10/11 via Shacknews/VGC | 1 | 58.6 | 59.1 |  |
+| vgtimes.com/gaming-news/173445 (04/11); TikTok @derbyspolice | 1 | 57.9 | 58.9 |  |
+| GTA BOOM 24/11 | 1 | 58.1 | 58.9 |  |
+| Bloomberg via Notebookcheck 18/10 | 1 | 57.8 | 58.8 |  |
+| noticia Xbox Wire 10/11 (Xbox Cloud Gaming / Xbox One) | 1 | 57.7 | 58.8 |  |
+| noticia | 1 | 57.6 | 58.8 |  |
+| Rockstar Store / GTA BOOM / TechRadar | 1 | 57.5 | 58.7 |  |
+| noticia (GTA BOOM 30/10, E11EVEN Miami) | 1 | 56.9 | 58.5 |  |
+| VGTimes 01/11 (vídeo viral de Mark Tilbury) | 1 | 56.8 | 58.5 |  |
+| Dexerto (iGrandTheftAuto) 20/10 | 1 | 56.6 | 58.4 |  |
+| notícia GTA BOOM 27/10 (BBC Business Today) | 1 | 56.5 | 58.4 |  |
+| heise 25/11 (DMCA Take-Two 24/11 no GitHub), GamesRadar | 1 | 56.6 | 58.4 |  |
+| GamingBible 26/12 (prints do guia) | 1 | 56.5 | 58.4 |  |
+| Rockstar Newswire 08/10 via endgametools/ghacks | 1 | 56.3 | 58.3 |  |
+| GTA BOOM 13/11 (prévia The Guardian) | 1 | 56.1 | 58.3 |  |
+| thesixthaxis.com 24/06; dexerto.com/wikis/gta-6/preorder-bonuses; gfinityesports.com | 1 | 55.7 | 58.1 |  |
+| Piper Sandler via Wccftech/OpenCritic; Sensor Tower | 1 | 55.4 | 58.0 |  |
+| GTA BOOM / Notebookcheck 10/11 | 1 | 53.7 | 57.5 |  |
+| Rockstar no X / Axios Miami 09/11 | 1 | 53.2 | 57.3 |  |
+| GTA BOOM 27/11 (técnico Modyfikator89 no X) | 1 | 53.2 | 57.3 |  |
+| GTA BOOM 13/11 + comunicados DE-CIX/Virgin Media O2 | 1 | 52.5 | 57.1 |  |
+| GTA BOOM 18/11 (StreamsCharts) | 1 | 52.7 | 57.1 |  |
+| GTA BOOM 21/11 (ICI Paris Île-de-France) | 1 | 51.9 | 56.9 |  |
+| Push Square/GameRant 16/10 (posts de fãs) | 1 | 51.7 | 56.8 |  |
+| VGTimes 29/10 (visita da imprensa à Rockstar North, 90 min de gameplay) | 1 | 51.4 | 56.7 |  |
+| rockstarintel.com/gta-6-box-copies-begin-arriving-reveals-online-feature-new-screenshots-and-more (07/11) | 1 | 51.3 | 56.7 |  |
+| GTA BOOM 17/11 (Devolver Digital) | 1 | 51.3 | 56.7 |  |
+| Insider Gaming / Sensor Tower (20/10) | 1 | 50.9 | 56.5 |  |
+| VGTimes 28/10 (listagem Apple Music do Grand Theft Auto VI Original Score) | 1 | 50.4 | 56.4 |  |
+| VGTimes 02/11 (Sole Retriever/Livestock) | 1 | 50.4 | 56.4 |  |
+| GTA BOOM 26/11 | 1 | 50.2 | 56.3 |  |
+| Rockstar (site oficial) | 1 | 49.2 | 56.0 |  |
+| Flightradar24 no X (06/11); katv.com e beebom.com | 1 | 49.4 | 56.0 |  |
+| GTA BOOM 20/11 (Ampere Analysis via GamesBeat) | 1 | 49.0 | 55.9 |  |
+| GameSpot (22/10) | 1 | 48.5 | 55.7 |  |
+| nba.com/heat/uniforms/2627-heat-vice-city-uniform-collection; gematsu.com 02/10; gtaboom 04/10 | 1 | 47.0 | 55.2 |  |
+| Eurogamer via comicshoplocator 16/10 | 1 | 45.9 | 54.9 |  |
+| GTA BOOM 23/11 | 3 | 51.6 | 54.7 |  |
+| WSJ 'The CEO Behind Grand Theft Auto VI' via vgtimes.com/gaming-news/173722 (06/11) | 1 | 43.5 | 54.1 |  |
+| YouTube Blog + GTA BOOM 12/11 | 1 | 43.7 | 54.1 |  |
+| VGTimes 30/10; cena do episódio via YouTube QH-XIqBDbwo | 1 | 43.3 | 54.0 |  |
+| GTA BOOM 01/12 22h23Z | 1 | 42.9 | 53.9 |  |
+| Mezha/Gfinity 14/10 | 1 | 42.7 | 53.8 |  |
+| TechRadar (Jason Schreier/Bloomberg) 20/10 | 2 | 48.2 | 53.8 |  |
+| Rockstar (pre-load 12/11) via Khel Now/Shacknews 19/10 | 1 | 42.3 | 53.7 |  |
+| 2K Newsroom via GTA BOOM 16/11 + trailer oficial 2K | 1 | 42.5 | 53.7 |  |
 | autoral | 9 | 52.4 | 53.6 |  |
-| Mezha/Gfinity 14/10 | 1 | 42.7 | 53.6 |  |
-| Rockstar (pre-load 12/11) via Khel Now/Shacknews 19/10 | 1 | 42.3 | 53.5 |  |
-| 2K Newsroom via GTA BOOM 16/11 + trailer oficial 2K | 1 | 42.5 | 53.5 |  |
-| GTA BOOM 28/10 (IGN) | 1 | 41.1 | 53.1 |  |
-| Notebookcheck 24/09 + GTAIntel (Miami-Dade) | 1 | 40.7 | 52.9 |  |
-| Dexerto 27/12 | 1 | 39.9 | 52.7 |  |
-| TalkEsport/The Scotsman 16/10 | 1 | 38.6 | 52.2 |  |
-| Notebookcheck 14/10 (NateTheHate/Insider Gaming) + precedentes GTA 5/RDR2 | 1 | 37.2 | 51.8 |  |
-| noticia GTA BOOM 13/11 (Newzoo) | 1 | 34.9 | 51.0 |  |
-| GTA BOOM 12/11 + ata GCRB via Inven | 1 | 34.7 | 50.9 |  |
-| GTA BOOM 25/10 + vídeo yHLNoTKOO4A (Druski) | 1 | 26.1 | 48.1 |  |
-| GTA BOOM 29/11 | 1 | 25.9 | 48.0 |  |
-| GTA BOOM 17/11 | 1 | 17.1 | 45.1 |  |
+| GTA BOOM 28/10 (IGN) | 1 | 41.1 | 53.3 |  |
+| Notebookcheck 24/09 + GTAIntel (Miami-Dade) | 1 | 40.7 | 53.1 |  |
+| TalkEsport/The Scotsman 16/10 | 1 | 38.6 | 52.4 |  |
+| Notebookcheck 14/10 (NateTheHate/Insider Gaming) + precedentes GTA 5/RDR2 | 1 | 37.2 | 52.0 |  |
+| noticia GTA BOOM 13/11 (Newzoo) | 1 | 34.9 | 51.2 |  |
+| GTA BOOM 12/11 + ata GCRB via Inven | 1 | 34.7 | 51.1 |  |
+| GTA BOOM 25/10 + vídeo yHLNoTKOO4A (Druski) | 1 | 26.1 | 48.3 |  |
+| GTA BOOM 29/11 | 1 | 25.9 | 48.2 |  |
+| GTA BOOM 17/11 | 1 | 17.1 | 45.3 |  |
 
 ## Horário
 
 | Opção | Posts | Média | Ajustada | |
 |---|---|---|---|---|
-| 21h | 49 | 59.9 | 59.8 |  |
-| 12h | 51 | 59.2 | 59.2 |  |
-| 18h | 54 | 58.2 | 58.3 |  |
+| 21h | 48 | 60.3 | 60.2 |  |
+| 12h | 50 | 59.6 | 59.6 |  |
+| 18h | 53 | 58.3 | 58.3 |  |
 
 ## Reels
 
@@ -486,7 +478,6 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | 2026-11-11 | [Dfmw7K2JZgf](https://www.instagram.com/reel/Dfmw7K2JZgf/) | corte | lancamento | revelacao | 131 | 39% | 23% | 3 | 0 | 0 | 1 | 57.7 (h72) |
 | 2026-11-13 | [Dfr_lHAOylj](https://www.instagram.com/reel/Dfr_lHAOylj/) | corte | bastidores/curiosidade | revelacao | 200 | 45.8% | 30% | 5 | 0 | 1 | 0 | 57.6 (h72) |
 | 2026-11-10 | [DflKGteg8an](https://www.instagram.com/reel/DflKGteg8an/) | corte | caixa Vice City Collection de US$ 399 sem o jogo (polêmica de preço) | GTA 6 tem uma caixa de quase 400 dólares e o jogo nem vem dentro | 417 | 39.3% | 35% | 14 | 0 | 0 | 0 | 57.5 (h72) |
-| 2026-12-27 | [Dhd22bMu7Wt](https://www.instagram.com/reel/Dhd22bMu7Wt/) | corte | Michael Jai White (Kordell, fisiculturista chefe de assalto de Vice City) diz à VladTV que jogar videogame, para homem adulto, é 'a definição de tempo perdido'; quase 3 anos no projeto e nunca jogou GTA 6; achou que seria trabalho de 2 semanas e virou mocap, voz e coreografia de luta (Dexerto 27/12) | Um ator de GTA 6 disse que jogar videogame é perda de tempo | 162 | 29.5% | 70% | 3 | 0 | 0 | 0 | 57.1 (provisória) |
 | 2026-10-31 | [DfKcAJ2AvuU](https://www.instagram.com/reel/DfKcAJ2AvuU/) | corte | boate NINE1NINE de verdade em Miami | revelacao | 221 | 41.9% | 33% | 8 | 0 | 0 | 0 | 56.9 (h72) |
 | 2026-11-02 | [DfPqb20ASNX](https://www.instagram.com/reel/DfPqb20ASNX/) | corte | milionário faz a conta: GTA 6 economiza US$ 5 mil | numero chocante | 94 | 34.5% | 38% | 3 | 0 | 0 | 0 | 56.8 (h72) |
 | 2026-10-24 | [De5CXvGlF4f](https://www.instagram.com/reel/De5CXvGlF4f/) | corte | curiosidade/marketing | vida real | 1237 | 41.5% | 31% | 32 | 0 | 1 | 0 | 56.6 (h72) |
@@ -529,11 +520,9 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 | 2026-10-19 | [DesKRnHFMj5](https://www.instagram.com/reel/DesKRnHFMj5/) | corte | noticias | pergunta | 130 | 65.1% | 25% | 4 | 0 | 0 | 0 | 42.3 (h72) |
 | 2026-11-01 | [DfNpglpEb2a](https://www.instagram.com/reel/DfNpglpEb2a/) | corte | GTA 6 x Hollywood (Jogos Vorazes) | revelacao | 99 | 65.5% | 23% | 3 | 0 | 0 | 0 | 41.1 (h24) |
 | 2026-10-18 | [Deo8P5CD2Ob](https://www.instagram.com/reel/Deo8P5CD2Ob/) | corte | marketing | polemica | 167 | 46.2% | 30% | 3 | 0 | 0 | 0 | 40.7 (h72) |
-| 2026-12-27 | [DheKhA0JcLQ](https://www.instagram.com/reel/DheKhA0JcLQ/) | corte | mod Los Santos no GTA 6 | Colocaram Los Santos dentro do GTA 6 | 127 | 44.4% | 32% | 2 | 0 | 0 | 0 | 39.9 (provisória) |
 | 2026-10-19 | [DeseuwKD_89](https://www.instagram.com/reel/DeseuwKD_89/) | corte | bastidores | enquete | 148 | 45.2% | 34% | 2 | 0 | 0 | 0 | 38.6 (h72) |
 | 2026-11-30 | [DgYp8tlhUQp](https://www.instagram.com/reel/DgYp8tlhUQp/) | corte | Baleia que explode em GTA 6 | tem uma baleia escondida em GTA 6 que explode quando você chega perto | 202 | 45.4% | 26% | 3 | 0 | 0 | 0 | 37.9 (h24) |
 | 2026-10-25 | [De6_moQjxny](https://www.instagram.com/reel/De6_moQjxny/) | corte | noticia/review | enquete | 142 | 57.4% | 22% | 3 | 0 | 0 | 0 | 37.2 (h24) |
-| 2026-12-27 | [DhdNrbjAOc5](https://www.instagram.com/reel/DhdNrbjAOc5/) | corte | GTA 6 num teste de gravidez | Um youtuber rodou GTA 6 dentro de um teste de gravidez | 123 | 47% | 22% | 2 | 0 | 0 | 0 | 37.1 (provisória) |
 | 2026-10-11 | [DeX4Vhuj49m](https://www.instagram.com/reel/DeX4Vhuj49m/) | painel | mito | mentira_verdade | 132 | 49.6% | 21% | 2 | 0 | 0 | 0 | 35.0 (provisória) |
 | 2026-11-15 | [DfxDUhrv7ik](https://www.instagram.com/reel/DfxDUhrv7ik/) | corte | vendas/numeros | comparacao | 388 | 39.9% | 23% | 0 | 0 | 1 | 0 | 34.9 (h72) |
 | 2026-11-14 | [DfvIFnHymTK](https://www.instagram.com/reel/DfvIFnHymTK/) | corte | noticia/polemica | curiosidade | 221 | 43.9% | 28% | 2 | 0 | 0 | 0 | 34.7 (h72) |
@@ -549,3 +538,4 @@ Nota = 35% quem não pulou + 25% % assistido + 30% interação por view + 10% al
 
 - [DgfZd19ogZG](https://www.instagram.com/reel/DgfZd19ogZG/): 8.9 h no ar, 1231 views, 32.7% pularam, 48% assistido, 36 curtidas
 - [DggCbY3uMZs](https://www.instagram.com/reel/DggCbY3uMZs/): 2.9 h no ar, 1240 views, 37% pularam, 42% assistido, 53 curtidas
+- [DhfybDdx5_h](https://www.instagram.com/reel/DhfybDdx5_h/): 5.7 h no ar, 1284 views, None% pularam, 0% assistido, 29 curtidas
