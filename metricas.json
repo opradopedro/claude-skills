@@ -6715,12 +6715,25 @@
    "commentCount": 0,
    "shares": 0,
    "saves": 0,
-   "avgWatchTimeMs": null,
+   "avgWatchTimeMs": 22489,
    "avgWatchedPct": null,
-   "skipRate": null,
+   "skipRate": 29.5,
    "durationSeconds": null,
-   "coletado": "2026-12-28T20:51Z",
-   "horas": 23.7
+   "coletado": "2026-12-28T23:54Z",
+   "horas": 26.8
+  },
+  "h24": {
+   "playCount": 162,
+   "likeCount": 3,
+   "commentCount": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatchTimeMs": 22489,
+   "avgWatchedPct": null,
+   "skipRate": 29.5,
+   "durationSeconds": null,
+   "coletado": "2026-12-28T23:54Z",
+   "horas": 26.8
   }
  },
  "DhdNrbjAOc5": {
@@ -6732,12 +6745,12 @@
    "commentCount": 0,
    "shares": 0,
    "saves": 0,
-   "avgWatchTimeMs": null,
+   "avgWatchTimeMs": 8063,
    "avgWatchedPct": null,
-   "skipRate": null,
+   "skipRate": 47,
    "durationSeconds": null,
-   "coletado": "2026-12-28T20:51Z",
-   "horas": 29.7
+   "coletado": "2026-12-28T23:54Z",
+   "horas": 32.8
   },
   "h24": {
    "playCount": 123,
@@ -6757,17 +6770,17 @@
   "publicado": "2026-12-27T00:06:12.000Z",
   "legenda": "GTA 6 escondeu uma opção que a galera tava implorando",
   "atual": {
-   "playCount": 133,
+   "playCount": 136,
    "likeCount": 1,
    "commentCount": 0,
    "shares": 0,
    "saves": 1,
-   "avgWatchTimeMs": null,
+   "avgWatchTimeMs": 10671,
    "avgWatchedPct": null,
-   "skipRate": null,
+   "skipRate": 37.7,
    "durationSeconds": null,
-   "coletado": "2026-12-28T20:51Z",
-   "horas": 44.8
+   "coletado": "2026-12-28T23:54Z",
+   "horas": 47.8
   },
   "h24": {
    "playCount": 133,
@@ -6792,29 +6805,46 @@
    "commentCount": 0,
    "shares": 0,
    "saves": 0,
-   "avgWatchTimeMs": null,
+   "avgWatchTimeMs": 10078,
    "avgWatchedPct": null,
-   "skipRate": null,
+   "skipRate": 44.4,
    "durationSeconds": null,
-   "coletado": "2026-12-28T20:51Z",
-   "horas": 20.9
+   "coletado": "2026-12-28T23:54Z",
+   "horas": 23.9
   }
  },
  "DhfybDdx5_h": {
   "publicado": "2026-12-28T15:08:07+0000",
   "legenda": "",
   "atual": {
-   "playCount": 1284,
+   "playCount": 1287,
    "likeCount": 29,
    "commentCount": 1,
    "shares": 4,
    "saves": 1,
-   "avgWatchTimeMs": null,
+   "avgWatchTimeMs": 14899,
    "avgWatchedPct": null,
-   "skipRate": null,
+   "skipRate": 28.9,
    "durationSeconds": null,
-   "coletado": "2026-12-28T20:51Z",
-   "horas": 5.7
+   "coletado": "2026-12-28T23:54Z",
+   "horas": 8.8
+  }
+ },
+ "DhgbMxuMM-k": {
+  "publicado": "2026-12-28T21:04:28.000Z",
+  "legenda": "GTA 6 tinha um \"Airbnb\" que a Rockstar pode ter cortado",
+  "atual": {
+   "playCount": 124,
+   "likeCount": 2,
+   "commentCount": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatchTimeMs": 12470,
+   "avgWatchedPct": null,
+   "skipRate": 27.4,
+   "durationSeconds": null,
+   "coletado": "2026-12-28T23:54Z",
+   "horas": 2.8
   }
  }
 }
