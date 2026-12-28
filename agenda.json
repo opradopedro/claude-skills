@@ -3761,7 +3761,13 @@
    "link": "https://www.instagram.com/reel/Dg5zEfGqvvU/",
    "media_id": "18136330312751073",
    "postado_em": "2026-12-13T18:05-03:00",
-   "ficha": "33,7 s, voz Orus 0,952 de 1ª, checar_sync OK, fim mudo; trocados _251 _314 _271 _064 _069 _317 por _300 _320 _178 _280 _254 _229"
+   "ficha": {
+    "formato": "corte",
+    "tema": "YouTuber de Nintendo (BeatEmUps) diz que GTA 6 fez em 2026 o que Zelda Ocarina of Time fez em 1998: 99 no Metacritic (só Ocarina tinha), 150+ críticas, 33 mil NPCs únicos, 1.000+ prédios, 600 mil animações, GOTY no TGA em cima do remake de Ocarina (GTA BOOM 13/12)",
+    "gancho": "",
+    "origem": ""
+   },
+   "ficha_tecnica": "33,7 s, voz Orus 0,952 de 1ª, checar_sync OK, fim mudo; trocados _251 _314 _271 _064 _069 _317 por _300 _320 _178 _280 _254 _229"
   },
   {
    "data": "2026-12-13",
@@ -3854,7 +3860,13 @@
    "link": "https://www.instagram.com/reel/Dg8saPbO9b1/",
    "media_id": "18110704933976731",
    "postado_em": "2026-12-14T21:01-03:00",
-   "ficha": "28,4 s, voz 0,944 de 1a, checar_sync OK, sem estatica; trocados _192 (minimapa) _042 _148 por _300 _320 _280"
+   "ficha": {
+    "formato": "corte",
+    "tema": "Fãs transformam o BuckMe (banco do GTA 6) em apps reais: buckme.gift de Mayank Kinger pede presente de Natal (ex. vale de US$ 25) por link no grupo; getbuck.me de Suko Kuo é carteira de dinheiro de mentira com Family Savings, níveis e carteiras do Jason e da Lucia; alerta de golpe com moeda BuckMe (GTA BOOM 14/12)",
+    "gancho": "BuckMe virou app de verdade",
+    "origem": "GTA BOOM"
+   },
+   "ficha_tecnica": "28,4 s, voz 0,944 de 1a, checar_sync OK, sem estatica; trocados _192 (minimapa) _042 _148 por _300 _320 _280"
   },
   {
    "data": "2026-12-15",
@@ -4475,8 +4487,14 @@
    "vidiq_postId": "7605398e-460f-4066-b954-867adff5d5a5",
    "vidiq_revision": "96a38333",
    "legenda": "GTA 6 pode ter ESCONDIDO a data do remaster de GTA 4 😳 Um navio no jogo se chama Platypus IV, o mesmo que trouxe o Niko pra Liberty City, e o número do casco é 290428... 29/04/2028, os 20 anos de GTA 4.\n\nÉ só teoria: a Rockstar não confirmou nada. Você compraria GTA 4 remasterizado? Manda pra quem vai jogar GTA 6 com você 👀\n\nFonte: GamingBible / Kotaku\n\n#gta6 #gta4 #nikobellic #rockstargames #gtavi",
-   "ficha": "36,1 s, VOZ OK 0,964 de 1a, checar_sync OK, fim mudo; 2 artes de GTA 4 (Niko, Liberty City) + clipes de mar/barco",
-   "link": "https://www.instagram.com/reel/DhWIVeDT4Gc/"
+   "ficha": {
+    "formato": "corte",
+    "tema": "Teoria: GTA 6 escondeu a data do remaster de GTA 4. Navio Platypus IV (o mesmo que trouxe o Niko) com casco 290428 = 29/04/2028, 20 anos de GTA 4; nada confirmado; Kotaku 2022 disse que o remaster foi engavetado; GTA 4 não roda no PS5 (GamingBible 24/12)",
+    "gancho": "GTA 6 pode ter escondido a data do remaster de GTA 4",
+    "origem": "https://www.gamingbible.com/news/gta-4-remaster-guide-425424-20261224"
+   },
+   "link": "https://www.instagram.com/reel/DhWIVeDT4Gc/",
+   "ficha_tecnica": "36,1 s, VOZ OK 0,964 de 1a, checar_sync OK, fim mudo; 2 artes de GTA 4 (Niko, Liberty City) + clipes de mar/barco"
   },
   {
    "data": "2026-12-24",
@@ -4519,10 +4537,16 @@
    "capa_embutida": true,
    "roteiro": "Mano, o ator do Boobie Ike em GTA 6 tá recebendo ameaça de morte por causa da Lucia! O Mike Forbs contou numa entrevista que a vida dele começou a mudar depois do lançamento: chegava mensagem tipo \"como você ousa falar assim com a minha mina\". Teve gente dizendo que ia matar ele, e até mensagem que parecia de fã vinha com ofensa racista. Ele admite que o Boobie é muito desrespeitoso com a Lucia, mas é só um personagem. Você também ficou com raiva do Boobie? Manda pra quem vai jogar GTA 6 com você e segue o Radar.",
    "legenda": "O ator do Boobie Ike em GTA 6 tá recebendo AMEAÇA DE MORTE por causa da Lucia 😳 O Mike Forbs contou numa entrevista que, depois do lançamento, começou a chegar mensagem tipo \"como você ousa falar assim com a minha mina\", e até uma que parecia de fã vinha com ofensa racista.\n\nEle admite que o Boobie é muito desrespeitoso com a Lucia, mas é só um personagem. Você também ficou com raiva do Boobie? Manda pra quem vai jogar GTA 6 com você 👀\n\nFonte: Dexerto / Young Deuces\n\n#gta6 #lucia #boobieike #rockstargames #gtavi",
-   "ficha": "30,5 s, VOZ OK 0,940 de 1a, checar_sync OK, fim mudo; 3 recortes da arte Lucia x Boobie (Dexerto/Rockstar) + clipes de boate/festa",
+   "ficha": {
+    "formato": "corte",
+    "tema": "Mike Forbs, ator do Boobie Ike, diz que recebeu mensagens de ódio e ameaças de morte de fãs da Lucia (entrevista ao Young Deuces); uma com ofensa racista; admite que o Boobie é 'muito desrespeitoso' com ela; parte dos fãs depois passou a elogiar a atuação (Dexerto 23/12)",
+    "gancho": "O ator do Boobie Ike tá recebendo ameaça de morte por causa da Lucia",
+    "origem": "https://www.dexerto.com/gta/boobie-ike-actor-says-lucia-fans-sent-death-threats-over-how-his-character-treats-her-in-gta-6-3438948/"
+   },
    "link": "https://www.instagram.com/reel/DhYD9M7MSJD/",
    "vidiq_postId": "492fdbea-7fa8-48d6-8275-118d08db9f12",
-   "vidiq_revision": "554cf318"
+   "vidiq_revision": "554cf318",
+   "ficha_tecnica": "30,5 s, VOZ OK 0,940 de 1a, checar_sync OK, fim mudo; 3 recortes da arte Lucia x Boobie (Dexerto/Rockstar) + clipes de boate/festa"
   },
   {
    "data": "2026-12-25",
@@ -4542,7 +4566,13 @@
    "vidiq_revision": "01b93de2",
    "capa_embutida": true,
    "legenda": "GTA 6 te deixa PRESO no pior esconderijo depois da história, e a Rockstar explicou o porquê 😳 A cobertura do capítulo 5 é a maior casa da série, com garagem de supercarro e heliponto, mas a galera reclama: grande demais, cheia de elevador e sem voltar pras casas antigas.\n\nO Rob Nelson, da Rockstar North, disse que a ideia era virar a fantasia de poder: você pode ter tudo, menos a sua liberdade. E continuar o jogo depois do final seria difícil com tantos finais diferentes. Você trocaria a cobertura por um esconderijo simples? Manda pra quem vai jogar GTA 6 com você 👀\n\nFonte: Dexerto / VGC\n\n#gta6 #rockstargames #gtavi #jasonelucia #gta",
-   "ficha": "43,8 s, VOZ OK 0,900 de 1a, checar_sync OK, fim mudo; 2 recortes da arte Jason e Lucia no carro (Dexerto/Rockstar) + clipes de terraço/luxo; trocados _071 _149 _139 _289 _012-trailer1 (minimapa/chat/escuros) por _300 _320 _254 _229 _206"
+   "ficha": {
+    "formato": "corte",
+    "tema": "Rob Nelson (co-chefe da Rockstar North, à VGC) explica por que GTA 6 deixa o jogador preso na cobertura do capítulo 5 depois da história (maior esconderijo da série, garagem de supercarros e heliponto, mas fãs chamam de 'pior': grande demais, elevadores, sem voltar às casas antigas): inverter a fantasia de poder ('pode ter tudo, menos a liberdade'); pós-jogo livre descartado por causa dos vários finais (Dexerto 23/12)",
+    "gancho": "A Rockstar explicou por que GTA 6 te deixa preso no pior esconderijo depois da história",
+    "origem": "https://www.dexerto.com/gta/rockstar-reveals-why-gta-6-players-are-stuck-with-the-worst-safe-house-after-finishing-the-story-3439129/"
+   },
+   "ficha_tecnica": "43,8 s, VOZ OK 0,900 de 1a, checar_sync OK, fim mudo; 2 recortes da arte Jason e Lucia no carro (Dexerto/Rockstar) + clipes de terraço/luxo; trocados _071 _149 _139 _289 _012-trailer1 (minimapa/chat/escuros) por _300 _320 _254 _229 _206"
   },
   {
    "data": "2026-12-25",
@@ -4674,9 +4704,15 @@
    "capa_t": 6,
    "legenda": "GTA 6: ator do jogo disse que jogar videogame é PERDA DE TEMPO",
    "postId": "5f9052db-ef32-43f9-92f5-c26695d22575",
-   "ficha": "32,1 s, VOZ OK 0,925 de 1ª, checar_sync OK, fim sem chiado; arte oficial do Kordell (Rockstar via Dexerto) em 4 cortes + clipes _300 _320 _280 _254 _229 _218 _170 _160 _140 _260",
+   "ficha": {
+    "formato": "corte",
+    "tema": "Michael Jai White (Kordell, fisiculturista chefe de assalto de Vice City) diz à VladTV que jogar videogame, para homem adulto, é 'a definição de tempo perdido'; quase 3 anos no projeto e nunca jogou GTA 6; achou que seria trabalho de 2 semanas e virou mocap, voz e coreografia de luta (Dexerto 27/12)",
+    "gancho": "Um ator de GTA 6 disse que jogar videogame é perda de tempo",
+    "origem": "https://www.dexerto.com/gta/gta-6-actor-says-playing-video-games-is-the-definition-of-wasted-time-3439453/"
+   },
    "link": "https://www.instagram.com/reel/Dhd22bMu7Wt/",
-   "postado_em": "2026-12-27T18:07-03:00"
+   "postado_em": "2026-12-27T18:07-03:00",
+   "ficha_tecnica": "32,1 s, VOZ OK 0,925 de 1ª, checar_sync OK, fim sem chiado; arte oficial do Kordell (Rockstar via Dexerto) em 4 cortes + clipes _300 _320 _280 _254 _229 _218 _170 _160 _140 _260"
   },
   {
    "data": "2026-12-27",
@@ -4703,6 +4739,32 @@
    "postado_em": "2026-12-27T21:01-03:00",
    "postId": "c202a1e0-c13b-4b01-8c55-99d3f81303db",
    "ficha_tecnica": "32,1 s, voz Orus 0,932, checar_sync OK, fim sem chiado; print do mod (Dexerto/Reddit) em 5 cortes + clipes _320 _254 _229 _280 _300 _218 _260"
+  },
+  {
+   "data": "2026-12-28",
+   "hora": "12:00",
+   "status": "postado",
+   "pasta": "producao/2026-12-28_1200",
+   "arquivo": "radar_v216_gta6_rdr3_ia.mp4",
+   "formato": "corte",
+   "tema": "Joe Rubino (ex-Rockstar, GTA 5 e Max Payne) à SkyCoach: Red Dead 3 é provavelmente o próximo jogo e vai ter que superar o GTA 6; Rockstar não pode esperar 8 anos e vai acelerar com IA ('vão chamar de lixo de IA, mas vai acontecer'; 'se alguém fizer direito, é a Rockstar'); opinião, sem anúncio (Dexerto 23/12)",
+   "gancho": "Red Dead 3 vai ter que superar o GTA 6",
+   "origem": "https://www.dexerto.com/gta/ex-gta-dev-says-rockstar-will-outdo-gta-6-by-using-ai-to-make-red-dead-redemption-3-3439033/",
+   "capa": "Red Dead 3 feito com IA?",
+   "capa_t": 2.5,
+   "capa_embutida": true,
+   "roteiro": "Mano, um ex-dev da Rockstar disse que o Red Dead 3 vai ter que superar o GTA 6! Joe Rubino, que trabalhou no GTA 5 e no Max Payne, falou que Red Dead 3 é provavelmente o próximo jogo, e que a Rockstar não pode esperar mais oito anos. Pra acelerar, ela vai usar inteligência artificial. Ele mesmo admitiu: vão chamar de lixo feito por IA, mas vai acontecer. E completou: se alguém vai fazer isso direito, é a Rockstar. Você confia em Red Dead 3 feito com IA? Comenta aí e segue o Radar.",
+   "legenda": "GTA 6 vai ser superado pelo Red Dead 3… feito com IA? 🤠🤖 Joe Rubino, ex-Rockstar que trabalhou no GTA 5 e no Max Payne, disse que Red Dead 3 é provavelmente o próximo jogo da Rockstar e que ele vai ter que superar o GTA 6. Pra não fazer a galera esperar mais 8 anos, a Rockstar ia acelerar usando inteligência artificial. Ele mesmo admitiu: \"vão chamar de lixo feito por IA, mas vai acontecer\". E completou: \"se alguém vai fazer isso direito, são estúdios como a Rockstar\". É só a opinião dele, a Rockstar não anunciou nada.\n\nVocê confia em Red Dead 3 feito com IA? Comenta SIM ou NÃO 👇 e manda pro amigo que tá esperando o Red Dead 3!\n\nFonte: Dexerto / SkyCoach\n\n#gta6 #reddead3 #rockstargames #rdr2 #gta",
+   "ficha": {
+    "formato": "corte",
+    "tema": "ex-dev: Red Dead 3 com IA vai superar GTA 6",
+    "gancho": "Red Dead 3 vai ter que superar o GTA 6",
+    "origem": "Dexerto 23/12 / SkyCoach"
+   },
+   "link": "https://www.instagram.com/reel/DhfybDdx5_h/",
+   "postado_em": "2026-12-28T12:10-03:00",
+   "postId": "dc3d956c-8c27-422d-9758-8a8438db3bb8",
+   "ficha_tecnica": "32,3 s, VOZ OK 0,944 de 1ª, checar_sync OK, fim mudo; clipes do banco; trocados _069 _236 _044 _049 _271 _105 _240 _290 (escuro/minimapa/HUD) por _160 _300 _140 _178 _280 _254 _229 _170"
   }
  ]
 }

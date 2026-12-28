@@ -6680,17 +6680,17 @@
   "publicado": "2026-12-26T21:04:40+0000",
   "legenda": "GTA 6 na mira de 38 MIL médicos",
   "atual": {
-   "playCount": 1390,
+   "playCount": 1391,
    "likeCount": 28,
    "commentCount": 5,
    "shares": 0,
    "saves": 2,
-   "avgWatchTimeMs": 19839,
-   "avgWatchedPct": 47.2,
-   "skipRate": 34.8,
-   "durationSeconds": 42,
-   "coletado": "2026-12-27T23:52Z",
-   "horas": 26.8
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": 47.3,
+   "skipRate": 34.9,
+   "durationSeconds": null,
+   "coletado": "2026-12-28T15:00Z",
+   "horas": 41.9
   },
   "h24": {
    "playCount": 1390,
@@ -6710,17 +6710,17 @@
   "publicado": "2026-12-27T21:08:20.000Z",
   "legenda": "GTA 6: ator do jogo disse que jogar videogame é PERDA DE TEMPO",
   "atual": {
-   "playCount": 156,
+   "playCount": 162,
    "likeCount": 3,
    "commentCount": 0,
    "shares": 0,
    "saves": 0,
-   "avgWatchTimeMs": 23141,
-   "avgWatchedPct": 72.3,
-   "skipRate": 26.8,
-   "durationSeconds": 32,
-   "coletado": "2026-12-27T23:52Z",
-   "horas": 2.7
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": 70.3,
+   "skipRate": 29.5,
+   "durationSeconds": null,
+   "coletado": "2026-12-28T15:00Z",
+   "horas": 17.9
   }
  },
  "DhdNrbjAOc5": {
@@ -6732,29 +6732,59 @@
    "commentCount": 0,
    "shares": 0,
    "saves": 0,
-   "avgWatchTimeMs": 8063,
+   "avgWatchTimeMs": null,
    "avgWatchedPct": 22.4,
    "skipRate": 47,
-   "durationSeconds": 36,
-   "coletado": "2026-12-27T23:52Z",
-   "horas": 8.7
+   "durationSeconds": null,
+   "coletado": "2026-12-28T15:00Z",
+   "horas": 23.8
   }
  },
  "DhbmaLWy0Ws": {
   "publicado": "2026-12-27T00:06:12.000Z",
   "legenda": "GTA 6 escondeu uma opção que a galera tava implorando",
   "atual": {
-   "playCount": 132,
+   "playCount": 133,
    "likeCount": 1,
    "commentCount": 0,
    "shares": 0,
    "saves": 1,
-   "avgWatchTimeMs": 10697,
-   "avgWatchedPct": 30.6,
-   "skipRate": 38.7,
-   "durationSeconds": 35,
-   "coletado": "2026-12-27T23:52Z",
-   "horas": 23.8
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": 30.4,
+   "skipRate": 38.3,
+   "durationSeconds": null,
+   "coletado": "2026-12-28T15:00Z",
+   "horas": 38.9
+  },
+  "h24": {
+   "playCount": 133,
+   "likeCount": 1,
+   "commentCount": 0,
+   "shares": 0,
+   "saves": 1,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": 30.4,
+   "skipRate": 38.3,
+   "durationSeconds": null,
+   "coletado": "2026-12-28T15:00Z",
+   "horas": 38.9
+  }
+ },
+ "DheKhA0JcLQ": {
+  "publicado": "2026-12-28T00:00:11+0000",
+  "legenda": "Colocaram LOS SANTOS dentro do GTA 6",
+  "atual": {
+   "playCount": 127,
+   "likeCount": 2,
+   "commentCount": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": 31.5,
+   "skipRate": 44.4,
+   "durationSeconds": null,
+   "coletado": "2026-12-28T15:00Z",
+   "horas": 15.0
   }
  }
 }
