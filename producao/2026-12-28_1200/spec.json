@@ -1,0 +1,22 @@
+{
+ "audio": "voz.mp3",
+ "out": "radar_v216_gta6_rdr3_ia.mp4",
+ "text": "Mano, um ex-dev da Rockstar disse que o Red Dead 3 vai ter que superar o GTA 6! Joe Rubino, que trabalhou no GTA 5 e no Max Payne, falou que Red Dead 3 é provavelmente o próximo jogo, e que a Rockstar não pode esperar mais oito anos. Pra acelerar, ela vai usar inteligência artificial. Ele mesmo admitiu: vão chamar de lixo feito por IA, mas vai acontecer. E completou: se alguém vai fazer isso direito, é a Rockstar. Você confia em Red Dead 3 feito com IA? Comenta aí e segue o Radar.",
+ "merge": {
+  "GTA 6": "GTA 6",
+  "GTA 5": "GTA 5",
+  "Red Dead 3": "Red Dead 3",
+  "Max Payne": "Max Payne"
+ },
+ "index": "/home/claude/fabrica-de-paginas/radar-gta6/broll/index.json",
+ "tags": [
+  "cidade",
+  "personagem",
+  "jason",
+  "lucia",
+  "carro",
+  "por do sol"
+ ],
+ "seed": 216,
+ "font": "../../assets/fonts/Anton.ttf"
+}
