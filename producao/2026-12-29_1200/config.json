@@ -1,0 +1,1026 @@
+{
+ "audio": "voz.mp3",
+ "out": "radar_v219_gta6_ator_processa_boobie.mp4",
+ "font": "../../assets/fonts/Anton.ttf",
+ "handle": "@radar.gta6br",
+ "scenes": [
+  {
+   "src": "p1_rosto.jpg",
+   "start": 0.0,
+   "end": 1.331,
+   "layout": "full",
+   "cx": 0.532,
+   "pan": 1,
+   "ss": 0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_300.mp4",
+   "start": 1.331,
+   "end": 2.872,
+   "layout": "full",
+   "cx": 0.905,
+   "pan": -1,
+   "ss": 0.5
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_320.mp4",
+   "start": 2.872,
+   "end": 5.193,
+   "layout": "full",
+   "cx": 0.601,
+   "pan": 1,
+   "ss": 0.5
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_254.mp4",
+   "start": 5.193,
+   "end": 6.654,
+   "layout": "full",
+   "cx": 0.557,
+   "pan": -1,
+   "ss": 0.5
+  },
+  {
+   "src": "p3_boobie.jpg",
+   "start": 6.654,
+   "end": 8.535,
+   "layout": "full",
+   "cx": 0.493,
+   "pan": 1,
+   "ss": 0
+  },
+  {
+   "src": "p5_b_todo.jpg",
+   "start": 8.535,
+   "end": 10.156,
+   "layout": "full",
+   "cx": 0.354,
+   "pan": -1,
+   "ss": 0
+  },
+  {
+   "src": "p2_a_todo.jpg",
+   "start": 10.156,
+   "end": 11.457,
+   "layout": "full",
+   "cx": 0.546,
+   "pan": 1,
+   "ss": 0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_280.mp4",
+   "start": 11.457,
+   "end": 12.758,
+   "layout": "full",
+   "cx": 0.493,
+   "pan": -1,
+   "ss": 0.5
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_229.mp4",
+   "start": 12.758,
+   "end": 14.259,
+   "layout": "full",
+   "cx": 0.573,
+   "pan": 1,
+   "ss": 0.5
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_170.mp4",
+   "start": 14.259,
+   "end": 15.599,
+   "layout": "full",
+   "cx": 0.095,
+   "pan": -1,
+   "ss": 0.5
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_160.mp4",
+   "start": 15.599,
+   "end": 17.781,
+   "layout": "full",
+   "cx": 0.594,
+   "pan": 1,
+   "ss": 0.5
+  },
+  {
+   "src": "p6_dinheiro.jpg",
+   "start": 17.781,
+   "end": 19.862,
+   "layout": "full",
+   "cx": 0.383,
+   "pan": -1,
+   "ss": 0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_140.mp4",
+   "start": 19.862,
+   "end": 21.923,
+   "layout": "full",
+   "cx": 0.491,
+   "pan": 1,
+   "ss": 0.5
+  },
+  {
+   "src": "p3_boobie.jpg",
+   "start": 21.923,
+   "end": 24.245,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": -1,
+   "ss": 0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_218.mp4",
+   "start": 24.245,
+   "end": 25.565,
+   "layout": "full",
+   "cx": 0.0,
+   "pan": 1,
+   "ss": 0.5
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_206.mp4",
+   "start": 25.565,
+   "end": 27.507,
+   "layout": "full",
+   "cx": 0.964,
+   "pan": -1,
+   "ss": 0.5
+  },
+  {
+   "src": "p1_rosto.jpg",
+   "start": 27.507,
+   "end": 29.488,
+   "layout": "full",
+   "cx": 0.511,
+   "pan": 1,
+   "ss": 0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_260.mp4",
+   "start": 29.488,
+   "end": 30.544,
+   "layout": "full",
+   "cx": 0.701,
+   "pan": -1,
+   "ss": 0.5
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.05,
+   "end": 0.73,
+   "text": "MANO",
+   "hl": false,
+   "w": [
+    0.05
+   ]
+  },
+  {
+   "start": 0.73,
+   "end": 1.331,
+   "text": "UM ATOR TÁ",
+   "hl": false,
+   "w": [
+    0.73,
+    0.851,
+    1.191
+   ]
+  },
+  {
+   "start": 1.331,
+   "end": 2.411,
+   "text": "PROCESSANDO A ROCKSTAR",
+   "hl": false,
+   "w": [
+    1.331,
+    1.831,
+    1.891
+   ]
+  },
+  {
+   "start": 2.411,
+   "end": 2.872,
+   "text": "POR CAUSA DO",
+   "hl": false,
+   "w": [
+    2.411,
+    2.552,
+    2.772
+   ]
+  },
+  {
+   "start": 2.872,
+   "end": 4.072,
+   "text": "GTA 6",
+   "hl": true,
+   "w": [
+    2.872,
+    2.872
+   ]
+  },
+  {
+   "start": 4.072,
+   "end": 5.193,
+   "text": "O GEORGE RICHARDSON",
+   "hl": false,
+   "w": [
+    4.072,
+    4.153,
+    4.613
+   ]
+  },
+  {
+   "start": 5.193,
+   "end": 6.254,
+   "text": "TRABALHOU NO JOGO",
+   "hl": false,
+   "w": [
+    5.193,
+    5.553,
+    5.693
+   ]
+  },
+  {
+   "start": 6.254,
+   "end": 6.654,
+   "text": "E DIZ QUE",
+   "hl": false,
+   "w": [
+    6.254,
+    6.334,
+    6.534
+   ]
+  },
+  {
+   "start": 6.654,
+   "end": 7.675,
+   "text": "O BOOBIE IKE",
+   "hl": false,
+   "w": [
+    6.654,
+    6.754,
+    6.754
+   ]
+  },
+  {
+   "start": 7.675,
+   "end": 8.535,
+   "text": "AQUELE CHEFÃO DE",
+   "hl": false,
+   "w": [
+    7.675,
+    7.995,
+    8.415
+   ]
+  },
+  {
+   "start": 8.535,
+   "end": 9.456,
+   "text": "VICE CITY",
+   "hl": false,
+   "w": [
+    8.535,
+    8.535
+   ]
+  },
+  {
+   "start": 9.456,
+   "end": 10.156,
+   "text": "TEM O ROSTO",
+   "hl": false,
+   "w": [
+    9.456,
+    9.676,
+    9.776
+   ]
+  },
+  {
+   "start": 10.156,
+   "end": 10.716,
+   "text": "E O CORPO",
+   "hl": false,
+   "w": [
+    10.156,
+    10.236,
+    10.336
+   ]
+  },
+  {
+   "start": 10.716,
+   "end": 11.457,
+   "text": "DELE",
+   "hl": false,
+   "w": [
+    10.716
+   ]
+  },
+  {
+   "start": 11.457,
+   "end": 11.757,
+   "text": "SÓ QUE O",
+   "hl": false,
+   "w": [
+    11.457,
+    11.617,
+    11.697
+   ]
+  },
+  {
+   "start": 11.757,
+   "end": 12.758,
+   "text": "CONTRATO NÃO COBRIA",
+   "hl": false,
+   "w": [
+    11.757,
+    12.177,
+    12.317
+   ]
+  },
+  {
+   "start": 12.758,
+   "end": 13.298,
+   "text": "ISSO",
+   "hl": false,
+   "w": [
+    12.758
+   ]
+  },
+  {
+   "start": 13.298,
+   "end": 14.259,
+   "text": "E SEGUNDO ELE",
+   "hl": false,
+   "w": [
+    13.298,
+    13.398,
+    13.858
+   ]
+  },
+  {
+   "start": 14.259,
+   "end": 14.999,
+   "text": "DISSERAM QUE SÓ",
+   "hl": false,
+   "w": [
+    14.259,
+    14.639,
+    14.819
+   ]
+  },
+  {
+   "start": 14.999,
+   "end": 15.599,
+   "text": "A VOZ DELE",
+   "hl": false,
+   "w": [
+    14.999,
+    15.099,
+    15.379
+   ]
+  },
+  {
+   "start": 15.599,
+   "end": 16.48,
+   "text": "FOI USADA",
+   "hl": false,
+   "w": [
+    15.599,
+    15.78
+   ]
+  },
+  {
+   "start": 16.48,
+   "end": 17.781,
+   "text": "A ROCKSTAR NEGA",
+   "hl": false,
+   "w": [
+    16.48,
+    16.56,
+    17.02
+   ]
+  },
+  {
+   "start": 17.781,
+   "end": 18.681,
+   "text": "E TEM MAIS",
+   "hl": false,
+   "w": [
+    17.781,
+    17.881,
+    18.081
+   ]
+  },
+  {
+   "start": 18.681,
+   "end": 19.862,
+   "text": "O MIKE FORBS",
+   "hl": false,
+   "w": [
+    18.681,
+    18.801,
+    19.202
+   ]
+  },
+  {
+   "start": 19.862,
+   "end": 20.542,
+   "text": "QUE APARECE NOS",
+   "hl": false,
+   "w": [
+    19.862,
+    19.962,
+    20.382
+   ]
+  },
+  {
+   "start": 20.542,
+   "end": 21.923,
+   "text": "CRÉDITOS COMO BOOBIE",
+   "hl": false,
+   "w": [
+    20.542,
+    21.023,
+    21.303
+   ]
+  },
+  {
+   "start": 21.923,
+   "end": 22.804,
+   "text": "POSTOU QUE ELE",
+   "hl": false,
+   "w": [
+    21.923,
+    22.323,
+    22.584
+   ]
+  },
+  {
+   "start": 22.804,
+   "end": 23.144,
+   "text": "É O BOOBIE",
+   "hl": false,
+   "w": [
+    22.804,
+    22.844,
+    22.924
+   ]
+  },
+  {
+   "start": 23.144,
+   "end": 24.245,
+   "text": "DE VERDADE",
+   "hl": false,
+   "w": [
+    23.144,
+    23.244
+   ]
+  },
+  {
+   "start": 24.245,
+   "end": 24.805,
+   "text": "O CASO TÁ",
+   "hl": false,
+   "w": [
+    24.245,
+    24.365,
+    24.685
+   ]
+  },
+  {
+   "start": 24.805,
+   "end": 25.565,
+   "text": "NA JUSTIÇA DE",
+   "hl": false,
+   "w": [
+    24.805,
+    24.945,
+    25.425
+   ]
+  },
+  {
+   "start": 25.565,
+   "end": 26.686,
+   "text": "NOVA YORK",
+   "hl": false,
+   "w": [
+    25.565,
+    25.565
+   ]
+  },
+  {
+   "start": 26.686,
+   "end": 27.507,
+   "text": "AFINAL",
+   "hl": false,
+   "w": [
+    26.686
+   ]
+  },
+  {
+   "start": 27.507,
+   "end": 27.987,
+   "text": "QUEM É O",
+   "hl": false,
+   "w": [
+    27.507,
+    27.787,
+    27.907
+   ]
+  },
+  {
+   "start": 27.987,
+   "end": 28.627,
+   "text": "BOOBIE?",
+   "hl": false,
+   "w": [
+    27.987
+   ]
+  },
+  {
+   "start": 28.627,
+   "end": 29.488,
+   "text": "COMENTA AÍ E",
+   "hl": false,
+   "w": [
+    28.627,
+    29.007,
+    29.368
+   ]
+  },
+  {
+   "start": 29.488,
+   "end": 30.058,
+   "text": "SEGUE O RADAR",
+   "hl": false,
+   "w": [
+    29.488,
+    29.728,
+    29.768
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "txt": "Mano,",
+   "falado": "Mano",
+   "tela": 0.05
+  },
+  {
+   "txt": "um",
+   "falado": "um",
+   "tela": 0.73
+  },
+  {
+   "txt": "ator",
+   "falado": "ator",
+   "tela": 0.851
+  },
+  {
+   "txt": "tá",
+   "falado": "tá",
+   "tela": 1.191
+  },
+  {
+   "txt": "processando",
+   "falado": "processando",
+   "tela": 1.331
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 1.831
+  },
+  {
+   "txt": "Rockstar",
+   "falado": "róc star",
+   "tela": 1.891
+  },
+  {
+   "txt": "por",
+   "falado": "por",
+   "tela": 2.411
+  },
+  {
+   "txt": "causa",
+   "falado": "causa",
+   "tela": 2.552
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 2.772
+  },
+  {
+   "txt": "GTA 6!",
+   "falado": "ge te a seis",
+   "tela": 2.872
+  },
+  {
+   "txt": "O",
+   "falado": "O",
+   "tela": 4.072
+  },
+  {
+   "txt": "George",
+   "falado": "djórdj",
+   "tela": 4.153
+  },
+  {
+   "txt": "Richardson",
+   "falado": "rí tchard son",
+   "tela": 4.613
+  },
+  {
+   "txt": "trabalhou",
+   "falado": "trabalhou",
+   "tela": 5.193
+  },
+  {
+   "txt": "no",
+   "falado": "no",
+   "tela": 5.553
+  },
+  {
+   "txt": "jogo",
+   "falado": "jogo",
+   "tela": 5.693
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 6.254
+  },
+  {
+   "txt": "diz",
+   "falado": "diz",
+   "tela": 6.334
+  },
+  {
+   "txt": "que",
+   "falado": "que",
+   "tela": 6.534
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 6.654
+  },
+  {
+   "txt": "Boobie Ike,",
+   "falado": "bú bi áic",
+   "tela": 6.754
+  },
+  {
+   "txt": "aquele",
+   "falado": "aquele",
+   "tela": 7.675
+  },
+  {
+   "txt": "chefão",
+   "falado": "chefão",
+   "tela": 7.995
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 8.415
+  },
+  {
+   "txt": "Vice City,",
+   "falado": "váis ci ti",
+   "tela": 8.535
+  },
+  {
+   "txt": "tem",
+   "falado": "tem",
+   "tela": 9.456
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 9.676
+  },
+  {
+   "txt": "rosto",
+   "falado": "rosto",
+   "tela": 9.776
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 10.156
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 10.236
+  },
+  {
+   "txt": "corpo",
+   "falado": "corpo",
+   "tela": 10.336
+  },
+  {
+   "txt": "dele.",
+   "falado": "dele",
+   "tela": 10.716
+  },
+  {
+   "txt": "Só",
+   "falado": "Só",
+   "tela": 11.457
+  },
+  {
+   "txt": "que",
+   "falado": "que",
+   "tela": 11.617
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 11.697
+  },
+  {
+   "txt": "contrato",
+   "falado": "contrato",
+   "tela": 11.757
+  },
+  {
+   "txt": "não",
+   "falado": "não",
+   "tela": 12.177
+  },
+  {
+   "txt": "cobria",
+   "falado": "cobria",
+   "tela": 12.317
+  },
+  {
+   "txt": "isso,",
+   "falado": "isso",
+   "tela": 12.758
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 13.298
+  },
+  {
+   "txt": "segundo",
+   "falado": "segundo",
+   "tela": 13.398
+  },
+  {
+   "txt": "ele,",
+   "falado": "ele",
+   "tela": 13.858
+  },
+  {
+   "txt": "disseram",
+   "falado": "disseram",
+   "tela": 14.259
+  },
+  {
+   "txt": "que",
+   "falado": "que",
+   "tela": 14.639
+  },
+  {
+   "txt": "só",
+   "falado": "só",
+   "tela": 14.819
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 14.999
+  },
+  {
+   "txt": "voz",
+   "falado": "voz",
+   "tela": 15.099
+  },
+  {
+   "txt": "dele",
+   "falado": "dele",
+   "tela": 15.379
+  },
+  {
+   "txt": "foi",
+   "falado": "foi",
+   "tela": 15.599
+  },
+  {
+   "txt": "usada.",
+   "falado": "usada",
+   "tela": 15.78
+  },
+  {
+   "txt": "A",
+   "falado": "A",
+   "tela": 16.48
+  },
+  {
+   "txt": "Rockstar",
+   "falado": "róc star",
+   "tela": 16.56
+  },
+  {
+   "txt": "nega.",
+   "falado": "nega",
+   "tela": 17.02
+  },
+  {
+   "txt": "E",
+   "falado": "E",
+   "tela": 17.781
+  },
+  {
+   "txt": "tem",
+   "falado": "tem",
+   "tela": 17.881
+  },
+  {
+   "txt": "mais:",
+   "falado": "mais",
+   "tela": 18.081
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 18.681
+  },
+  {
+   "txt": "Mike",
+   "falado": "máic",
+   "tela": 18.801
+  },
+  {
+   "txt": "Forbs,",
+   "falado": "fórbs",
+   "tela": 19.202
+  },
+  {
+   "txt": "que",
+   "falado": "que",
+   "tela": 19.862
+  },
+  {
+   "txt": "aparece",
+   "falado": "aparece",
+   "tela": 19.962
+  },
+  {
+   "txt": "nos",
+   "falado": "nos",
+   "tela": 20.382
+  },
+  {
+   "txt": "créditos",
+   "falado": "créditos",
+   "tela": 20.542
+  },
+  {
+   "txt": "como",
+   "falado": "como",
+   "tela": 21.023
+  },
+  {
+   "txt": "Boobie,",
+   "falado": "bú bi",
+   "tela": 21.303
+  },
+  {
+   "txt": "postou",
+   "falado": "postou",
+   "tela": 21.923
+  },
+  {
+   "txt": "que",
+   "falado": "que",
+   "tela": 22.323
+  },
+  {
+   "txt": "ele",
+   "falado": "ele",
+   "tela": 22.584
+  },
+  {
+   "txt": "é",
+   "falado": "é",
+   "tela": 22.804
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 22.844
+  },
+  {
+   "txt": "Boobie",
+   "falado": "bú bi",
+   "tela": 22.924
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 23.144
+  },
+  {
+   "txt": "verdade.",
+   "falado": "verdade",
+   "tela": 23.244
+  },
+  {
+   "txt": "O",
+   "falado": "O",
+   "tela": 24.245
+  },
+  {
+   "txt": "caso",
+   "falado": "caso",
+   "tela": 24.365
+  },
+  {
+   "txt": "tá",
+   "falado": "tá",
+   "tela": 24.685
+  },
+  {
+   "txt": "na",
+   "falado": "na",
+   "tela": 24.805
+  },
+  {
+   "txt": "justiça",
+   "falado": "justiça",
+   "tela": 24.945
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 25.425
+  },
+  {
+   "txt": "Nova York.",
+   "falado": "Nova iórc",
+   "tela": 25.565
+  },
+  {
+   "txt": "Afinal,",
+   "falado": "Afinal",
+   "tela": 26.686
+  },
+  {
+   "txt": "quem",
+   "falado": "quem",
+   "tela": 27.507
+  },
+  {
+   "txt": "é",
+   "falado": "é",
+   "tela": 27.787
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 27.907
+  },
+  {
+   "txt": "Boobie?",
+   "falado": "bú bi",
+   "tela": 27.987
+  },
+  {
+   "txt": "Comenta",
+   "falado": "Comenta",
+   "tela": 28.627
+  },
+  {
+   "txt": "aí",
+   "falado": "aí",
+   "tela": 29.007
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 29.368
+  },
+  {
+   "txt": "segue",
+   "falado": "segue",
+   "tela": 29.488
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 29.728
+  },
+  {
+   "txt": "Radar.",
+   "falado": "Radar",
+   "tela": 29.768
+  }
+ ]
+}
