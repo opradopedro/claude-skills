@@ -1,0 +1,993 @@
+{
+ "audio": "voz.mp3",
+ "out": "radar_v220_gta6_teorias_conspiracao.mp4",
+ "font": "../../assets/fonts/Anton.ttf",
+ "handle": "@radar.gta6br",
+ "scenes": [
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_300.mp4",
+   "start": 0,
+   "end": 2.91,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 1,
+   "ss": 0.5
+  },
+  {
+   "src": "revista.jpg",
+   "start": 2.91,
+   "end": 5.94,
+   "layout": "full",
+   "cx": 0.72,
+   "pan": -1,
+   "ss": 0
+  },
+  {
+   "src": "n10.jpg",
+   "start": 5.94,
+   "end": 7.28,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 1,
+   "ss": 0
+  },
+  {
+   "src": "n11.jpg",
+   "start": 7.28,
+   "end": 8.86,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": -1,
+   "ss": 0
+  },
+  {
+   "src": "n12.jpg",
+   "start": 8.86,
+   "end": 10.24,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 1,
+   "ss": 0
+  },
+  {
+   "src": "n21.jpg",
+   "start": 10.24,
+   "end": 11.56,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": -1,
+   "ss": 0
+  },
+  {
+   "src": "n22.jpg",
+   "start": 11.56,
+   "end": 12.64,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 1,
+   "ss": 0
+  },
+  {
+   "src": "n13.jpg",
+   "start": 12.64,
+   "end": 14.66,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": -1,
+   "ss": 0
+  },
+  {
+   "src": "merle.jpg",
+   "start": 14.66,
+   "end": 18.67,
+   "layout": "full",
+   "cx": 0.72,
+   "pan": 1,
+   "ss": 0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_320.mp4",
+   "start": 18.67,
+   "end": 20.83,
+   "layout": "full",
+   "cx": 0.6,
+   "pan": 1,
+   "ss": 0.5
+  },
+  {
+   "src": "revista.jpg",
+   "start": 20.83,
+   "end": 22.43,
+   "layout": "full",
+   "cx": 0.74,
+   "pan": -1,
+   "ss": 0
+  },
+  {
+   "src": "carta.jpg",
+   "start": 22.43,
+   "end": 24.0,
+   "layout": "full",
+   "cx": 0.25,
+   "pan": 1,
+   "ss": 0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_229.mp4",
+   "start": 24.0,
+   "end": 25.5,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": -1,
+   "ss": 0.5
+  },
+  {
+   "src": "robo.jpg",
+   "start": 25.5,
+   "end": 28.38,
+   "layout": "full",
+   "cx": 0.72,
+   "pan": 1,
+   "ss": 0
+  },
+  {
+   "src": "cemiterio.jpg",
+   "start": 28.38,
+   "end": 30.58,
+   "layout": "full",
+   "cx": 0.35,
+   "pan": -1,
+   "ss": 0
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_254.mp4",
+   "start": 30.58,
+   "end": 32.78,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": 1,
+   "ss": 0.5
+  },
+  {
+   "src": "../../../../home/claude/fabrica-de-paginas/radar-gta6/broll/clips/tJbzMqJGH4k_280.mp4",
+   "start": 32.78,
+   "end": 34.816,
+   "layout": "full",
+   "cx": 0.5,
+   "pan": -1,
+   "ss": 0.5
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.13,
+   "end": 0.871,
+   "text": "MANO",
+   "hl": false,
+   "w": [
+    0.13
+   ]
+  },
+  {
+   "start": 0.871,
+   "end": 2.913,
+   "text": "GTA 6 ESCONDEU TEORIAS",
+   "hl": true,
+   "w": [
+    0.871,
+    0.871,
+    1.712,
+    2.292
+   ]
+  },
+  {
+   "start": 2.913,
+   "end": 4.094,
+   "text": "DA CONSPIRAÇÃO DE",
+   "hl": false,
+   "w": [
+    2.913,
+    3.073,
+    3.894
+   ]
+  },
+  {
+   "start": 4.094,
+   "end": 5.936,
+   "text": "VERDADE NO MAPA",
+   "hl": false,
+   "w": [
+    4.094,
+    4.835,
+    4.975
+   ]
+  },
+  {
+   "start": 5.936,
+   "end": 6.577,
+   "text": "DE NOITE",
+   "hl": false,
+   "w": [
+    5.936,
+    6.096
+   ]
+  },
+  {
+   "start": 6.577,
+   "end": 7.277,
+   "text": "OS LETREIROS DE",
+   "hl": false,
+   "w": [
+    6.577,
+    6.697,
+    7.177
+   ]
+  },
+  {
+   "start": 7.277,
+   "end": 7.798,
+   "text": "NEON DE UM",
+   "hl": false,
+   "w": [
+    7.277,
+    7.538,
+    7.638
+   ]
+  },
+  {
+   "start": 7.798,
+   "end": 8.859,
+   "text": "SHOPPING EM VICE CITY",
+   "hl": false,
+   "w": [
+    7.798,
+    8.158,
+    8.238,
+    8.238
+   ]
+  },
+  {
+   "start": 8.859,
+   "end": 10.241,
+   "text": "VÃO APAGANDO ATÉ",
+   "hl": false,
+   "w": [
+    8.859,
+    9.039,
+    9.88
+   ]
+  },
+  {
+   "start": 10.241,
+   "end": 11.021,
+   "text": "SOBRAR SÓ A",
+   "hl": false,
+   "w": [
+    10.241,
+    10.721,
+    10.941
+   ]
+  },
+  {
+   "start": 11.021,
+   "end": 12.643,
+   "text": "PALAVRA CONSUME",
+   "hl": false,
+   "w": [
+    11.021,
+    11.562
+   ]
+  },
+  {
+   "start": 12.643,
+   "end": 13.624,
+   "text": "IGUAL NO FILME",
+   "hl": false,
+   "w": [
+    12.643,
+    13.123,
+    13.284
+   ]
+  },
+  {
+   "start": 13.624,
+   "end": 14.665,
+   "text": "ELES VIVEM",
+   "hl": false,
+   "w": [
+    13.624,
+    13.624
+   ]
+  },
+  {
+   "start": 14.665,
+   "end": 15.486,
+   "text": "TEM UM BUNKER",
+   "hl": false,
+   "w": [
+    14.665,
+    14.865,
+    15.025
+   ]
+  },
+  {
+   "start": 15.486,
+   "end": 16.787,
+   "text": "SECRETO CHEIO DE",
+   "hl": false,
+   "w": [
+    15.486,
+    16.287,
+    16.587
+   ]
+  },
+  {
+   "start": 16.787,
+   "end": 17.588,
+   "text": "CLONES",
+   "hl": false,
+   "w": [
+    16.787
+   ]
+  },
+  {
+   "start": 17.588,
+   "end": 18.669,
+   "text": "ATÉ VERSÕES MAIS",
+   "hl": false,
+   "w": [
+    17.588,
+    17.848,
+    18.369
+   ]
+  },
+  {
+   "start": 18.669,
+   "end": 19.79,
+   "text": "VELHAS DO JASON",
+   "hl": false,
+   "w": [
+    18.669,
+    19.09,
+    19.25
+   ]
+  },
+  {
+   "start": 19.79,
+   "end": 20.831,
+   "text": "E DA LUCIA",
+   "hl": false,
+   "w": [
+    19.79,
+    19.87,
+    20.011
+   ]
+  },
+  {
+   "start": 20.831,
+   "end": 21.552,
+   "text": "UMA REVISTA DO",
+   "hl": false,
+   "w": [
+    20.831,
+    21.012,
+    21.432
+   ]
+  },
+  {
+   "start": 21.552,
+   "end": 22.433,
+   "text": "JOGO JURA QUE",
+   "hl": false,
+   "w": [
+    21.552,
+    21.993,
+    22.333
+   ]
+  },
+  {
+   "start": 22.433,
+   "end": 23.214,
+   "text": "O GOVERNADOR DE",
+   "hl": false,
+   "w": [
+    22.433,
+    22.473,
+    23.094
+   ]
+  },
+  {
+   "start": 23.214,
+   "end": 23.995,
+   "text": "LEONIDA É UM",
+   "hl": false,
+   "w": [
+    23.214,
+    23.774,
+    23.895
+   ]
+  },
+  {
+   "start": 23.995,
+   "end": 25.496,
+   "text": "HOMEM LAGARTO",
+   "hl": false,
+   "w": [
+    23.995,
+    24.315
+   ]
+  },
+  {
+   "start": 25.496,
+   "end": 26.197,
+   "text": "E NUM GALPÃO",
+   "hl": false,
+   "w": [
+    25.496,
+    25.576,
+    25.716
+   ]
+  },
+  {
+   "start": 26.197,
+   "end": 26.797,
+   "text": "TEM UM ROBÔ",
+   "hl": false,
+   "w": [
+    26.197,
+    26.377,
+    26.477
+   ]
+  },
+  {
+   "start": 26.797,
+   "end": 28.379,
+   "text": "IGUALZINHO AO JASON",
+   "hl": false,
+   "w": [
+    26.797,
+    27.418,
+    27.518
+   ]
+  },
+  {
+   "start": 28.379,
+   "end": 29.16,
+   "text": "QUAL DESSAS É",
+   "hl": false,
+   "w": [
+    28.379,
+    28.679,
+    29.08
+   ]
+  },
+  {
+   "start": 29.16,
+   "end": 30.581,
+   "text": "A MAIS INSANA?",
+   "hl": false,
+   "w": [
+    29.16,
+    29.26,
+    29.54
+   ]
+  },
+  {
+   "start": 30.581,
+   "end": 31.322,
+   "text": "COMENTA AÍ",
+   "hl": false,
+   "w": [
+    30.581,
+    30.922
+   ]
+  },
+  {
+   "start": 31.322,
+   "end": 31.863,
+   "text": "MANDA PRA QUEM",
+   "hl": false,
+   "w": [
+    31.322,
+    31.582,
+    31.723
+   ]
+  },
+  {
+   "start": 31.863,
+   "end": 32.784,
+   "text": "VAI JOGAR GTA 6",
+   "hl": true,
+   "w": [
+    31.863,
+    31.983,
+    32.243,
+    32.243
+   ]
+  },
+  {
+   "start": 32.784,
+   "end": 33.604,
+   "text": "COM VOCÊ E",
+   "hl": false,
+   "w": [
+    32.784,
+    32.924,
+    33.444
+   ]
+  },
+  {
+   "start": 33.604,
+   "end": 34.315,
+   "text": "SEGUE O RADAR",
+   "hl": false,
+   "w": [
+    33.604,
+    33.885,
+    33.945
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "txt": "Mano,",
+   "falado": "Mano",
+   "tela": 0.13
+  },
+  {
+   "txt": "GTA 6",
+   "falado": "ge te a seis",
+   "tela": 0.871
+  },
+  {
+   "txt": "escondeu",
+   "falado": "escondeu",
+   "tela": 1.712
+  },
+  {
+   "txt": "teorias",
+   "falado": "teorias",
+   "tela": 2.292
+  },
+  {
+   "txt": "da",
+   "falado": "da",
+   "tela": 2.913
+  },
+  {
+   "txt": "conspiração",
+   "falado": "conspiração",
+   "tela": 3.073
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 3.894
+  },
+  {
+   "txt": "verdade",
+   "falado": "verdade",
+   "tela": 4.094
+  },
+  {
+   "txt": "no",
+   "falado": "no",
+   "tela": 4.835
+  },
+  {
+   "txt": "mapa!",
+   "falado": "mapa",
+   "tela": 4.975
+  },
+  {
+   "txt": "De",
+   "falado": "De",
+   "tela": 5.936
+  },
+  {
+   "txt": "noite,",
+   "falado": "noite",
+   "tela": 6.096
+  },
+  {
+   "txt": "os",
+   "falado": "os",
+   "tela": 6.577
+  },
+  {
+   "txt": "letreiros",
+   "falado": "letreiros",
+   "tela": 6.697
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 7.177
+  },
+  {
+   "txt": "neon",
+   "falado": "neon",
+   "tela": 7.277
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 7.538
+  },
+  {
+   "txt": "um",
+   "falado": "um",
+   "tela": 7.638
+  },
+  {
+   "txt": "shopping",
+   "falado": "shopping",
+   "tela": 7.798
+  },
+  {
+   "txt": "em",
+   "falado": "em",
+   "tela": 8.158
+  },
+  {
+   "txt": "Vice City",
+   "falado": "váis ci ti",
+   "tela": 8.238
+  },
+  {
+   "txt": "vão",
+   "falado": "vão",
+   "tela": 8.859
+  },
+  {
+   "txt": "apagando",
+   "falado": "apagando",
+   "tela": 9.039
+  },
+  {
+   "txt": "até",
+   "falado": "até",
+   "tela": 9.88
+  },
+  {
+   "txt": "sobrar",
+   "falado": "sobrar",
+   "tela": 10.241
+  },
+  {
+   "txt": "só",
+   "falado": "só",
+   "tela": 10.721
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 10.941
+  },
+  {
+   "txt": "palavra",
+   "falado": "palavra",
+   "tela": 11.021
+  },
+  {
+   "txt": "consume,",
+   "falado": "consume",
+   "tela": 11.562
+  },
+  {
+   "txt": "igual",
+   "falado": "igual",
+   "tela": 12.643
+  },
+  {
+   "txt": "no",
+   "falado": "no",
+   "tela": 13.123
+  },
+  {
+   "txt": "filme",
+   "falado": "filme",
+   "tela": 13.284
+  },
+  {
+   "txt": "Eles Vivem.",
+   "falado": "Eles Vivem",
+   "tela": 13.624
+  },
+  {
+   "txt": "Tem",
+   "falado": "Tem",
+   "tela": 14.665
+  },
+  {
+   "txt": "um",
+   "falado": "um",
+   "tela": 14.865
+  },
+  {
+   "txt": "bunker",
+   "falado": "bunker",
+   "tela": 15.025
+  },
+  {
+   "txt": "secreto",
+   "falado": "secreto",
+   "tela": 15.486
+  },
+  {
+   "txt": "cheio",
+   "falado": "cheio",
+   "tela": 16.287
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 16.587
+  },
+  {
+   "txt": "clones,",
+   "falado": "clones",
+   "tela": 16.787
+  },
+  {
+   "txt": "até",
+   "falado": "até",
+   "tela": 17.588
+  },
+  {
+   "txt": "versões",
+   "falado": "versões",
+   "tela": 17.848
+  },
+  {
+   "txt": "mais",
+   "falado": "mais",
+   "tela": 18.369
+  },
+  {
+   "txt": "velhas",
+   "falado": "velhas",
+   "tela": 18.669
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 19.09
+  },
+  {
+   "txt": "Jason",
+   "falado": "djêi son",
+   "tela": 19.25
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 19.79
+  },
+  {
+   "txt": "da",
+   "falado": "da",
+   "tela": 19.87
+  },
+  {
+   "txt": "Lucia.",
+   "falado": "lu ci a",
+   "tela": 20.011
+  },
+  {
+   "txt": "Uma",
+   "falado": "Uma",
+   "tela": 20.831
+  },
+  {
+   "txt": "revista",
+   "falado": "revista",
+   "tela": 21.012
+  },
+  {
+   "txt": "do",
+   "falado": "do",
+   "tela": 21.432
+  },
+  {
+   "txt": "jogo",
+   "falado": "jogo",
+   "tela": 21.552
+  },
+  {
+   "txt": "jura",
+   "falado": "jura",
+   "tela": 21.993
+  },
+  {
+   "txt": "que",
+   "falado": "que",
+   "tela": 22.333
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 22.433
+  },
+  {
+   "txt": "governador",
+   "falado": "governador",
+   "tela": 22.473
+  },
+  {
+   "txt": "de",
+   "falado": "de",
+   "tela": 23.094
+  },
+  {
+   "txt": "Leonida",
+   "falado": "le o ní da",
+   "tela": 23.214
+  },
+  {
+   "txt": "é",
+   "falado": "é",
+   "tela": 23.774
+  },
+  {
+   "txt": "um",
+   "falado": "um",
+   "tela": 23.895
+  },
+  {
+   "txt": "homem",
+   "falado": "homem",
+   "tela": 23.995
+  },
+  {
+   "txt": "lagarto.",
+   "falado": "lagarto",
+   "tela": 24.315
+  },
+  {
+   "txt": "E",
+   "falado": "E",
+   "tela": 25.496
+  },
+  {
+   "txt": "num",
+   "falado": "num",
+   "tela": 25.576
+  },
+  {
+   "txt": "galpão",
+   "falado": "galpão",
+   "tela": 25.716
+  },
+  {
+   "txt": "tem",
+   "falado": "tem",
+   "tela": 26.197
+  },
+  {
+   "txt": "um",
+   "falado": "um",
+   "tela": 26.377
+  },
+  {
+   "txt": "robô",
+   "falado": "robô",
+   "tela": 26.477
+  },
+  {
+   "txt": "igualzinho",
+   "falado": "igualzinho",
+   "tela": 26.797
+  },
+  {
+   "txt": "ao",
+   "falado": "ao",
+   "tela": 27.418
+  },
+  {
+   "txt": "Jason.",
+   "falado": "djêi son",
+   "tela": 27.518
+  },
+  {
+   "txt": "Qual",
+   "falado": "Qual",
+   "tela": 28.379
+  },
+  {
+   "txt": "dessas",
+   "falado": "dessas",
+   "tela": 28.679
+  },
+  {
+   "txt": "é",
+   "falado": "é",
+   "tela": 29.08
+  },
+  {
+   "txt": "a",
+   "falado": "a",
+   "tela": 29.16
+  },
+  {
+   "txt": "mais",
+   "falado": "mais",
+   "tela": 29.26
+  },
+  {
+   "txt": "insana?",
+   "falado": "insana",
+   "tela": 29.54
+  },
+  {
+   "txt": "Comenta",
+   "falado": "Comenta",
+   "tela": 30.581
+  },
+  {
+   "txt": "aí,",
+   "falado": "aí",
+   "tela": 30.922
+  },
+  {
+   "txt": "manda",
+   "falado": "manda",
+   "tela": 31.322
+  },
+  {
+   "txt": "pra",
+   "falado": "pra",
+   "tela": 31.582
+  },
+  {
+   "txt": "quem",
+   "falado": "quem",
+   "tela": 31.723
+  },
+  {
+   "txt": "vai",
+   "falado": "vai",
+   "tela": 31.863
+  },
+  {
+   "txt": "jogar",
+   "falado": "jogar",
+   "tela": 31.983
+  },
+  {
+   "txt": "GTA 6",
+   "falado": "ge te a seis",
+   "tela": 32.243
+  },
+  {
+   "txt": "com",
+   "falado": "com",
+   "tela": 32.784
+  },
+  {
+   "txt": "você",
+   "falado": "você",
+   "tela": 32.924
+  },
+  {
+   "txt": "e",
+   "falado": "e",
+   "tela": 33.444
+  },
+  {
+   "txt": "segue",
+   "falado": "segue",
+   "tela": 33.604
+  },
+  {
+   "txt": "o",
+   "falado": "o",
+   "tela": 33.885
+  },
+  {
+   "txt": "Radar.",
+   "falado": "Radar",
+   "tela": 33.945
+  }
+ ]
+}

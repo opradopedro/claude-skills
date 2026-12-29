@@ -6546,14 +6546,14 @@
    "playCount": 129,
    "likeCount": 5,
    "commentCount": 0,
-   "shares": 0,
+   "shares": null,
    "saves": 2,
-   "avgWatchTimeMs": 7445,
-   "avgWatchedPct": 20.1,
-   "skipRate": 40.7,
-   "durationSeconds": 37,
-   "coletado": "2026-12-27T23:52Z",
-   "horas": 32.7
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": null,
+   "skipRate": null,
+   "durationSeconds": null,
+   "coletado": "2026-12-29T20:56Z",
+   "horas": 77.8
   },
   "h24": {
    "playCount": 129,
@@ -6567,40 +6567,79 @@
    "durationSeconds": 37,
    "coletado": "2026-12-27T23:52Z",
    "horas": 32.7
+  },
+  "h72": {
+   "playCount": 129,
+   "likeCount": 5,
+   "commentCount": 0,
+   "shares": null,
+   "saves": 2,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": null,
+   "skipRate": null,
+   "durationSeconds": null,
+   "coletado": "2026-12-29T20:56Z",
+   "horas": 77.8
   }
  },
  "DhZA8EIOX3O": {
   "publicado": "2026-12-26T00:00:17Z",
   "legenda": "GTA 6 virou caso de polícia: um cara foi PRESO",
   "atual": {
-   "playCount": null,
-   "likeCount": null,
-   "commentCount": null,
-   "shares": 0,
+   "playCount": 139,
+   "likeCount": 1,
+   "commentCount": 0,
+   "shares": null,
    "saves": 0,
-   "avgWatchTimeMs": 12215,
-   "avgWatchedPct": 30.5,
-   "skipRate": 33.1,
-   "durationSeconds": 40,
-   "coletado": "2026-12-26T23:53Z",
-   "horas": 23.9
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": null,
+   "skipRate": null,
+   "durationSeconds": null,
+   "coletado": "2026-12-29T20:56Z",
+   "horas": 92.9
+  },
+  "h24": {
+   "playCount": 139,
+   "likeCount": 1,
+   "commentCount": 0,
+   "shares": null,
+   "saves": 0,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": null,
+   "skipRate": null,
+   "durationSeconds": null,
+   "coletado": "2026-12-29T20:56Z",
+   "horas": 92.9
+  },
+  "h72": {
+   "playCount": 139,
+   "likeCount": 1,
+   "commentCount": 0,
+   "shares": null,
+   "saves": 0,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": null,
+   "skipRate": null,
+   "durationSeconds": null,
+   "coletado": "2026-12-29T20:56Z",
+   "horas": 92.9
   }
  },
  "DhYs5F7qcTU": {
   "publicado": "2026-12-25T21:05:10Z",
   "legenda": "GTA 6 te deixa PRESO no pior esconderijo",
   "atual": {
-   "playCount": null,
-   "likeCount": null,
-   "commentCount": null,
-   "shares": 7,
+   "playCount": 2243,
+   "likeCount": 72,
+   "commentCount": 3,
+   "shares": null,
    "saves": 10,
-   "avgWatchTimeMs": 20554,
-   "avgWatchedPct": 47.8,
-   "skipRate": 31.4,
-   "durationSeconds": 43,
-   "coletado": "2026-12-26T23:53Z",
-   "horas": 26.8
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": null,
+   "skipRate": null,
+   "durationSeconds": null,
+   "coletado": "2026-12-29T20:56Z",
+   "horas": 95.9
   },
   "h24": {
    "playCount": null,
@@ -6614,6 +6653,19 @@
    "durationSeconds": 43,
    "coletado": "2026-12-26T23:53Z",
    "horas": 26.8
+  },
+  "h72": {
+   "playCount": 2243,
+   "likeCount": 72,
+   "commentCount": 3,
+   "shares": null,
+   "saves": 10,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": null,
+   "skipRate": null,
+   "durationSeconds": null,
+   "coletado": "2026-12-29T20:56Z",
+   "horas": 95.9
   }
  },
  "DhYD9M7MSJD": {
@@ -6689,8 +6741,8 @@
    "avgWatchedPct": null,
    "skipRate": null,
    "durationSeconds": null,
-   "coletado": "2026-12-29T15:12Z",
-   "horas": 66.1
+   "coletado": "2026-12-29T20:56Z",
+   "horas": 71.9
   },
   "h24": {
    "playCount": 1390,
@@ -6719,8 +6771,8 @@
    "avgWatchedPct": null,
    "skipRate": null,
    "durationSeconds": null,
-   "coletado": "2026-12-29T15:12Z",
-   "horas": 42.1
+   "coletado": "2026-12-29T20:56Z",
+   "horas": 47.8
   },
   "h24": {
    "playCount": 162,
@@ -6749,8 +6801,8 @@
    "avgWatchedPct": null,
    "skipRate": null,
    "durationSeconds": null,
-   "coletado": "2026-12-29T15:12Z",
-   "horas": 48.0
+   "coletado": "2026-12-29T20:56Z",
+   "horas": 53.8
   },
   "h24": {
    "playCount": 123,
@@ -6779,8 +6831,8 @@
    "avgWatchedPct": null,
    "skipRate": null,
    "durationSeconds": null,
-   "coletado": "2026-12-29T15:12Z",
-   "horas": 63.1
+   "coletado": "2026-12-29T20:56Z",
+   "horas": 68.8
   },
   "h24": {
    "playCount": 133,
@@ -6809,8 +6861,8 @@
    "avgWatchedPct": null,
    "skipRate": null,
    "durationSeconds": null,
-   "coletado": "2026-12-29T15:12Z",
-   "horas": 39.2
+   "coletado": "2026-12-29T20:56Z",
+   "horas": 44.9
   },
   "h24": {
    "playCount": 127,
@@ -6830,7 +6882,7 @@
   "publicado": "2026-12-28T15:08:07+0000",
   "legenda": "",
   "atual": {
-   "playCount": 1288,
+   "playCount": 1289,
    "likeCount": 29,
    "commentCount": 1,
    "shares": null,
@@ -6839,8 +6891,8 @@
    "avgWatchedPct": null,
    "skipRate": null,
    "durationSeconds": null,
-   "coletado": "2026-12-29T15:12Z",
-   "horas": 24.1
+   "coletado": "2026-12-29T20:56Z",
+   "horas": 29.8
   },
   "h24": {
    "playCount": 1288,
@@ -6869,8 +6921,8 @@
    "avgWatchedPct": null,
    "skipRate": null,
    "durationSeconds": null,
-   "coletado": "2026-12-29T15:12Z",
-   "horas": 18.1
+   "coletado": "2026-12-29T20:56Z",
+   "horas": 23.9
   }
  },
  "DhgwEb5Bgq5": {
@@ -6886,8 +6938,25 @@
    "avgWatchedPct": null,
    "skipRate": null,
    "durationSeconds": null,
-   "coletado": "2026-12-29T15:12Z",
-   "horas": 15.1
+   "coletado": "2026-12-29T20:56Z",
+   "horas": 20.8
+  }
+ },
+ "DhiX1abhZ9j": {
+  "publicado": "2026-12-29T15:14:08Z",
+  "legenda": "Ator do GTA 6 está PROCESSANDO a Rockstar",
+  "atual": {
+   "playCount": 162,
+   "likeCount": 2,
+   "commentCount": 0,
+   "shares": null,
+   "saves": 0,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": null,
+   "skipRate": null,
+   "durationSeconds": null,
+   "coletado": "2026-12-29T20:56Z",
+   "horas": 5.7
   }
  }
 }
