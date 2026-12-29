@@ -6683,14 +6683,14 @@
    "playCount": 1391,
    "likeCount": 28,
    "commentCount": 5,
-   "shares": 0,
+   "shares": null,
    "saves": 2,
    "avgWatchTimeMs": null,
-   "avgWatchedPct": 47.3,
-   "skipRate": 34.9,
+   "avgWatchedPct": null,
+   "skipRate": null,
    "durationSeconds": null,
-   "coletado": "2026-12-28T15:00Z",
-   "horas": 41.9
+   "coletado": "2026-12-29T15:12Z",
+   "horas": 66.1
   },
   "h24": {
    "playCount": 1390,
@@ -6710,17 +6710,17 @@
   "publicado": "2026-12-27T21:08:20.000Z",
   "legenda": "GTA 6: ator do jogo disse que jogar videogame é PERDA DE TEMPO",
   "atual": {
-   "playCount": 162,
+   "playCount": 164,
    "likeCount": 3,
    "commentCount": 0,
-   "shares": 0,
+   "shares": null,
    "saves": 0,
-   "avgWatchTimeMs": 22489,
+   "avgWatchTimeMs": null,
    "avgWatchedPct": null,
-   "skipRate": 29.5,
+   "skipRate": null,
    "durationSeconds": null,
-   "coletado": "2026-12-28T23:54Z",
-   "horas": 26.8
+   "coletado": "2026-12-29T15:12Z",
+   "horas": 42.1
   },
   "h24": {
    "playCount": 162,
@@ -6743,14 +6743,14 @@
    "playCount": 123,
    "likeCount": 2,
    "commentCount": 0,
-   "shares": 0,
+   "shares": null,
    "saves": 0,
-   "avgWatchTimeMs": 8063,
+   "avgWatchTimeMs": null,
    "avgWatchedPct": null,
-   "skipRate": 47,
+   "skipRate": null,
    "durationSeconds": null,
-   "coletado": "2026-12-28T23:54Z",
-   "horas": 32.8
+   "coletado": "2026-12-29T15:12Z",
+   "horas": 48.0
   },
   "h24": {
    "playCount": 123,
@@ -6773,14 +6773,14 @@
    "playCount": 136,
    "likeCount": 1,
    "commentCount": 0,
-   "shares": 0,
+   "shares": null,
    "saves": 1,
-   "avgWatchTimeMs": 10671,
+   "avgWatchTimeMs": null,
    "avgWatchedPct": null,
-   "skipRate": 37.7,
+   "skipRate": null,
    "durationSeconds": null,
-   "coletado": "2026-12-28T23:54Z",
-   "horas": 47.8
+   "coletado": "2026-12-29T15:12Z",
+   "horas": 63.1
   },
   "h24": {
    "playCount": 133,
@@ -6803,48 +6803,91 @@
    "playCount": 127,
    "likeCount": 2,
    "commentCount": 0,
-   "shares": 0,
+   "shares": null,
    "saves": 0,
-   "avgWatchTimeMs": 10078,
+   "avgWatchTimeMs": null,
    "avgWatchedPct": null,
-   "skipRate": 44.4,
+   "skipRate": null,
    "durationSeconds": null,
-   "coletado": "2026-12-28T23:54Z",
-   "horas": 23.9
+   "coletado": "2026-12-29T15:12Z",
+   "horas": 39.2
+  },
+  "h24": {
+   "playCount": 127,
+   "likeCount": 2,
+   "commentCount": 0,
+   "shares": null,
+   "saves": 0,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": null,
+   "skipRate": null,
+   "durationSeconds": null,
+   "coletado": "2026-12-29T15:12Z",
+   "horas": 39.2
   }
  },
  "DhfybDdx5_h": {
   "publicado": "2026-12-28T15:08:07+0000",
   "legenda": "",
   "atual": {
-   "playCount": 1287,
+   "playCount": 1288,
    "likeCount": 29,
    "commentCount": 1,
-   "shares": 4,
+   "shares": null,
    "saves": 1,
-   "avgWatchTimeMs": 14899,
+   "avgWatchTimeMs": null,
    "avgWatchedPct": null,
-   "skipRate": 28.9,
+   "skipRate": null,
    "durationSeconds": null,
-   "coletado": "2026-12-28T23:54Z",
-   "horas": 8.8
+   "coletado": "2026-12-29T15:12Z",
+   "horas": 24.1
+  },
+  "h24": {
+   "playCount": 1288,
+   "likeCount": 29,
+   "commentCount": 1,
+   "shares": null,
+   "saves": 1,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": null,
+   "skipRate": null,
+   "durationSeconds": null,
+   "coletado": "2026-12-29T15:12Z",
+   "horas": 24.1
   }
  },
  "DhgbMxuMM-k": {
   "publicado": "2026-12-28T21:04:28.000Z",
   "legenda": "GTA 6 tinha um \"Airbnb\" que a Rockstar pode ter cortado",
   "atual": {
-   "playCount": 124,
+   "playCount": 125,
    "likeCount": 2,
    "commentCount": 0,
-   "shares": 0,
+   "shares": null,
    "saves": 0,
-   "avgWatchTimeMs": 12470,
+   "avgWatchTimeMs": null,
    "avgWatchedPct": null,
-   "skipRate": 27.4,
+   "skipRate": null,
    "durationSeconds": null,
-   "coletado": "2026-12-28T23:54Z",
-   "horas": 2.8
+   "coletado": "2026-12-29T15:12Z",
+   "horas": 18.1
+  }
+ },
+ "DhgwEb5Bgq5": {
+  "publicado": "2026-12-29T00:06:50Z",
+  "legenda": "Transformaram um Xbox Series S num PORTÁTIL",
+  "atual": {
+   "playCount": 127,
+   "likeCount": 1,
+   "commentCount": 0,
+   "shares": null,
+   "saves": 0,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": null,
+   "skipRate": null,
+   "durationSeconds": null,
+   "coletado": "2026-12-29T15:12Z",
+   "horas": 15.1
   }
  }
 }
