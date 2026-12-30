@@ -6771,8 +6771,8 @@
    "avgWatchedPct": null,
    "skipRate": null,
    "durationSeconds": null,
-   "coletado": "2026-12-29T20:56Z",
-   "horas": 47.8
+   "coletado": "2026-12-30T14:54Z",
+   "horas": 65.8
   },
   "h24": {
    "playCount": 162,
@@ -6861,8 +6861,8 @@
    "avgWatchedPct": null,
    "skipRate": null,
    "durationSeconds": null,
-   "coletado": "2026-12-29T23:51Z",
-   "horas": 47.9
+   "coletado": "2026-12-30T14:54Z",
+   "horas": 62.9
   },
   "h24": {
    "playCount": 127,
@@ -6891,8 +6891,8 @@
    "avgWatchedPct": null,
    "skipRate": null,
    "durationSeconds": null,
-   "coletado": "2026-12-29T23:51Z",
-   "horas": 32.7
+   "coletado": "2026-12-30T14:54Z",
+   "horas": 47.8
   },
   "h24": {
    "playCount": 1288,
@@ -6921,8 +6921,8 @@
    "avgWatchedPct": null,
    "skipRate": null,
    "durationSeconds": null,
-   "coletado": "2026-12-29T23:51Z",
-   "horas": 26.8
+   "coletado": "2026-12-30T14:54Z",
+   "horas": 41.8
   },
   "h24": {
    "playCount": 125,
@@ -6951,15 +6951,28 @@
    "avgWatchedPct": null,
    "skipRate": null,
    "durationSeconds": null,
-   "coletado": "2026-12-29T23:51Z",
-   "horas": 23.8
+   "coletado": "2026-12-30T14:54Z",
+   "horas": 38.8
+  },
+  "h24": {
+   "playCount": 127,
+   "likeCount": 1,
+   "commentCount": 0,
+   "shares": null,
+   "saves": 0,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": null,
+   "skipRate": null,
+   "durationSeconds": null,
+   "coletado": "2026-12-30T14:54Z",
+   "horas": 38.8
   }
  },
  "DhiX1abhZ9j": {
   "publicado": "2026-12-29T15:14:08Z",
   "legenda": "Ator do GTA 6 está PROCESSANDO a Rockstar",
   "atual": {
-   "playCount": 162,
+   "playCount": 165,
    "likeCount": 2,
    "commentCount": 0,
    "shares": null,
@@ -6968,15 +6981,15 @@
    "avgWatchedPct": null,
    "skipRate": null,
    "durationSeconds": null,
-   "coletado": "2026-12-29T23:51Z",
-   "horas": 8.6
+   "coletado": "2026-12-30T14:54Z",
+   "horas": 23.7
   }
  },
  "DhjAkNxh38a": {
   "publicado": "2026-12-29T21:09:26Z",
   "legenda": "GTA 6 escondeu teorias da conspiração DE VERDADE no mapa",
   "atual": {
-   "playCount": 122,
+   "playCount": 123,
    "likeCount": 2,
    "commentCount": 0,
    "shares": null,
@@ -6985,8 +6998,25 @@
    "avgWatchedPct": null,
    "skipRate": null,
    "durationSeconds": null,
-   "coletado": "2026-12-29T23:51Z",
-   "horas": 2.7
+   "coletado": "2026-12-30T14:54Z",
+   "horas": 17.7
+  }
+ },
+ "DhjVByNMaE2": {
+  "publicado": "2026-12-30T00:08:55Z",
+  "legenda": "GTA 6 tem uma central de golpe ESCONDIDA no mapa",
+  "atual": {
+   "playCount": 114,
+   "likeCount": 3,
+   "commentCount": 0,
+   "shares": null,
+   "saves": 3,
+   "avgWatchTimeMs": null,
+   "avgWatchedPct": null,
+   "skipRate": null,
+   "durationSeconds": null,
+   "coletado": "2026-12-30T14:54Z",
+   "horas": 14.8
   }
  }
 }
