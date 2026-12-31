@@ -4929,6 +4929,31 @@
       "legenda": "GTA 6 tem uma morte SECRETA no Capítulo 3 que quase ninguém viu 💀🚗 (Safe Word, Gil Reynolds, ligação da Nicole com a viúva Cindy; xGarbett via Dexerto 30/12) #gta6 #gtavi #rockstargames #jasonelucia #gta",
       "vidiq_post": "7a3811bb-bb5a-4703-8abe-0e661d3d58dd",
       "link": "https://www.instagram.com/reel/Dhlk_2sOdND/"
+    },
+    {
+      "data": "2026-12-30",
+      "hora": "21:00",
+      "status": "repetido",
+      "formato": "corte",
+      "tema": "REPETIÇÃO POR ERRO do v221 (29/12 21h, DhjVByNMaE2): central de golpe escondida em Ambrosia (Dexerto 29/12, GTA VI Centre). Visual novo com as 2 artes do artigo. Status 'repetido' para o YouTube NÃO subir de novo.",
+      "gancho": "Acharam uma central de golpe escondida em GTA 6",
+      "origem": "Dexerto 29/12 (-3440108) / GTA VI Centre",
+      "pasta": "producao/2026-12-30_2100",
+      "arquivo": "producao/2026-12-30_2100/radar_v224_gta6_central_golpe.mp4",
+      "capa": "Central de golpe escondida",
+      "capa_t": 0.8,
+      "capa_embutida": true,
+      "legenda": "GTA 6 tem uma CENTRAL DE GOLPE escondida 📞🤖 (Ambrosia, fazenda de robôs, parede Top Targets; GTA VI Centre via Dexerto 29/12) #gta6 #gtavi #rockstargames #jasonelucia #gta",
+      "vidiq_post": "04012656-96b8-427e-bc06-ea3356f5bafd",
+      "link": "https://www.instagram.com/reel/Dhl5W1EtYjS/",
+      "postado_em": "2026-12-30T21:20-03:00",
+      "ficha_tecnica": "36,2 s, VOZ OK 0,939 de 1ª, checar_sync OK, fim mudo; a1/a2 do Dexerto em 6 cenas (recortes a1_cel/a2_cel); trocados _072 _071 _117 _081 _363 por _300 _320 _280 _229 _170",
+      "ficha": {
+        "formato": "corte",
+        "tema": "repetição involuntária: central de golpe",
+        "gancho": "Acharam uma central de golpe escondida em GTA 6",
+        "origem": "Dexerto 29/12"
+      }
     }
   ]
 }
