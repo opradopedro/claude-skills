@@ -4954,6 +4954,31 @@
         "gancho": "Acharam uma central de golpe escondida em GTA 6",
         "origem": "Dexerto 29/12"
       }
+    },
+    {
+      "data": "2027-01-01",
+      "hora": "18:00",
+      "status": "postado",
+      "formato": "corte",
+      "tema": "Take-Two registrou a marca 'SixM' (EUA e Reino Unido, ativo desde 23/12), tipo FiveM para o GTA 6: servidor multiplayer, ferramentas de mod, conteúdo de jogador e loja online de 'pacotes de expansão', itens e mundos virtuais; achado do insider Tex2 (Dexerto 31/12)",
+      "gancho": "A Take-Two registrou um nome que pode mudar o RP do GTA 6!",
+      "origem": "Dexerto 31/12 (dexerto.com/gta/...-3440446) / Tex2 no X",
+      "pasta": "producao/2027-01-01_1800",
+      "arquivo": "producao/2027-01-01_1800/radar_v225_gta6_sixm_rp.mp4",
+      "capa": "Vão cobrar pelo RP?",
+      "capa_t": 1.0,
+      "capa_embutida": true,
+      "legenda": "GTA 6 pode ter um RP OFICIAL e PAGO vindo aí 👀💸 A Take-Two registrou o nome \"SixM\" nos EUA e no Reino Unido, tipo o FiveM que a galera usa pra jogar roleplay no GTA 5. (pacotes de expansão, itens e mundos virtuais; insider Tex2 via Dexerto 31/12) #gta6 #gtavi #gtarp #rockstargames #gta",
+      "vidiq_post": "6e60bbf8-8ed5-45cd-8c84-ed25479337f3",
+      "link": "https://www.instagram.com/reel/DhquSwKBRhO/",
+      "postado_em": "2027-01-01T18:12-03:00",
+      "ficha": {
+        "formato": "corte",
+        "tema": "marca SixM / RP pago",
+        "gancho": "registro de marca",
+        "origem": "Dexerto"
+      },
+      "ficha_tecnica": "37,6 s, voz Orus 0,973 de 1ª, checar_sync OK, fim mudo; header Dexerto (Jason assaltando loja) na cena 0; trocados _294 _057 _277 por header, _320, _300"
     }
   ]
 }
